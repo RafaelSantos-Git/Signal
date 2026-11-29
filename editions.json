@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-11-27T04:47+01:00",
+  "updated": "2026-11-29T04:53+01:00",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "mode": "weekly",
+      "slug": "2026-11-29-weekly",
+      "title": "Signal · Sunday 29 November",
+      "kind": "Weekly watch",
+      "duration": 791.4,
+      "stories": 23,
+      "overview": "A National Council committee backs 90 percent capital cover for UBS, the SNB starts work on a Swiss Financial Ledger, Swiss and UK agencies report attacks run by AI agents, the Bank of England eases capital as it warns on AI financing, and Washington proposes tariffs on Swiss goods citing the franc.",
+      "path": "d/2026-11-29-weekly/",
+      "edition": "d/2026-11-29-weekly/edition.json"
+    },
     {
       "date": "2026-11-27",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Jensen Huang leaves Nvidia with immediate effect, the finance ministry fines former Credit Suisse chair Urs Rohner, and wealth platform FNZ pulls back to its core markets.",
       "path": "d/2026-11-13/",
       "edition": "d/2026-11-13/edition.json"
-    },
-    {
-      "date": "2026-11-12",
-      "mode": "daily",
-      "slug": "2026-11-12",
-      "title": "Signal · Thursday 12 November",
-      "kind": "Daily briefing",
-      "duration": 739.91,
-      "stories": 21,
-      "overview": "McKinsey finds Swiss banks highly profitable but short of AI scale, Nvidia's board weighs Jensen Huang's future, and the SNB sees no credit crunch.",
-      "path": "d/2026-11-12/",
-      "edition": "d/2026-11-12/edition.json"
     }
   ]
 }
