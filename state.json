@@ -1,7 +1,7 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-11-27T04:47+01:00",
+      "daily": "2026-11-30T04:54+01:00",
       "weekly": "2026-11-29T04:53+01:00"
     },
     "stories": [
@@ -3694,6 +3694,198 @@
           "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071"
         ],
         "summary": "Determinations against 14 economies over structural excess capacity, with tariffs on Swiss goods of up to 15 percent net of MFN rates and exceptions for certain goods. USTR cites the franc, pharmaceutical incentives and electricity costs fo"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "sap|incident|github-token-theft",
+        "headline": "SAP confirms attackers used stolen staff tokens to reach its GitHub code",
+        "urls": [
+          "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+          "https://www.inside-it.ch/sap-bestaetigt-angriffe-auf-entwicklerkonten-20261127"
+        ],
+        "summary": "SAP has confirmed a cyber incident in its development environment after Der Spiegel reported on 26 November that attackers used stolen employee authentication tokens to copy and alter source code on GitHub. SAP told SecurityWeek it had foun"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "lombard-odier|remarks|swiss-wealth-competition",
+        "headline": "Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-still-ahead-in-brutal-wealth-contest,-lombard-odier-says/92448953"
+        ],
+        "summary": "Speaking at a Bloomberg event in Geneva on 26 November, Hubert Keller, senior managing partner of Lombard Odier, called wealth management \"brutally competitive\" but said rule of law, stability and trust keep Switzerland ahead, according to "
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "switzerland-china|fta-upgrade|financial-services-access",
+        "headline": "China trade upgrade gives Swiss banks little new access beyond payments and clearing",
+        "urls": [
+          "https://www.finews.com/news/english-news/74699-china-switzerland-free-trade-swiss-finance-banks-icbc-export"
+        ],
+        "summary": "The protocol upgrading the Swiss-Chinese free trade agreement, signed on 30 October, guarantees Swiss banks, insurers and securities firms full ownership of Chinese subsidiaries, according to SECO, but Beijing had already lifted those caps "
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "citi-cognition|projection|devin-savings-2026",
+        "headline": "Cognition's chief says Citi could save about USD 1.5 billion this year with Devin",
+        "urls": [
+          "https://cryptobriefing.com/citi-devin-ai-15-billion-savings/",
+          "https://econotimes.com/Cognition-CEO-Projects-Citi-Could-Save-About-1-5-Billion-in-2026-1781299"
+        ],
+        "summary": "Scott Wu, chief executive of Cognition, projected that Citi could save about USD 1.5 billion in 2026 from the Devin coding agent, mainly by bringing legacy software work back from outside vendors, according to Crypto Briefing. Citi has not "
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "amula|survey|swiss-fund-factsheets",
+        "headline": "Four in five Swiss fund providers still build factsheets by hand, Amula finds",
+        "urls": [
+          "https://investrends.ch/aktuell/news/factsheets-schweizer-fondsanbieter-setzen-weiter-auf-handarbeit/"
+        ],
+        "summary": "Of 78 Swiss institutions whose factsheets could be analysed, 61, or 78 percent, produce them in Word, Excel, InDesign or similar tools, according to a review by Amula, a reporting automation firm in Wollerau, reported by investrends.ch on 2"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "deloitte|outlook|banking-2027-ai-digital-assets",
+        "headline": "Deloitte sees AI pushing US banks' efficiency ratio to 58.7 percent by 2028",
+        "urls": [
+          "https://fintechnews.ch/aifintech/ai-and-digital-assets-to-redefine-banking-in-2027/87421/"
+        ],
+        "summary": "Deloitte's banking outlook for 2027 forecasts that US banks' efficiency ratio will fall from 60.5 percent in 2025 to 58.7 percent by 2028 as AI is deployed at scale, according to Fintech News Switzerland. It estimates AI-native products cou"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "jpmorgan-citi|risk-transfer|ai-loans",
+        "headline": "JPMorgan and Citi market AI loan risk to investors through synthetic transfers",
+        "urls": [
+          "https://cryptobriefing.com/jpmorgan-citi-offload-ai-loan-risk/"
+        ],
+        "summary": "JPMorgan and Citi are marketing portfolios of AI-related loans to investors, Semafor reported on 26 November, in some cases through synthetic risk transfers that keep the loans on their books while investors take part of the losses. HSBC re"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "graubuendner-kantonalbank|review|state-guarantee-fee",
+        "headline": "Graubünden keeps GKB's state guarantee but will charge the bank more for it",
+        "urls": [
+          "https://www.finews.com/news/english-news/74692-gkb-auslegeordnung-staatsgarantie"
+        ],
+        "summary": "The Graubünden government will keep Graubündner Kantonalbank's state guarantee, purpose and legal form, while basing the bank's payment for the guarantee on a larger share of its required equity, finews reported on 27 November. GKB is to di"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "mirabaud|outlook|2027-positioning",
+        "headline": "Mirabaud turns cautious on technology stocks and sells out of France",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/mirabaud-cautious-on-ai%3B-upbeaton-fixed-income-in-2027"
+        ],
+        "summary": "Jonathan Unwin, UK head of portfolio management at Mirabaud, said the Swiss private bank has cut its technology overweight to slightly underweight after the recent volatility, according to WealthBriefing on 27 November. Ricardo Castillo, he"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "openai-apple|lawsuit|countersuit",
+        "headline": "OpenAI countersues Apple, accusing it of pressuring suppliers to shun OpenAI",
+        "urls": [
+          "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        ],
+        "summary": "OpenAI has filed a countersuit claiming Apple unlawfully pressured vendors not to work with it as it prepared to enter hardware, and used broad employment restraints to limit its hiring, according to Bloomberg as reported by TechCrunch on 2"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "adobe|data|black-friday-2026-ai-traffic",
+        "headline": "Traffic from AI tools to US retail sites doubles on Black Friday, Adobe says",
+        "urls": [
+          "https://techstrong.ai/articles/ai-drives-record-online-holiday-sales-black-friday-store-traffic-dips/"
+        ],
+        "summary": "US shoppers spent a record USD 13.1 billion online on Black Friday, up 11 percent on 2025, according to Adobe Analytics data reported by Techstrong.ai on 29 November. Traffic from AI tools to US retail sites rose 100 percent on Black Friday"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "infostealer-database|exposure|2bn-credentials-ch",
+        "headline": "Exposed database of two billion logins included a folder marked for Switzerland",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-11-27/forscher-entdeckt-zwei-milliarden-zugangsdaten-in-ungeschuetzter-datenbank"
+        ],
+        "summary": "Security researcher Jeremiah Fowler found an unprotected database of about two billion credentials, including cookies, session tokens and device data, with one folder labelled \"CH\", Netzwoche reported on 27 November, citing Blick and 20 Min"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "simon-willison|analysis|code-driven-ai-illustrations",
+        "headline": "Simon Willison finds code-drawn AI illustrations more useful than image-model output",
+        "urls": [
+          "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        ],
+        "summary": "Developer Simon Willison wrote on 28 November that frontier text models released in the second half of 2026 are much better at visual reasoning and design, and that images they define as code, such as SVG, are more useful than output from d"
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "ecb|opinion|bulgaria-excess-profits-tax",
+        "headline": "ECB gives its opinion on Bulgaria's planned tax on banks' excess profits",
+        "urls": [
+          "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "ecb|survey|consumer-expectations-2026-10",
+        "headline": "ECB survey shows euro area consumers' inflation expectations for the next year rose significantly",
+        "urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "ecb-oenb|interview|kurier-eurep-demand",
+        "headline": "Austria's Kocher cites strong demand abroad for the ECB's EUREP 2.0 euro repo lines",
+        "urls": [
+          "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "epfl-xprize|launch|innovation-hub-switzerland",
+        "headline": "EPFL and XPRIZE set up an innovation hub in Lausanne with CHF 7.5 million",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-11-27/epfl-erhaelt-internationales-innovationszentrum-fuer-75-millionen-franken"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "haute-capital|delisting|eeii-term-sheet",
+        "headline": "Haute Capital Partners proposes delisting as its deal with EEII takes shape",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/74696-haute-capital-partners-eeii-uebernahme-fusion"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-11-30",
+        "mode": "daily",
+        "key": "iproov|contract|gov-uk-one-login",
+        "headline": "iProov wins up to GBP 45 million to verify identities for GOV.UK One Login",
+        "urls": [
+          "https://fintechnews.ch/security/iproov-gov-uk-one-login-contract/87454/"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -3704,14 +3896,14 @@
         "event": "AWS re:Invent opens in Las Vegas (to 4 December)",
         "url": "https://aws.amazon.com/events/reinvent/",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       },
       {
         "date": "2026-11-30",
         "event": "SECO publishes Swiss GDP for the third quarter",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-22",
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       },
       {
         "date": "2026-12-01",
@@ -3725,21 +3917,28 @@
         "event": "FINMA presents its risk monitor, Bern",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-25",
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       },
       {
         "date": "2026-12-02",
         "event": "Swiss consumer prices for November",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-26",
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
+      },
+      {
+        "date": "2026-12-03",
+        "event": "UBS publishes its Billionaire Ambitions Report 2026",
+        "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
+        "added": "2026-11-30",
+        "checked": "2026-11-30"
       },
       {
         "date": "2026-12-04",
         "event": "Swiss Re sets out its financial targets for 2027",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-22",
-        "checked": "2026-11-29"
+        "checked": "2026-11-30"
       },
       {
         "date": "2026-12-09",
@@ -3863,6 +4062,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-11-30",
+      "mode": "daily",
+      "overview": "SAP confirms that attackers reached its GitHub code with stolen staff tokens, Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat, and China's upgraded trade deal adds little new access for Swiss banks.",
+      "headlines": [
+        "SAP confirms attackers used stolen staff tokens to reach its GitHub code",
+        "Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat",
+        "China trade upgrade gives Swiss banks little new access beyond payments and clearing"
+      ],
+      "audio_url": "audio/signal-2026-11-30.mp3",
+      "duration": 715.21,
+      "slug": "2026-11-30"
+    },
     {
       "date": "2026-11-29",
       "mode": "weekly",
@@ -4037,19 +4249,6 @@
       "audio_url": "audio/signal-2026-11-15-weekly.mp3",
       "duration": 739.39,
       "slug": "2026-11-15-weekly"
-    },
-    {
-      "date": "2026-11-13",
-      "mode": "daily",
-      "overview": "Jensen Huang leaves Nvidia with immediate effect, the finance ministry fines former Credit Suisse chair Urs Rohner, and wealth platform FNZ pulls back to its core markets.",
-      "headlines": [
-        "Update: Jensen Huang resigns as Nvidia chief; CFO Colette Kress steps in",
-        "Finance ministry fines former Credit Suisse chair Urs Rohner over surveillance affair",
-        "Wealth platform FNZ cuts jobs and narrows its footprint to core markets"
-      ],
-      "audio_url": "audio/signal-2026-11-13.mp3",
-      "duration": 771.48,
-      "slug": "2026-11-13"
     }
   ]
 }

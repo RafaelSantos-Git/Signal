@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-11-29T04:53+01:00",
+  "updated": "2026-11-30T04:54+01:00",
   "editions": [
+    {
+      "date": "2026-11-30",
+      "mode": "daily",
+      "slug": "2026-11-30",
+      "title": "Signal · Monday 30 November",
+      "kind": "Daily briefing",
+      "duration": 715.21,
+      "stories": 19,
+      "overview": "SAP confirms that attackers reached its GitHub code with stolen staff tokens, Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat, and China's upgraded trade deal adds little new access for Swiss banks.",
+      "path": "d/2026-11-30/",
+      "edition": "d/2026-11-30/edition.json"
+    },
     {
       "date": "2026-11-29",
       "mode": "weekly",
@@ -157,18 +169,6 @@
       "overview": "Jensen Huang leaves Nvidia days before its results, Anthropic sets out its IPO as model prices fall, banks count AI use cases while Swiss banks lack scale, ChatGPT and Gemini reach for customers' wallets, and Crédit Agricole bids to reshape Italian banking.",
       "path": "d/2026-11-15-weekly/",
       "edition": "d/2026-11-15-weekly/edition.json"
-    },
-    {
-      "date": "2026-11-13",
-      "mode": "daily",
-      "slug": "2026-11-13",
-      "title": "Signal · Friday 13 November",
-      "kind": "Daily briefing",
-      "duration": 771.48,
-      "stories": 20,
-      "overview": "Jensen Huang leaves Nvidia with immediate effect, the finance ministry fines former Credit Suisse chair Urs Rohner, and wealth platform FNZ pulls back to its core markets.",
-      "path": "d/2026-11-13/",
-      "edition": "d/2026-11-13/edition.json"
     }
   ]
 }
