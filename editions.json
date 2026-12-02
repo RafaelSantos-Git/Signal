@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-01T04:48+01:00",
+  "updated": "2026-12-02T04:45+01:00",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "mode": "daily",
+      "slug": "2026-12-02",
+      "title": "Signal · Wednesday 2 December",
+      "kind": "Daily briefing",
+      "duration": 734.96,
+      "stories": 23,
+      "overview": "Warren Buffett has died at 96, Zurich private bank Maerki Baumann has lost archived client data through an IT supplier, and ESMA will examine how investment firms use AI.",
+      "path": "d/2026-12-02/",
+      "edition": "d/2026-12-02/edition.json"
+    },
     {
       "date": "2026-12-01",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "The Fed's Michael Barr warns AI agents could speed bank runs to minutes, Brussels clears UniCredit's takeover of Commerzbank without conditions, and California sues OpenAI over rogue agent incidents.",
       "path": "d/2026-11-17/",
       "edition": "d/2026-11-17/edition.json"
-    },
-    {
-      "date": "2026-11-16",
-      "mode": "daily",
-      "slug": "2026-11-16",
-      "title": "Signal · Monday 16 November",
-      "kind": "Daily briefing",
-      "duration": 759.45,
-      "stories": 19,
-      "overview": "A quiet weekend: JPMorgan blocks AI shopping agents from its customers' cards, the FBI warns that the ARTEX AI attack framework is hitting financial firms, and BaFin fines Deutsche Bank over its Postbank migration.",
-      "path": "d/2026-11-16/",
-      "edition": "d/2026-11-16/edition.json"
     }
   ]
 }

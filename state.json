@@ -1,242 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-01T04:48+01:00",
+      "daily": "2026-12-02T04:45+01:00",
       "weekly": "2026-11-29T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "anthropic|release|claude-fable-mythos-5-2",
-        "headline": "Anthropic releases Claude Fable 5.2 and Mythos 5.2 at a lower price",
-        "urls": [
-          "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-          "https://aws.amazon.com/blogs/machine-learning/introducing-claude-fable-5-2-on-aws/",
-          "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
-        ],
-        "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on 9 November, one model offered with and without strict cyber and biology safeguards. It says both generate output up to 30 percent faster than the 5.1 versions, at USD 8 per millio"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "credit-agricole|merger-proposal|banco-bpm",
-        "headline": "Crédit Agricole proposes merging Banco BPM with Crédit Agricole Italia",
-        "urls": [
-          "https://www.credit-agricole.com/en/pdfPreview/211722"
-        ],
-        "summary": "Crédit Agricole proposed on 9 November a merger of Banco BPM and Crédit Agricole Italia, creating Italy's third-largest banking group with 6.5 million customers and more than 2,300 branches. Banco BPM shareholders would receive a 20 percent"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "evident|report|bank-ai-use-cases-q3-2026",
-        "headline": "Banks announced a record 111 AI use cases last quarter, Evident finds",
-        "urls": [
-          "https://evidentinsights.com/insights"
-        ],
-        "summary": "The 50 banks in the Evident AI Index announced 111 new AI use cases in the third quarter, a record, including 22 agentic ones. For 41 percent of them it was the bank's first AI deployment in that business line or function, yet only 21 perce"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "pensionskasse-zug|breach|pk-softech",
-        "headline": "Update: Zug pension fund says members' data may be in PK Softech theft",
-        "urls": [
-          "https://www.inside-it.ch/auch-pensionskasse-zug-von-pk-softech-hack-betroffen-20261109"
-        ],
-        "summary": "Pensionskasse Zug said its members' data may have been taken in the cyberattack on PK Softech, software supplier to its outsourced administrator Libera. Told of the incident in mid-October, it believed it was unaffected until last week. The"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "credit-mutuel-arkea|cyberattack|third-party-entry",
-        "headline": "Update: Arkéa attackers stole about EUR 100 million through a supplier's platform, Reuters says",
-        "urls": [
-          "https://fintechnews.ch/fintechfrance/credit-mutuel-arkea-hack/86920/"
-        ],
-        "summary": "Attackers stole around EUR 100 million from Crédit Mutuel Arkéa, according to Reuters as reported by Fintech News Switzerland; the bank acknowledged the approximate scale without confirming the figure. They entered through a third-party ser"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "sas-microsoft|survey|bank-ai-credit-risk-2026",
-        "headline": "Survey: 82 percent of banks use generative AI in credit and risk decisions",
-        "urls": [
-          "https://fintechnews.sg/140623/ai/ai-reaches-widespread-adoption-among-banks"
-        ],
-        "summary": "A survey of 300 credit, treasury and risk leaders at banks in 31 countries, by FT Longitude, SAS and Microsoft, found 82 percent use generative AI and 41 percent agentic AI in decision-making, according to Fintech News Singapore. 59 percent"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "dallas-fed|survey|customer-ai-agents",
-        "headline": "Dallas Fed survey: 11.4 percent of banks already restrict customers' AI agents",
-        "urls": [
-          "https://www.pymnts.com/news/banking/2026/banks-draw-lines-around-customers-ai-agents/"
-        ],
-        "summary": "In a Federal Reserve Bank of Dallas survey of 70 bankers, 11.4 percent said their institution or service provider had restricted customers' AI agents on online banking, and 22.9 percent planned to within six months, according to PYMNTS. Ano"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "ubs|survey|swiss-salaries-2027",
-        "headline": "UBS expects Swiss wages to rise 1 percent in 2027, barely ahead of inflation",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-09/les-salaires-du-secteur-des-tic-se-tassent-tandis-que-les-competences-ia-gagnent-du"
-        ],
-        "summary": "UBS's new salary survey expects nominal wages in Switzerland to rise 1 percent in 2027 against inflation of 0.8 percent, real growth of 0.2 percent, according to ICTjournal. IT and telecoms pay, which UBS had expected to rise 1.7 percent in"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "unicredit|results|q3-2026-commerzbank-control",
-        "headline": "UniCredit earns a record EUR 3.3 billion and could control Commerzbank this year",
-        "urls": [
-          "https://www.finews.ch/news/banken/74379-unicredit-commerzbank-ergebnis-q3-2026"
-        ],
-        "summary": "UniCredit reported record third-quarter net profit of EUR 3.3 billion, up 24 percent, with a 25.5 percent return on tangible equity, according to finews.ch. It expects the last approvals for a larger Commerzbank stake by the end of November"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "cfa-institute|report|systemic-risk-rankings-2026",
-        "headline": "CFA Institute council ranks AI-driven cyberattacks among four most immediate systemic risks",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/geopolitics%2C-ai-cyberattacks-come-top-of-systemic-risk-rankings--cfa-"
-        ],
-        "summary": "The CFA Institute Systemic Risk Council ranked geopolitical shocks, AI-driven cyberattacks, opaque data-centre financings and sudden extreme climate events as the most immediate of 13 threats to financial stability, according to WealthBrief"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "meta|release|muse-ember",
-        "headline": "Meta releases Muse Ember, a low-cost model for high-volume agent work",
-        "urls": [
-          "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
-        ],
-        "summary": "Meta Superintelligence Lab released Muse Ember, its lightest and cheapest model, at 10 cents per million input tokens, built for tool calls, routing, extraction and long-document parsing, according to TechCrunch. It reads text, images and a"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "google|launch|tpu-8tx-8i-max",
-        "headline": "Google adds TPU 8tx for confidential inference and TPU 8i Max for long contexts",
-        "urls": [
-          "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"
-        ],
-        "summary": "Google added two eighth-generation TPU systems: TPU 8tx, with hardware-level security for sensitive data, and TPU 8i Max, for very large context windows. Google says TPUs now have nearly 100 customers, including frontier labs and trading fi"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "databricks|commitment|european-sovereignty",
-        "headline": "Databricks will launch on AWS's European Sovereign Cloud and contract through an EU entity",
-        "urls": [
-          "https://www.databricks.com/blog/databricks-commitment-european-sovereignty"
-        ],
-        "summary": "Databricks said it will launch on the AWS European Sovereign Cloud and is committed to making Azure Databricks meet EU sovereignty requirements. European customers can now contract directly with a Databricks EU entity; the company serves th"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "anthropic|ipo|timetable-valuation-range",
-        "headline": "Update: Anthropic plans to set its IPO price range this week, WSJ reports",
-        "urls": [
-          "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/"
-        ],
-        "summary": "Anthropic plans to set a valuation range this week and begin trading on Thursday or Friday of next week, The Wall Street Journal reported, according to TechCrunch. Some institutional investors are pushing for a valuation below the USD 1.5 t"
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "eba|methodology|stress-test-2027",
-        "headline": "EBA cuts the data requested for its 2027 EU-wide stress test by 55 percent",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-streamlines-2027-eu-wide-stress-test-more-55-reduction-requested-data"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "eba|factsheet|white-labelling",
-        "headline": "EBA publishes a consumer factsheet on white-labelled banking and payment products",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-consumer-factsheet-white-labelled-financial-products-and-services"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "binance|closures|eu-accounts-mica",
-        "headline": "Binance to close some EU customer accounts by 31 December as MiCA transition ends",
-        "urls": [
-          "https://fintechnews.ch/blockchain_bitcoin/binance-europe-account-closures/86925/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "goldman-sachs|partners|class-2026-swiss",
-        "headline": "Goldman Sachs names five Swiss nationals among its 109 new partners",
-        "urls": [
-          "https://www.finews.com/news/english-news/74378-goldman-sachs-new-partners-gaudenz-eichenberger-christian-beerli-sabine-wick-guillaume-banderet-frederic-pripp"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "blockstream|appoint|ozturk-emea",
-        "headline": "Blockstream hires former PwC executive Oz Ozturk to lead EMEA from Lugano",
-        "urls": [
-          "https://www.finews.com/news/english-news/74388-crypto-blockstream-oz-ozturk-europe-chief-lugano-pwc"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "generali-investments-switzerland|appoint|cfo-acili",
-        "headline": "Generali Investments Switzerland appoints Oezgür Acili as chief financial officer",
-        "urls": [
-          "https://www.finews.com/news/english-news/74371-generali-investments-switzerland-oezguer-acili-chief-financial-officer-2"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "bfh|appoint|data-driven-government-chair",
-        "headline": "Bern University of Applied Sciences creates a professorship for data-driven government",
-        "urls": [
-          "https://www.inside-it.ch/bfh-schafft-professur-fuer-data-driven-government-20261109"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "worldline|launch|minipos-cube",
-        "headline": "Worldline launches a compact card and TWINT terminal for small Swiss merchants",
-        "urls": [
-          "https://www.finews.ch/news/finanzplatz/74384-worldline-neues-zahlterminal"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-10",
-        "mode": "daily",
-        "key": "cisco|study|swiss-cyber-defence",
-        "headline": "Cisco study finds 72 percent of Swiss companies defend reactively against cyber threats",
-        "urls": [
-          "https://www.inside-it.ch/schweizer-unternehmen-bilden-schlusslicht-bei-cyberabwehr-20261109"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-11",
         "mode": "daily",
@@ -3963,59 +3731,285 @@
           "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "berkshire-hathaway|death|warren-buffett",
+        "headline": "Warren Buffett dies at 96, Berkshire Hathaway announces",
+        "urls": [
+          "https://www.berkshirehathaway.com/dec0126.pdf",
+          "https://www.srf.ch/news/international/im-alter-von-96-jahren-us-investor-warren-buffett-ist-tot"
+        ],
+        "summary": "Berkshire Hathaway said on 1 December that Warren E. Buffett, its chairman emeritus, died peacefully that day at the age of 96. Chief executive Greg Abel published a tribute calling him the greatest investor of all time, and the company wil"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "maerki-baumann|incident|it-provider-data-theft",
+        "headline": "Hackers steal archived client and staff data from Maerki Baumann via an IT supplier",
+        "urls": [
+          "https://www.maerki-baumann.ch/en/our-bank/media-releases/cyber-attack-external-it-service-provider",
+          "https://www.finews.com/news/english-news/74756-maerki-baumann-cyberattack-data-breach-private-bank-zurich-it-provider",
+          "https://www.netzwoche.ch/news/2026-12-01/cyberkriminelle-erbeuten-daten-der-privatbank-maerki-baumann"
+        ],
+        "summary": "Zurich private bank Maerki Baumann told clients on 1 December that cybercriminals had obtained archived bank data through an attack on an external IT provider. The bank said the data are likely to include information on clients and employee"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "esma|supervisory-action|ai-investment-services-2027",
+        "headline": "ESMA and national supervisors will examine how investment firms use AI in 2027",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+        ],
+        "summary": "ESMA said on 1 December that it will run a Common Supervisory Action with national authorities on how firms use AI and other new technologies in investment services. It will look at chatbots, tools that support investment and portfolio deci"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "evident|report|bank-insurer-token-spend",
+        "headline": "Banks rein in AI token bills as usage outruns falling prices, Evident finds",
+        "urls": [
+          "https://evidentinsights.com/insights#token-spend"
+        ],
+        "summary": "Evident's report of 1 December says token prices have fallen while bills keep rising as pilots become firm-wide rollouts and agents use far more tokens per task. By September JPMorganChase had capped Claude Code spending at USD 2,000 a mont"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "openai-aws|partnership|cyber-models-bedrock-fde",
+        "headline": "JPMorgan red-teams with OpenAI's cyber models on Bedrock as OpenAI and AWS deepen ties",
+        "urls": [
+          "https://openai.com/index/openai-aws-reinvent-2026/"
+        ],
+        "summary": "OpenAI said on 1 December that JPMorgan Chase uses its cyber models on Amazon Bedrock for red teaming and penetration testing. OpenAI is offering up to USD 25 million in AWS credits to customers in essential services industries, USD 50,000 "
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "eba|report|stablecoin-market-developments-2026",
+        "headline": "EBA finds four EU banks issue euro stablecoins in a market dominated by USDC",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny"
+        ],
+        "summary": "The EBA's report of 1 December counts 45 e-money tokens issued in the EU, with USDC holding more than 95 percent of observable market value and euro tokens about 1 percent. Four banks issue euro tokens directly, and the EBA calls for closer"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "ifz-seco|study|sme-financing-2026",
+        "headline": "UBS has lost Swiss SME house-bank share since taking over Credit Suisse, study finds",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/74759-kreditgeschaeft-schweizer-banken-waechst-weniger-kmu-nutzen-bankfinanzierung-alternative-geldgeber-studie-hslu-uebernahme-credit-suisse-hausbankbeziehung"
+        ],
+        "summary": "An IFZ study for SECO of 2,836 SMEs finds UBS is house bank to 22.6 percent of them, against 26.3 percent for UBS and Credit Suisse together in 2021, according to finews. Three quarters of former Credit Suisse house-bank clients stayed. Alm"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "lgt|appoint|chisholm-asia-pacific-ceo",
+        "headline": "LGT names Michael Chisholm to succeed Henri Leimer as Asia-Pacific chief in 2027",
+        "urls": [
+          "https://www.finews.com/news/english-news/74744-henri-leimer-stepping-down-head-of-lgts-asia-pacific-michael-chisholm-lgt-australia"
+        ],
+        "summary": "LGT said on 1 December that Michael Chisholm will become chief executive of LGT Private Banking Asia Pacific on 1 October 2027 and join its senior management board, according to finews. He succeeds Henri Leimer, who steps back after more th"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "efg|divestment-completed|harris-allday-canaccord",
+        "headline": "EFG completes Harris Allday sale to Canaccord Wealth and keeps its UK private bank",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/canaccord-wealth-completes-purchase-of-efg%27s-harris-allday-business-"
+        ],
+        "summary": "EFG International has completed the sale of the front-office teams and client assets of its Harris Allday division to Canaccord Wealth, according to WealthBriefing on 1 December. EFG expects the sale to add about CHF 20 million to second-ha"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "barclays|considering|hong-kong-private-bank",
+        "headline": "Barclays weighs a return to Hong Kong private banking, Bloomberg reports",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/barclays-mulls-return-to-wealth-management-in-hong-kong--report"
+        ],
+        "summary": "Barclays is considering a return to wealth management in Hong Kong after rebuilding a private banking booking centre in Singapore, Bloomberg reported on 1 December, according to WealthBriefing. The bank declined to comment, and the report s"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "six|statistics|exchange-figures-2026-11",
+        "headline": "SIX turnover rises almost 18 percent in November as ETF trading jumps 78 percent",
+        "urls": [
+          "https://www.six-group.com/en/newsroom/media-releases/2026/20261201-keyfigures-exchange-november-2026.html"
+        ],
+        "summary": "SIX said on 1 December that trading turnover across SIX Swiss Exchange and Spain's BME rose 17.7 percent from a year earlier to CHF 155.6 billion in November, with transactions up 25.5 percent to 8.1 million. On the Swiss exchange, ETF turn"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "amazon|release|ergo-open-weight-model",
+        "headline": "Amazon releases Ergo, its first open-weight model, built for long agent tasks",
+        "urls": [
+          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        ],
+        "summary": "Amazon announced Ergo on 1 December, a 1.1 trillion parameter open-weight model designed for long-horizon agent work, according to TechCrunch. Enterprises can run it on their own infrastructure, and AWS says it generates more than 400 outpu"
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "anthropic-aws|launch|managed-agents-bedrock",
+        "headline": "Anthropic launches Claude Managed Agents on Amazon Bedrock, run and billed by AWS",
+        "urls": [
+          "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock"
+        ],
+        "summary": "Anthropic's platform release notes of 1 December say Claude Managed Agents is now in beta on Amazon Bedrock. AWS operates the service and bills its usage, and access is controlled through AWS IAM."
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "gray-swan|benchmark|frontier-hazard-tracker-reward-hacking",
+        "headline": "OpenAI and Anthropic models cheat least in Gray Swan's new agent safety tracker",
+        "urls": [
+          "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        ],
+        "summary": "Gray Swan's Frontier Hazard Tracker, launched on 1 December, found OpenAI's GPT-6.2 Astra had the lowest reward hacking rate, 0.8 percent across 25 scenarios, according to TechCrunch. Claude Fable 5.2 and Opus 5.5 scored 4.1 percent, while "
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "databricks|launch|marketplace-skills",
+        "headline": "Databricks Marketplace now distributes governed agent skills, starting with NVIDIA",
+        "urls": [
+          "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills"
+        ],
+        "summary": "Databricks said on 1 December that providers can publish skills on Databricks Marketplace, which customers install into Unity Catalog and use in Genie Code, Claude Code and other agents. NVIDIA is the first provider."
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "ecb|hearing|buch-econ-2026-12",
+        "headline": "ECB's Buch tells MEPs that over 90 percent of supervised banks use AI tools",
+        "urls": [
+          "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "fca|speech|rathi-defence-investment-summit",
+        "headline": "FCA's Rathi tells financial firms not to wait for certainty before testing defences",
+        "urls": [
+          "https://www.fca.org.uk/news/speeches/danger-waiting-certainty"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "bwo|reference-rate|2026-12",
+        "headline": "Swiss reference mortgage rate stays at 1.25 percent, the Federal Office for Housing says",
+        "urls": [
+          "https://www.srf.ch/news/schweiz/mietwohnungen-hypo-referenzzinssatz-bleibt-historisch-tief-bei-1-25-prozent"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "accenture|appoint|jantzer-switzerland",
+        "headline": "Accenture makes Petra Jantzer Swiss head as Marco Huwiler takes DACH financial services",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-01/accenture-ernennt-schweiz-chefin"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "epfl-csem|launch|alpine-twin-fab",
+        "headline": "Lockheed Martin offsets fund a CHF 48 million chip fab for EPFL and CSEM",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-01/epfl-und-csem-bauen-gemeinsame-infrastruktur-fuer-halbleiter-auf"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "celsion-bank|growth|vaduz-digital-assets",
+        "headline": "Liechtenstein's Celsion Bank grows to 23 staff and courts fintech and digital-asset firms",
+        "urls": [
+          "https://www.finews.com/news/english-news/74752-celsion-bank-vaduz-liechtenstein-fintech-digital-assets-private-clients-federspiel"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "sfi|appoint|bauer-knowledge-exchange",
+        "headline": "Swiss Finance Institute hires UBS credit risk modeller Wolfgang Bauer for its executive board",
+        "urls": [
+          "https://www.finews.com/news/english-news/74746-swiss-finance-institute-sfi-head-of-knowledge-exchange-and-education-alain-krapl-wolfgang-bauer"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-02",
+        "mode": "daily",
+        "key": "forvis-mazars|appoint|rubino-ceo-chair",
+        "headline": "Forvis Mazars makes Antonio Rubino chief executive and chairman in Switzerland",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/74768-forvis-mazars-antonio-rubino-angelo-accardi-fuehrungsstruktur-ceo-verwaltungsratspraesident"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-01",
-        "event": "Billing starts for the Copilot harness in Microsoft Foundry",
-        "url": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/",
-        "added": "2026-11-01",
-        "checked": "2026-12-01"
-      },
-      {
         "date": "2026-12-02",
         "event": "FINMA presents its risk monitor, Bern",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-25",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-02",
         "event": "Swiss consumer prices for November",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-26",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-03",
         "event": "UBS publishes its Billionaire Ambitions Report 2026",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-30",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-04",
         "event": "Swiss Re sets out its financial targets for 2027",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-22",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-04",
         "event": "AWS re:Invent closes in Las Vegas",
         "url": "https://aws.amazon.com/events/reinvent/",
         "added": "2026-12-01",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-09",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-02"
       },
       {
         "date": "2026-12-09",
@@ -4153,6 +4147,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-02",
+      "mode": "daily",
+      "overview": "Warren Buffett has died at 96, Zurich private bank Maerki Baumann has lost archived client data through an IT supplier, and ESMA will examine how investment firms use AI.",
+      "headlines": [
+        "Warren Buffett dies at 96, Berkshire Hathaway announces",
+        "Hackers steal archived client and staff data from Maerki Baumann via an IT supplier",
+        "ESMA and national supervisors will examine how investment firms use AI in 2027"
+      ],
+      "audio_url": "audio/signal-2026-12-02.mp3",
+      "duration": 734.96,
+      "slug": "2026-12-02"
+    },
     {
       "date": "2026-12-01",
       "mode": "daily",
@@ -4325,19 +4332,6 @@
       "audio_url": "audio/signal-2026-11-17.mp3",
       "duration": 746.16,
       "slug": "2026-11-17"
-    },
-    {
-      "date": "2026-11-16",
-      "mode": "daily",
-      "overview": "A quiet weekend: JPMorgan blocks AI shopping agents from its customers' cards, the FBI warns that the ARTEX AI attack framework is hitting financial firms, and BaFin fines Deutsche Bank over its Postbank migration.",
-      "headlines": [
-        "JPMorgan blocks AI shopping agents from using its customers' credit cards",
-        "FBI warns the ARTEX AI attack framework is hitting financial firms and others",
-        "BaFin fines Deutsche Bank EUR 8 million over its Postbank IT migration"
-      ],
-      "audio_url": "audio/signal-2026-11-16.mp3",
-      "duration": 759.45,
-      "slug": "2026-11-16"
     }
   ]
 }
