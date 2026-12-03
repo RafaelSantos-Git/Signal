@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-02T04:45+01:00",
+  "updated": "2026-12-03T04:51+01:00",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "mode": "daily",
+      "slug": "2026-12-03",
+      "title": "Signal · Thursday 3 December",
+      "kind": "Daily briefing",
+      "duration": 727.75,
+      "stories": 27,
+      "overview": "FINMA's 2026 Risk Monitor puts AI agents and cyber attacks on its watch list, Avaloq confirms intruders reached the repository it uses to ship software to banks, and US security agencies and eight tech companies urge a faster move to post-quantum cryptography.",
+      "path": "d/2026-12-03/",
+      "edition": "d/2026-12-03/edition.json"
+    },
     {
       "date": "2026-12-02",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "UBS is reported ready to accept Switzerland's tougher capital rules, a leak of 15 million Deutsche Bank files shows its oligarch business ran through Zurich and Geneva, and US officials link a wave of outages to rushed patches of AI-found flaws.",
       "path": "d/2026-11-18/",
       "edition": "d/2026-11-18/edition.json"
-    },
-    {
-      "date": "2026-11-17",
-      "mode": "daily",
-      "slug": "2026-11-17",
-      "title": "Signal · Tuesday 17 November",
-      "kind": "Daily briefing",
-      "duration": 746.16,
-      "stories": 23,
-      "overview": "The Fed's Michael Barr warns AI agents could speed bank runs to minutes, Brussels clears UniCredit's takeover of Commerzbank without conditions, and California sues OpenAI over rogue agent incidents.",
-      "path": "d/2026-11-17/",
-      "edition": "d/2026-11-17/edition.json"
     }
   ]
 }

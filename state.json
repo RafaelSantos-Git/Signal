@@ -1,263 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-02T04:45+01:00",
+      "daily": "2026-12-03T04:51+01:00",
       "weekly": "2026-11-29T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "anthropic|ipo|roadshow-price-range",
-        "headline": "Update: Anthropic starts its IPO roadshow with a USD 70 to 78 price range",
-        "urls": [
-          "https://www.anthropic.com/news/roadshow-launch",
-          "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
-        ],
-        "summary": "Anthropic said on 10 November that it had launched the roadshow for its initial public offering of 825 million Class A shares at an expected USD 70 to 78 each, and that it has applied to list on Nasdaq under the symbol ANT. At the top of th"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "bank-consortium|funding|stablecoin-project-faro",
-        "headline": "Goldman, Citi and other banks commit about USD 270 million to a joint stablecoin",
-        "urls": [
-          "https://decrypt.co/382953/goldman-citi-global-banks-270-million-challenge-crypto-stablecoin-giants"
-        ],
-        "summary": "Goldman Sachs, Citigroup, Santander and Deutsche Bank are among the banks committing around USD 270 million to fund five years of operations for a joint dollar stablecoin issuer, Bloomberg reported on 10 November, according to Decrypt. The "
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "avaloq|launch|mosaic-us",
-        "headline": "Avaloq enters the US wealth market with Mosaic, a modular platform",
-        "urls": [
-          "https://www.avaloq.com/insights/news/avaloq-enters-us-wealth-market",
-          "https://www.inside-it.ch/avaloq-expandiert-in-den-us-markt-20261110"
-        ],
-        "summary": "Avaloq said on 10 November that it is entering the US with Avaloq Mosaic, which connects investment data and portfolio processes across wealth managers' existing systems instead of replacing them. It starts with Portfolio IQ, a real-time vi"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "bekb|integration|aity",
-        "headline": "Bern Cantonal Bank folds its IT subsidiary Aity back into the bank from 2028",
-        "urls": [
-          "https://www.finews.com/news/english-news/74397-bern-cantonal-bank-bekb-integrates-it-subsidiary-aity-completely-organizational-separation-too-complex",
-          "https://www.inside-it.ch/berner-kantonalbank-beendet-eigenstaendigkeit-von-aity-20261110"
-        ],
-        "summary": "BEKB said on 10 November that Aity, the IT company it formed after taking over its IT from partner DXC, will be fully integrated into the bank on 1 January 2028. The separate structure added complexity and external business grew less than e"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "light-frame|funding|seed-2026",
-        "headline": "Former Alpian chief's Light Frame raises USD 5.1 million for wealth banking software",
-        "urls": [
-          "https://www.finews.com/news/english-news/74398-ex-alpian-ceo-schuyler-weiss-light-frame-seed-funding-fintech-banking-software"
-        ],
-        "summary": "Light Frame, founded in 2024 by former Alpian chief executive Schuyler Weiss, raised USD 5.1 million in a seed round led by Fortino Ventures, according to finews. Its cloud platform links core banking and portfolio management for private ba"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "morgan-stanley|acquire|vinyl-equity",
-        "headline": "Morgan Stanley agrees to buy transfer agent Vinyl Equity, eyeing tokenised shares",
-        "urls": [
-          "https://fintechnews.ch/fintechusa/morgan-stanley-vinyl-equity-acquisition-transfer-agent/86942/"
-        ],
-        "summary": "Morgan Stanley has agreed to buy Vinyl Equity, an SEC-registered digital transfer agent founded in 2022, for undisclosed terms. Vinyl will join Morgan Stanley at Work so companies can run cap tables, share plans and transfers in one place, "
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "ubs|index|real-estate-bubble-q3-2026",
-        "headline": "UBS Swiss Real Estate Bubble Index eases to 0.64, still in the moderate zone",
-        "urls": [
-          "https://www.finews.com/news/english-news/74417-ubs-real-estate-bubble-risk-q3-2026"
-        ],
-        "summary": "The index fell to 0.64 in the third quarter from 0.71, and UBS still rates the risk moderate, citing the economic recovery and higher household incomes. Prices of owner-occupied homes were 3.5 percent above a year earlier, while asking rent"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "norges-bank|sale|uetlihof",
-        "headline": "Norway's wealth fund puts the UBS-occupied Üetlihof in Zurich back up for sale",
-        "urls": [
-          "https://www.finews.ch/news/finanzplatz/74404-der-ueetlihof-soll-schnell-verkauft-werden"
-        ],
-        "summary": "Norway's sovereign wealth fund has started a new sale of the Üetlihof, the former Credit Suisse office complex in Zurich, and wants a deal before the end of the year, according to the NZZ, cited by finews. UBS's lease runs until 2037 with o"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "lukb|governance|ceo-to-board",
-        "headline": "Lucerne backs LUKB chief's move to the board; FINMA sets a cooling-off year",
-        "urls": [
-          "https://www.finews.com/news/english-news/74396-wechsel-daniel-salzmann-ceo-in-den-verwaltungsrat-luzerner-kantonalbank-politische-diskussionen-luzerner-regierung-keine-governance-probleme-finma-auflagen"
-        ],
-        "summary": "The Lucerne government sees no governance problem in chief executive Daniel Salzmann joining Luzerner Kantonalbank's board in April 2027, months after he steps down at the end of 2026, according to finews, citing the Luzerner Zeitung. FINMA"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "affirm|acquire|ratepay",
-        "headline": "Affirm agrees to buy Ratepay from Nexi, adding pay-by-invoice in German-speaking markets",
-        "urls": [
-          "https://fintechnews.ch/payments/affirm-acquires-ratepay-nexi-bnpl/86948/"
-        ],
-        "summary": "US payment network Affirm will acquire Ratepay, the German pay-by-invoice provider serving merchants in Germany, Austria and Switzerland, from Italy's Nexi, which is focusing on its core activities. The two also signed a memorandum to widen"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "barclays|launch|riyadh-office",
-        "headline": "Barclays opens a Riyadh office under a Saudi licence and names a local CEO",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/barclays-opens-riyadh-office%3B-names-saudi-ceo"
-        ],
-        "summary": "Barclays has opened an office in Riyadh's King Abdullah Financial District after Saudi Arabia's Capital Market Authority licensed it for investment banking and global markets business, WealthBriefing reported on 10 November. Majed Al Hassou"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "google|ga|gemini-4-carbon",
-        "headline": "Update: Google opens Gemini 4 Carbon to all paying developers at Argon's price",
-        "urls": [
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-        ],
-        "summary": "Two weeks after giving it to cyber defenders, Google made Gemini 4 Carbon, its strongest model, available on 10 November to paying developers and enterprises, at Argon's introductory price of USD 2 per million input tokens and USD 10 per mi"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "anthropic|launch|claude-meetings",
-        "headline": "Anthropic adds Claude Meetings, Whiteboards and Sheets as AI labs build office suites",
-        "urls": [
-          "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
-        ],
-        "summary": "Claude Meetings, in beta on Team and Enterprise plans, joins Google Meet calls as a visible participant and drafts plans and timelines while people talk, according to TechCrunch. It will not join calls with external guests unless an admin a"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "openai|launch|business-hub",
-        "headline": "OpenAI launches a Business Hub so companies can manage how ChatGPT presents them",
-        "urls": [
-          "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/"
-        ],
-        "summary": "OpenAI's Business Hub, in beta, lets companies create verified profiles of their products and services, launch a business agent that answers users' questions, and see limited insights such as profile views, mentions and website clicks, Tech"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "databricks|integration|metric-views-power-bi",
-        "headline": "Databricks now publishes Unity Catalog metric views straight into Power BI semantic models",
-        "urls": [
-          "https://www.databricks.com/blog/unity-catalog-metric-views-now-power-bi-one-unified-governed-semantic-layer-all-your-reporting"
-        ],
-        "summary": "Databricks said on 10 November that metrics defined once in Unity Catalog metric views can be published directly to Power BI semantic models, from Catalog Explorer or a Power BI task that keeps them in sync. Unity Catalog access controls st"
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "finma|ordinance|amlo-finma-revision",
-        "headline": "FINMA publishes its revised anti-money laundering ordinance, in force on 1 January 2027",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "new-york|law|raise-act-registration",
-        "headline": "New York opens RAISE Act registration; frontier AI developers must register by 1 January",
-        "urls": [
-          "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "coinbase|charter|occ-national-trust",
-        "headline": "Coinbase wins final OCC approval for its national trust company",
-        "urls": [
-          "https://fintechnews.ch/fintechusa/coinbase-occ-charter-national-trust-custody/86962/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "ecb|speech|cipollone-digital-euro-cash",
-        "headline": "ECB's Cipollone urges adoption of the digital euro package by year-end",
-        "urls": [
-          "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261110~9422461bad.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "swiss-cash|launch|association",
-        "headline": "Cash industry firms form the Swiss Cash association to defend notes and coins",
-        "urls": [
-          "https://www.finews.com/news/english-news/74367-swisscash-lobby-association-cash-infrastructure-means-of-payment-coins-banknotes-city-of-zurich-fee-transparency"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "embodied-ai|launch|air-humanoid",
-        "headline": "EPFL spin-off Embodied AI unveils AIR, a humanoid robot that learns from demonstrations",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-10/une-spin-off-de-lepfl-devoile-un-robot-humanoide-qui-apprend-au-travail"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "cofra|appoint|ceo-wunderlin",
-        "headline": "Cofra names Schroders Capital's Georg Wunderlin chief executive from April 2027",
-        "urls": [
-          "https://www.finews.com/news/english-news/74406-cofra-georg-wunderlin-new-ceo-schroders-capital-brenninkmeijer-family-private-markets"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "valterna|hire|vontobel-ubs-advisers",
-        "headline": "Valterna hires three from Vontobel and UBS and plans a move to Lucerne",
-        "urls": [
-          "https://www.finews.com/news/english-news/74400-valterna-recruits-client-advisers-from-vontobel-and-ubs-move-to-lucerne"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "eeii-hcp|merger|exclusivity",
-        "headline": "EEII and Haute Capital Partners agree exclusive merger talks until 31 December",
-        "urls": [
-          "https://www.finews.ch/news/finanzplatz/74408-beteiligungsgesellschaften-eeii-und-haute-capital-partners-exklusivitaetsvereinbarung-ende-oktober-angekuendigte-plaene-fuer-einen-zusammenschluss"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-11",
-        "mode": "daily",
-        "key": "sba|study|hslu-bank-history",
-        "headline": "Swiss Bankers Association publishes HSLU research tracing Swiss banks since the 18th century",
-        "urls": [
-          "https://www.finews.ch/news/banken/74402-sbvg-bankiervereinigung-bankengeschichte-hslu"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-12",
         "mode": "daily",
@@ -3964,66 +3711,332 @@
           "https://www.finews.ch/news/finanzplatz/74768-forvis-mazars-antonio-rubino-angelo-accardi-fuehrungsstruktur-ceo-verwaltungsratspraesident"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "finma|report|risk-monitor-2026",
+        "headline": "FINMA's 2026 Risk Monitor flags AI agents, cyber attacks and lax mortgage lending",
+        "urls": [
+          "https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/",
+          "https://www.finews.com/news/english-news/74780-schweizer-finanzmarktaufsicht-warns-of-threats-to-switzerlands-financial-center-from-international-developments-cyberattacks-and-geopolitical-conflicts-and-criticizes-lending-practices-of-many-banks"
+        ],
+        "summary": "FINMA presented its 2026 Risk Monitor on 2 December, expecting credit, cyber and sanctions risks to rise over the next three years. A new section says increasingly autonomous AI models and agents can make poor decisions, leak data and add d"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "avaloq|incident|software-repository",
+        "headline": "Avaloq confirms intruders reached a repository it uses to ship software to banks",
+        "urls": [
+          "https://www.finews.com/news/english-news/74776-avaloq-security-incident-software-repository-cyberattack",
+          "https://www.inside-it.ch/avaloq-meldet-cybervorfall-20261202"
+        ],
+        "summary": "Avaloq detected unauthorised access on 26 November to an internal repository it uses to distribute software to banks, according to finews, which reported the incident on 2 December. Avaloq says the repository held third-party software, comp"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "us-agencies-tech-industry|statement|post-quantum-migration",
+        "headline": "US security agencies and eight tech firms urge a faster move to post-quantum cryptography",
+        "urls": [
+          "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "https://www.pymnts.com/cybersecurity/2026/federal-agencies-push-rapid-cybersecurity-upgrades-amid-rapid-ai-advances/",
+          "https://www.netzwoche.ch/news/2026-12-02/ki-fordert-die-kryptologie-heraus"
+        ],
+        "summary": "The Office of the National Cyber Director, the NSA and CISA said on 2 December that US frontier AI companies have disclosed discoveries affecting some cryptography in use. They see no immediate and widespread threat but want rapid upgrades."
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "hslu-finup|study|independent-asset-managers-ai",
+        "headline": "Swiss independent asset managers try AI in research, but interviews find no agents",
+        "urls": [
+          "https://www.finews.com/news/english-news/74766-ai-readiness-swiss-asset-managers-hslu-study-vsv-tech-fair"
+        ],
+        "summary": "A Lucerne University of Applied Sciences study with Finup found 20 of 41 independent asset managers use AI, 14 of them in investment research, according to finews. Interviews found no firm using AI agents, and only about one in ten applicat"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "bacs|warning|ai-agent-attacks-switzerland",
+        "headline": "Update: AI agents attacked ten Swiss institutions, two financial firms among them",
+        "urls": [
+          "https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme",
+          "https://www.netzwoche.ch/news/2026-12-02/ki-agenten-greifen-zehn-schweizer-institutionen-an"
+        ],
+        "summary": "The Federal Office for Cybersecurity confirmed to SRF reports of AI cyberattacks on ten institutions, six cantonal authorities, two financial companies, an IT service provider and an educational institution. Three succeeded, and the attacks"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "deutsche-bank|select|elliptic-custody-risk",
+        "headline": "Deutsche Bank uses Elliptic to screen wallets for its digital asset custody",
+        "urls": [
+          "https://fintechnews.ch/blockchain_bitcoin/elliptic-deutsche-bank-digital-asset-custody/87546/"
+        ],
+        "summary": "Deutsche Bank has selected Elliptic to provide on-chain risk intelligence for its digital assets risk framework, including the custody service for institutional and corporate clients it announced on 16 September, according to Fintech News S"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "uphold|acquire|dlt-finance",
+        "headline": "Uphold buys DLT Finance to offer banks and brokers regulated tokenised markets",
+        "urls": [
+          "https://fintechnews.ch/blockchain_bitcoin/uphold-dlt-finance-acquisition-tokenisation/87551/"
+        ],
+        "summary": "Uphold has acquired DLT Finance, pairing its European licences with Uphold's custody and liquidity network to serve institutional partners, according to Fintech News Switzerland. DLT Finance handles more than USD 10 billion in trading a yea"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "ubs|scrutiny|us-national-bank-charter",
+        "headline": "US Treasury watchdog reviews bank chartering after Grassley targets UBS's new charter",
+        "urls": [
+          "https://www.grassley.senate.gov/news/news-releases/grassley-raises-questions-over-ubs-banks-us-charter-amid-ongoing-investigation-of-nazi-linked-accounts",
+          "https://www.pymnts.com/legal/bank-regulation/2026/ubs-rejects-senator-chuck-grassley-claims-seeks-bank-charter-review/"
+        ],
+        "summary": "Senate Judiciary chairman Chuck Grassley asked Treasury and the Comptroller of the Currency on 2 December to investigate UBS's recently approved US national bank charter, citing anti-money laundering penalties and the bank's response to his"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "economiesuisse|forecast|2026-12",
+        "headline": "Economiesuisse lifts Swiss growth forecast and expects an SNB rate rise next week",
+        "urls": [
+          "https://www.finews.com/news/english-news/74796-economiesuisse-conjuncture-outlook2027-rudolf-minsch-exchange-rate-rate-decision-snb",
+          "https://statistik.admin.ch/de/konsumentenpreise"
+        ],
+        "summary": "Economiesuisse now expects Swiss GDP to grow 1.9 percent this year, up from a June forecast of 1 percent, and 1.7 percent in 2027, according to finews. Chief economist Rudolf Minsch expects the SNB to raise its policy rate by 0.25 percentag"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "intesa-sanpaolo|antitrust-clearance|monte-dei-paschi",
+        "headline": "Intesa wins Italian antitrust approval for its Monte dei Paschi takeover",
+        "urls": [
+          "https://www.globalbankingandfinance.com/italys-intesa-secures-antitrust-approval-monte-dei-paschi/"
+        ],
+        "summary": "Italy's competition authority cleared Intesa Sanpaolo's EUR 34.5 billion takeover of Monte dei Paschi di Siena on 2 December, according to Reuters. Intesa, which would hold about 13 percent of Generali through MPS, may name at most three in"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "hsbc-private-bank|report|global-families-2026",
+        "headline": "HSBC Private Bank finds most business-owner families keep heirs in the dark",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/entrepreneurs-arent-telling-heirs-about-inheritance-plans--hsbc-private-bank-"
+        ],
+        "summary": "HSBC Private Bank's Global Families report surveyed 3,288 wealthy business owners and founders holding USD 237 billion, according to WealthBriefing. Some 55 percent said their children are unaware or only partly aware of how their wealth wi"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "anthropic-aws|launch|claude-ai-factories-on-premises",
+        "headline": "AWS and Anthropic bring Claude on premises through AWS AI Factories",
+        "urls": [
+          "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "https://claude.com/resources/articles/run-claude-on-premises-via-aws-ai-factories"
+        ],
+        "summary": "AWS and Anthropic said on 2 December that Claude now runs in AWS AI Factories, dedicated infrastructure AWS builds and operates inside a customer's own data centre, through the Amazon Bedrock APIs. Prompts and outputs stay in that data cent"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "salesforce-openai|launch|chatgptforce",
+        "headline": "Salesforce and OpenAI launch ChatGPTforce, putting CRM work inside ChatGPT",
+        "urls": [
+          "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+        ],
+        "summary": "Salesforce and OpenAI announced ChatGPTforce on 2 December. A Salesforce plugin built on Salesforce's new MCP server lets employees review pipeline, prepare meetings and update records by voice in ChatGPT under their existing Salesforce per"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "openai|expansion|dots-plus-eea-uk-switzerland",
+        "headline": "OpenAI opens its dots agents to ChatGPT Plus and to users in Switzerland",
+        "urls": [
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        ],
+        "summary": "OpenAI said on 2 December that dots, its proactive personal agents, now reach ChatGPT Plus worldwide and its plans in the EEA, the UK and Switzerland. With approval, a dot can use logins saved in 1Password or ChatGPT's password manager, and"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "snowflake|results|q3-fy2027",
+        "headline": "Snowflake's product revenue grows 45 percent as its AI tools reach business users",
+        "urls": [
+          "https://finance.yahoo.com/markets/stocks/articles/snowflake-reports-financial-results-third-210500698.html"
+        ],
+        "summary": "Snowflake reported third-quarter product revenue of USD 1.68 billion on 2 December, up 45 percent and its fourth straight quarter of faster growth. Its CoWork assistant for business users is in over 8,500 accounts, and net revenue retention"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "mistral|launch|output-marking-detection",
+        "headline": "Mistral marks its AI output with watermarks and C2PA metadata",
+        "urls": [
+          "https://mistral.ai/news/content-authenticity/"
+        ],
+        "summary": "Mistral said on 2 December that it now marks generated output with an imperceptible watermark and signed metadata following the C2PA standard, with a detection API and a public verification page. Marking is always on in its Vibe app and opt"
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "european-commission|ban-applies|ai-nudification-apps",
+        "headline": "EU AI Act bans on tools generating non-consensual intimate images now apply",
+        "urls": [
+          "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "fca|final-rules|simplified-advice",
+        "headline": "FCA finalises rules to make limited-scope and tiered advice easier to offer",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "ecb|report|digital-euro-progress-2026",
+        "headline": "ECB says its digital euro pilot with 36 payment providers starts in 2027",
+        "urls": [
+          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "eba|dashboard|mrel-2026-06",
+        "headline": "EBA says EUR 247 billion of MREL-eligible liabilities need rolling over within a year",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/latest-eba-mrel-dashboard-shows-stable-requirements-and-continued-preference-bail-resolution"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "basel-stadt|ruling|vpn-us-cloud",
+        "headline": "Update: Basel's finance department appeals ban on moving its VPN to a US cloud",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-11-26/basler-datenschutzbeauftragte-untersagt-vpn-auslagerung-an-us-amerikanischen"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "td-bank|appoint|cowles-chief-ai-officer",
+        "headline": "TD names Google's Jason Cowles chief AI officer from January",
+        "urls": [
+          "https://ca.finance.yahoo.com/news/td-bank-group-appoints-jason-151500488.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "jtc|expansion|zug-office",
+        "headline": "JTC opens a Zug office for its institutional corporate services",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/jtc-expands-switzerland-presence-"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "upliift|acquire|bayo-solutions",
+        "headline": "Upliift buys Bayo Solutions, Swiss maker of software for brokers and fiduciaries",
+        "urls": [
+          "https://www.inside-it.ch/upliift-uebernimmt-pfaeffiker-bayo-solutions-20261202"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "crowd4cash|launch|first-mortgage-brokerage",
+        "headline": "Crowd4Cash moves into first-mortgage brokerage through a partnership with Resolve",
+        "urls": [
+          "https://www.finews.com/news/english-news/74795-crowd4cash-expands-its-offering-to-include-classic-mortgages-distribution-partnership-with-independent-mortgage-broker-resolve"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "tvl-capital|appoint|erzan-leung",
+        "headline": "TVL Capital names ex-Google Sebnem Erzan commercial chief and adds a Coinbase adviser",
+        "urls": [
+          "https://www.finews.com/news/english-news/74791-digital-asset-firm-tvl-capital-bolsters-leadership-with-longtime-google-manager-sebnem-erzan-and-coinbase-custody-security-chief"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-03",
+        "mode": "daily",
+        "key": "banque-richelieu|appoint|poellen-corporate-finance",
+        "headline": "Banque Richelieu hires Andreas Poellen to build corporate finance advisory in Zurich",
+        "urls": [
+          "https://www.finews.com/news/english-news/74803-banque-richelieu-switzerland-offers-entrepreneurs-and-corporate-clients-andreas-poellen-richard-albrecht-klaus-burger"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-02",
-        "event": "FINMA presents its risk monitor, Bern",
-        "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
-        "added": "2026-11-25",
-        "checked": "2026-12-02"
-      },
-      {
-        "date": "2026-12-02",
-        "event": "Swiss consumer prices for November",
-        "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
-        "added": "2026-11-26",
-        "checked": "2026-12-02"
-      },
-      {
         "date": "2026-12-03",
         "event": "UBS publishes its Billionaire Ambitions Report 2026",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-30",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-04",
         "event": "Swiss Re sets out its financial targets for 2027",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-22",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-04",
         "event": "AWS re:Invent closes in Las Vegas",
         "url": "https://aws.amazon.com/events/reinvent/",
         "added": "2026-12-01",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-09",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-09",
         "event": "New Claude projects turn on by default for eligible Team organisations unless an owner opts out",
         "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
         "added": "2026-12-01",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-10",
         "event": "SNB monetary policy assessment",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-03"
       },
       {
         "date": "2026-12-16",
@@ -4147,6 +4160,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-03",
+      "mode": "daily",
+      "overview": "FINMA's 2026 Risk Monitor puts AI agents and cyber attacks on its watch list, Avaloq confirms intruders reached the repository it uses to ship software to banks, and US security agencies and eight tech companies urge a faster move to post-quantum cryptography.",
+      "headlines": [
+        "FINMA's 2026 Risk Monitor flags AI agents, cyber attacks and lax mortgage lending",
+        "Avaloq confirms intruders reached a repository it uses to ship software to banks",
+        "US security agencies and eight tech firms urge a faster move to post-quantum cryptography"
+      ],
+      "audio_url": "audio/signal-2026-12-03.mp3",
+      "duration": 727.75,
+      "slug": "2026-12-03"
+    },
     {
       "date": "2026-12-02",
       "mode": "daily",
@@ -4319,19 +4345,6 @@
       "audio_url": "audio/signal-2026-11-18.mp3",
       "duration": 762.3,
       "slug": "2026-11-18"
-    },
-    {
-      "date": "2026-11-17",
-      "mode": "daily",
-      "overview": "The Fed's Michael Barr warns AI agents could speed bank runs to minutes, Brussels clears UniCredit's takeover of Commerzbank without conditions, and California sues OpenAI over rogue agent incidents.",
-      "headlines": [
-        "Fed's Barr warns AI agents could turn bank runs into minutes-long events",
-        "Update: EU clears UniCredit's takeover of Commerzbank without conditions",
-        "California's attorney general sues OpenAI over rogue AI agent incidents"
-      ],
-      "audio_url": "audio/signal-2026-11-17.mp3",
-      "duration": 746.16,
-      "slug": "2026-11-17"
     }
   ]
 }
