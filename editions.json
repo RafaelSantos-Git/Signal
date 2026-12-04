@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-03T04:51+01:00",
+  "updated": "2026-12-04T04:50+01:00",
   "editions": [
+    {
+      "date": "2026-12-04",
+      "mode": "daily",
+      "slug": "2026-12-04",
+      "title": "Signal · Friday 4 December",
+      "kind": "Daily briefing",
+      "duration": 764.43,
+      "stories": 21,
+      "overview": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption, EU and UK supervisors flag banks' reliance on a few AI providers, and Leonteq's chief executive steps down as its board orders a review.",
+      "path": "d/2026-12-04/",
+      "edition": "d/2026-12-04/edition.json"
+    },
     {
       "date": "2026-12-03",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Anthropic prices a record IPO at USD 83 a share, FINMA introduces a 15-day fintech fast track, and Singapore sets AI missions for finance with a sandbox for agent payments.",
       "path": "d/2026-11-19/",
       "edition": "d/2026-11-19/edition.json"
-    },
-    {
-      "date": "2026-11-18",
-      "mode": "daily",
-      "slug": "2026-11-18",
-      "title": "Signal · Wednesday 18 November",
-      "kind": "Daily briefing",
-      "duration": 762.3,
-      "stories": 24,
-      "overview": "UBS is reported ready to accept Switzerland's tougher capital rules, a leak of 15 million Deutsche Bank files shows its oligarch business ran through Zurich and Geneva, and US officials link a wave of outages to rushed patches of AI-found flaws.",
-      "path": "d/2026-11-18/",
-      "edition": "d/2026-11-18/edition.json"
     }
   ]
 }

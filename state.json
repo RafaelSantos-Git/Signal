@@ -1,221 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-03T04:51+01:00",
+      "daily": "2026-12-04T04:50+01:00",
       "weekly": "2026-11-29T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "mckinsey|report|global-banking-annual-review-2026",
-        "headline": "McKinsey finds Swiss banks more profitable than peers but short of AI scale",
-        "urls": [
-          "https://www.finews.com/news/english-news/74432-global-banking-sector-new-record-profits-swiss-inst"
-        ],
-        "summary": "Banks worldwide raised profits by 7 percent to a record USD 1.3 trillion last year, McKinsey's Global Banking Annual Review 2026 found, and Swiss banks did even better on the back of wealth management. Of about 46,000 customers surveyed in "
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "nvidia|board|huang-future",
-        "headline": "Update: Nvidia's board meets on Jensen Huang's future after a second affair report",
-        "urls": [
-          "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/"
-        ],
-        "summary": "Nvidia's board is preparing to remove chief executive Jensen Huang and could meet as soon as 11 November to decide, according to the Wall Street Journal, as reported by TechCrunch. The New York Times reported on 11 November that Huang had a"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "snb|statement|federal-council-annual-discussion",
-        "headline": "SNB sees no credit crunch and confirms its growth forecasts",
-        "urls": [
-          "https://www.finews.com/news/english-news/74455-swiss-credit-market-assessment-of-the-swiss-national-bank-snb-fall-of-credit-suisse-growth-forecasts-for-the-swis"
-        ],
-        "summary": "At its annual discussion with the Federal Council on 11 November, the Swiss National Bank said domestic lending has kept growing over the past ten years, including after the collapse of Credit Suisse, and that it sees no signs of a credit c"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "blackrock-aladdin|study|ai-adoption-2026",
-        "headline": "Aladdin study finds AI widespread in investment firms but rarely used in decisions",
-        "urls": [
-          "https://fintechnews.ch/aifintech/despite-broad-ai-adoption-in-investment-management-applications-remains-narrow/86975/"
-        ],
-        "summary": "A Forrester Consulting study for BlackRock's Aladdin, polling more than 300 senior decision-makers at asset managers, insurers, pension funds, banks and wealth managers, found 87 percent have deployed AI or set up use cases. Most use it onl"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "selma|appoint|pfister-adviser",
-        "headline": "Selma hires former Swiss Life chief Bruno Pfister to expand AI retirement advice",
-        "urls": [
-          "https://www.finews.com/news/english-news/74435-former-swiss-life-group-ceo-bruno-pfister-advisory-role-swiss-fintech-selm"
-        ],
-        "summary": "Digital wealth manager Selma has appointed Bruno Pfister, Swiss Life's group chief executive from 2008 to 2014, as strategic adviser for its AI-driven pension advice, finews reported. Selma says more than 100,000 people retire in Switzerlan"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "swiss-life|results|9m-2026",
-        "headline": "Swiss Life grows premiums 8 percent as third-party asset inflows slow",
-        "urls": [
-          "https://www.finews.com/news/english-news/74431-insurance-group-swiss-life-first-nine-mon"
-        ],
-        "summary": "Swiss Life said fee income rose 8 percent in local currencies to CHF 2.04 billion in the first nine months and premiums 8 percent to CHF 17.4 billion, with Swiss premiums up 15 percent to CHF 9.4 billion. Net new money in third-party asset "
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "allianz|results|9m-2026",
-        "headline": "Allianz reports a record EUR 14.1 billion nine-month operating profit and raises guidance",
-        "urls": [
-          "https://www.allianz.com/en/mediacenter/news/media-releases/financials/261111-announcement.html"
-        ],
-        "summary": "Allianz said operating profit for the first nine months reached a record EUR 14.1 billion, up from EUR 13.1 billion a year earlier. It raised the upper end of its 2026 target, set at EUR 17.4 billion plus or minus EUR 1 billion, to around E"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "federal-reserve|outlook|waller-50bp-hike",
-        "headline": "Ten-year Treasury yields top 5 percent as Fed's Waller floats a larger hike",
-        "urls": [
-          "https://www.finews.com/news/english-news/74456-inflation-in-the-usa-selloff-in-the-bond-market-yield-on-ten-year-government-bonds-ri"
-        ],
-        "summary": "US consumer prices rose 0.4 percent in October from September, above the 0.3 percent expected. Fed Governor Christopher Waller said on 10 November that a 50-basis-point rise was possible, though futures still price a 25-point move on 9 Dece"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "china|tax|offshore-trusts-back-taxes",
-        "headline": "China's wealthy declare USD 24 billion in back taxes on offshore trusts",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/beijing-tax-clampdown-nets-over-%2424-billion-of-offshore-wealth--media"
-        ],
-        "summary": "Wealthy Chinese have declared more than RMB 160 billion (USD 24 billion) in back taxes tied to offshore trusts, and the authorities collected more than RMB 120 billion of it in October, WealthBriefing reported, citing Xinhua and Bloomberg. "
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "openai|revenue|q3-2026-10bn",
-        "headline": "OpenAI's quarterly revenue passed USD 10 billion for the first time, Bloomberg reports",
-        "urls": [
-          "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/"
-        ],
-        "summary": "OpenAI's third-quarter revenue crossed USD 10 billion, Bloomberg reported citing anonymous sources, according to TechCrunch. That would be an almost 50 percent jump from the USD 6.7 billion reported for the second quarter, with the adjusted"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "databricks|launch|genie-autonomous-plugins",
-        "headline": "Databricks turns Genie into an autonomous coworker and plugs it into Claude and ChatGPT",
-        "urls": [
-          "https://www.databricks.com/blog/new-genie-autonomous-ai-complex-enterprise-work",
-          "https://www.databricks.com/blog/bring-your-business-context-chatgpt-claude-microsoft-copilot-cowork-and-grok-bot"
-        ],
-        "summary": "Databricks said Genie now runs long tasks on its own within guardrails, drawing on Genie Ontology for certified business definitions, while Unity Gateway lets administrators control tool access, trace actions and cap spending. Genie plugins"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "google|launch|gemini-decisions-api",
-        "headline": "Google launches a Gemini Decisions API for fast, scored yes-or-no and rubric judgements",
-        "urls": [
-          "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-        ],
-        "summary": "Google introduced the Gemini Decisions API, powered by a new model, Gemini Decision 1, which evaluates up to 1,000 yes-or-no, multiple-choice and rubric questions in a single pass across text, images, audio, video and PDFs. It returns confi"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "microsoft|security|november-2026-patches",
-        "headline": "Microsoft fixes about 1,090 vulnerabilities, including an Outlook flaw already being exploited",
-        "urls": [
-          "https://www.inside-it.ch/microsoft-behebt-ueber-1000-schwachstellen-20261111"
-        ],
-        "summary": "Microsoft's November security updates cover about 1,090 vulnerabilities across Windows, Office, Exchange Server, Azure and .NET, according to Inside IT, citing the Zero Day Initiative. An Outlook flaw that leaks users' NTLM hashes is under "
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "coreweave|results|q3-2026-prepayments",
-        "headline": "CoreWeave asks customers to prepay as it funds AI capacity without unsecured debt",
-        "urls": [
-          "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/"
-        ],
-        "summary": "CoreWeave reported third-quarter revenue of USD 3.66 billion, up 168 percent, with a USD 709 million net loss and USD 846 million in interest expense, according to TechCrunch. It is asking customers to pay up front, borrowing against specif"
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "liechtenstein|investigation|beneficial-owner-register-cyberattack",
-        "headline": "Liechtenstein commissions an external investigation into the cyberattack on its beneficial owner register",
-        "urls": [
-          "https://www.inside-it.ch/nach-cyberangriff-liechtenstein-zahlt-1%252C6-millionen-fuer-externe-untersuchung-20261111"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "imd|ranking|world-digital-competitiveness-2026",
-        "headline": "Switzerland drops from first to ninth in IMD's digital competitiveness ranking, citing AI",
-        "urls": [
-          "https://www.inside-it.ch/schweiz-faellt-zurueck-bei-digitalisierung-20261111"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "redalpine|fund|rac-viii",
-        "headline": "Zurich venture firm redalpine closes its eighth early-stage fund at USD 250 million",
-        "urls": [
-          "https://fintechnews.ch/funding/redalpine-250m-fund-rac-viii-close/87025/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "accenture|survey|swiss-cybersecurity-ai",
-        "headline": "Accenture survey: 41 percent of Swiss companies already use AI in cybersecurity",
-        "urls": [
-          "https://www.inside-it.ch/schweizer-firmen-ruesten-gegen-ki-angriffe-auf-20261111"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "swiss-post|outsourcing|e-voting-swisscom",
-        "headline": "Swisscom to operate part of Swiss Post's e-voting infrastructure, DNIP reports",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-11/swisscom-exploitera-une-partie-de-linfrastructure-de-vote-electronique-de-la-poste"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "signicat|appoint|fenner-ceo",
-        "headline": "Signicat names Keith Fenner chief executive as AI-driven identity fraud rises",
-        "urls": [
-          "https://fintechnews.ch/aifintech/signicat-keith-fenner-ceo-appointment/87000/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-12",
-        "mode": "daily",
-        "key": "fidelity|listing|buffer-etfs-six",
-        "headline": "Fidelity lists two buffer ETFs on SIX Swiss Exchange",
-        "urls": [
-          "https://www.finews.com/news/english-news/74443-fidelity-buffer-etf-loss-buffer-swiss-exchange-six"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-13",
         "mode": "daily",
@@ -3991,24 +3780,235 @@
           "https://www.finews.com/news/english-news/74803-banque-richelieu-switzerland-offers-entrepreneurs-and-corporate-clients-andreas-poellen-richard-albrecht-klaus-burger"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "finma-fsb-bde|warning|quantum-safe-encryption",
+        "headline": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption",
+        "urls": [
+          "https://www.bde.es/wbe/en/publicaciones/estabilidad-financiera-politica-macroprudencial/informe-estabilidad-financiera/informe-de-estabilidad-financiera-otono-2026.html",
+          "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+          "https://www.insurancejournal.com/news/international/2026/12/03/894391.htm",
+          "https://www.insurancejournal.com/news/international/2026/12/03/894381.htm",
+          "https://www.globalbankingandfinance.com/spain-portugal-eye-quantum-proof-encryption-protect-payments/",
+          "https://www.finma.ch/en/news/2026/07/20260709-mm-am-05-26/"
+        ],
+        "summary": "FINMA said on 3 December that a number of Swiss institutions need to act to prepare for quantum-safe encryption, according to Reuters. The Bank of Spain warned the same day that a quantum-related disruption could interrupt payments, and Mar"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "eba-boe-fca|report|ai-provider-concentration",
+        "headline": "EU and UK supervisors flag banks' reliance on a handful of AI providers",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+          "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026"
+        ],
+        "summary": "The European Banking Authority said on 3 December that 99 percent of EU banks now use AI, up 26 percentage points since 2023, and that reliance on a few mostly non-EU providers creates concentration and dependency risks. A Bank of England a"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "leonteq|departure|ceo-spieler",
+        "headline": "Leonteq's chief executive steps down as the board orders a full review",
+        "urls": [
+          "https://fintechnews.ch/fintech/leonteq-leadership-change-ceo-spieler-widler/87575/",
+          "https://www.swissinfo.ch/eng/finance-banking/leonteq-ceo-steps-down-share-price-falls-by-over-13-per-cent/92483770"
+        ],
+        "summary": "Christian Spieler will leave Leonteq at the end of December after 21 months as chief executive, and chief financial officer Hans Widler will run the Zurich financial firm on an interim basis from 1 January, according to Fintech News Switzer"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "vivox-ai|appoint|axel-weber-advisory-chair",
+        "headline": "Former UBS chairman Axel Weber chairs the advisory board of Vivox AI",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/74814-axel-weber-vivox-ai-beirat"
+        ],
+        "summary": "Axel Weber, UBS chairman from 2012 to 2022, now chairs the advisory board of Vivox AI, a London firm whose AI agents handle financial crime checks such as KYC, sanctions screening and adverse media, according to finews. He is also an invest"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "bcg|report|retail-banking-ai-switching-2026",
+        "headline": "Customers who use AI switch banks up to five times as often, BCG finds",
+        "urls": [
+          "https://www.prnewswire.com/news-releases/customers-who-use-ai-for-financial-decisions-are-up-to-five-times-as-likely-to-switch-banks-302956201.html"
+        ],
+        "summary": "In six of eight markets surveyed, retail customers who use AI for financial decisions moved a product to another bank two and a half to five times as often as others, BCG's Global Retail Banking Report 2026 says. In the UK the figures were "
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "amundi|contingency|cyber-outage-fallbacks",
+        "headline": "Amundi readies fax and analogue phone fallbacks for a long internet outage",
+        "urls": [
+          "https://www.globalbankingandfinance.com/faxes-analogue-phones-europes-largest-fund-manager-readies/"
+        ],
+        "summary": "Europe's largest asset manager would use fax machines and possibly internet-free phones if a cyber attack took the internet down for days, chief investment officer Vincent Mortier told Reuters on 3 December. He called cyber threats among th"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "banco-do-brasil-wise|partnership|multi-currency-account",
+        "headline": "Banco do Brasil launches a multi-currency account built on Wise Platform",
+        "urls": [
+          "https://fintechnews.ch/brazil/banco-do-brasil-wise-platform-multi-currency/87567/"
+        ],
+        "summary": "Banco do Brasil, which serves about 85 million clients, will offer accounts in 13 currencies with international payments and cards in its app, starting with high-income clients, through Wise Platform, according to Fintech News Switzerland. "
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "ubs|report|billionaire-ambitions-2026",
+        "headline": "UBS counts 3,302 billionaires, with Switzerland now just ahead of the UK",
+        "urls": [
+          "https://www.swissinfo.ch/eng/finance-banking/billionaires-are-richer-than-ever-before/92481136"
+        ],
+        "summary": "Billionaire wealth rose by almost a quarter in 2026 to a record USD 19.7 trillion, and their number grew 13 percent to 3,302, UBS's Billionaire Ambitions Report says. Switzerland has 91, whose wealth rose 26 percent to USD 655 billion, seco"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "cembra|targets|2029-investor-day",
+        "headline": "Cembra targets a return on equity above 16 percent by 2029",
+        "urls": [
+          "https://www.finews.ch/news/banken/74805-cembra-ziele-investorentag-ergebnis-2026"
+        ],
+        "summary": "The consumer finance bank told investors on 3 December that it aims for average net revenue growth above 4 percent a year to 2029, cumulative earnings per share growth of 25 to 35 percent and a cost-to-income ratio of at most 38 percent, ac"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "commerzbank-unicredit|egm|board-overhaul-vote",
+        "headline": "Commerzbank calls a 4 February vote on the board overhaul UniCredit wants",
+        "urls": [
+          "https://www.globalbankingandfinance.com/commerzbank-calls-shareholder-vote-february-4-unicredit/"
+        ],
+        "summary": "Commerzbank said on 3 December that UniCredit, its controlling shareholder with a 47.6 percent voting stake, has asked for a withdrawal of confidence in the whole management board, with a separate vote on each director, Reuters reported. Co"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "italy|tax|bank-irap-review",
+        "headline": "Italy may soften planned tax rises on banks after ECB criticism",
+        "urls": [
+          "https://www.globalbankingandfinance.com/italy-ready-review-tax-hikes-banks-following-ecb-criticism/"
+        ],
+        "summary": "Deputy economy minister Maurizio Leo said on 3 December that Italy could adjust a planned increase in the IRAP tax on banks and insurers, mainly for smaller banks, Reuters reported. The draft 2027 budget would take an extra EUR 5.9 billion "
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "td-bank|licence|eu-credit-institution",
+        "headline": "TD nears a European banking licence and hires Natixis's Olivier Delay to lead Europe",
+        "urls": [
+          "https://www.globalbankingandfinance.com/canadas-td-bank-plans-europe-expansion-hires-former-natixis/"
+        ],
+        "summary": "Canada's TD Bank is seeking authorisation as a credit institution in Europe, and chief executive Ray Chun said on 3 December it was on the verge of getting the licence, Reuters reported. Olivier Delay, who spent nearly 18 years at Natixis, "
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "cognition|funding|78bn-valuation",
+        "headline": "Cognition raises over USD 3 billion at a USD 78 billion valuation",
+        "urls": [
+          "https://cognition.com/blog/cognition-at-78b",
+          "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+        ],
+        "summary": "The maker of the Devin coding agent said on 3 December that its revenue run-rate has grown from nearly USD 900 million to over USD 1.4 billion since September, and that about 20 percent of Devin sessions now involve security work. It says C"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "google|release|gemini-api-mid-conversation-instructions",
+        "headline": "Gemini API lets agents take new instructions and tools mid-conversation",
+        "urls": [
+          "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        ],
+        "summary": "Google released in preview on 3 December a way to change system instructions or tools partway through a session in the Gemini API's Interactions API, without invalidating the prompt cache. Until now developers had to rewrite the instruction"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "infomaniak|pricing|public-cloud-2027",
+        "headline": "Infomaniak triples some Swiss cloud prices as AI demand lifts memory costs",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-03/infomaniak-erhoeht-public-cloud-preise"
+        ],
+        "summary": "From 1 January, Infomaniak instances with more than 8 GB of memory will cost three times as much, smaller ones about 30 percent more and GPU instances 50 percent more, Netzwoche reported on 3 December. The provider says DDR5 memory cost 6.2"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "wef|report|future-of-jobs-2027",
+        "headline": "WEF expects AI to add only 400,000 net jobs worldwide by 2032",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-03/ki-duerfte-kaum-mehr-jobs-schaffen-als-vernichten"
+        ],
+        "summary": "Employers surveyed for the World Economic Forum's Future of Jobs Report 2027 expect 217 million jobs to be created and 128 million lost by 2032, Netzwoche reported. AI creates and removes more roles than any other trend but adds only 400,00"
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "bcbs|review|cryptoasset-standard",
+        "headline": "Basel Committee keeps reviewing banks' cryptoasset rules, with an update due in early 2027",
+        "urls": [
+          "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "bacs|guidance|cyber-resilience-methods",
+        "headline": "Federal Office for Cybersecurity publishes two methods to build and assess cyber resilience",
+        "urls": [
+          "https://www.inside-it.ch/bacs-will-cyberresilienz-von-schweizer-firmen-staerken-20261203"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "epfl|research|ai-designed-consensus-protocol",
+        "headline": "EPFL researchers use an AI agent to design a faster consensus protocol",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-03/a-lepfl-un-agent-ia-fait-progresser-linformatique-distribuee"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "comparis|survey|data-trust-2026",
+        "headline": "Swiss trust online banking most with their data, AI services far less, Comparis finds",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-03/schweizer-bevoelkerung-misstraut-ki-gibt-ihr-trotzdem-sensible-daten-preis"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-04",
+        "mode": "daily",
+        "key": "aikido|funding|series-c-4bn",
+        "headline": "Belgian security start-up Aikido raises USD 370 million at a USD 4 billion valuation",
+        "urls": [
+          "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-03",
-        "event": "UBS publishes its Billionaire Ambitions Report 2026",
-        "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
-        "added": "2026-11-30",
-        "checked": "2026-12-03"
-      },
-      {
         "date": "2026-12-04",
         "event": "Swiss Re sets out its financial targets for 2027",
         "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
         "added": "2026-11-22",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "date": "2026-12-04",
@@ -4018,25 +4018,32 @@
         "checked": "2026-12-03"
       },
       {
+        "date": "2026-12-08",
+        "event": "Claude Sonnet 4.6 leaves the model selector on Claude's Free, Pro, Max and Ultra plans",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "added": "2026-12-04",
+        "checked": "2026-12-04"
+      },
+      {
         "date": "2026-12-09",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "date": "2026-12-09",
         "event": "New Claude projects turn on by default for eligible Team organisations unless an owner opts out",
         "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
         "added": "2026-12-01",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "date": "2026-12-10",
         "event": "SNB monetary policy assessment",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       {
         "date": "2026-12-16",
@@ -4160,6 +4167,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-04",
+      "mode": "daily",
+      "overview": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption, EU and UK supervisors flag banks' reliance on a few AI providers, and Leonteq's chief executive steps down as its board orders a review.",
+      "headlines": [
+        "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption",
+        "EU and UK supervisors flag banks' reliance on a handful of AI providers",
+        "Leonteq's chief executive steps down as the board orders a full review"
+      ],
+      "audio_url": "audio/signal-2026-12-04.mp3",
+      "duration": 764.43,
+      "slug": "2026-12-04"
+    },
     {
       "date": "2026-12-03",
       "mode": "daily",
@@ -4332,19 +4352,6 @@
       "audio_url": "audio/signal-2026-11-19.mp3",
       "duration": 706.4,
       "slug": "2026-11-19"
-    },
-    {
-      "date": "2026-11-18",
-      "mode": "daily",
-      "overview": "UBS is reported ready to accept Switzerland's tougher capital rules, a leak of 15 million Deutsche Bank files shows its oligarch business ran through Zurich and Geneva, and US officials link a wave of outages to rushed patches of AI-found flaws.",
-      "headlines": [
-        "Update: UBS prepares to accept tougher Swiss capital rules, Reuters reports",
-        "Leak of 15 million Deutsche Bank files shows oligarch business ran through Switzerland",
-        "US officials link bank and NSA outages to rushed patches of AI-found flaws"
-      ],
-      "audio_url": "audio/signal-2026-11-18.mp3",
-      "duration": 762.3,
-      "slug": "2026-11-18"
     }
   ]
 }
