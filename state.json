@@ -2,218 +2,9 @@
   "log": {
     "last_delivery": {
       "daily": "2026-12-04T04:50+01:00",
-      "weekly": "2026-11-29T04:53+01:00"
+      "weekly": "2026-12-06T04:50+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "nvidia|ceo|huang-resigns",
-        "headline": "Update: Jensen Huang resigns as Nvidia chief; CFO Colette Kress steps in",
-        "urls": [
-          "https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/",
-          "https://www.ictjournal.ch/news/2026-11-12/jensen-huang-quitte-nvidia-avec-effet-immediat",
-          "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/"
-        ],
-        "summary": "Nvidia's board said on 12 November that Jensen Huang, co-founder and chief executive for 33 years, had resigned as president, CEO and director with immediate effect. Colette Kress, chief financial officer since 2013, becomes interim CEO whi"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "urs-rohner|fine|cs-surveillance-false-information",
-        "headline": "Finance ministry fines former Credit Suisse chair Urs Rohner over surveillance affair",
-        "urls": [
-          "https://www.swissinfo.ch/eng/best-of-srg-content/ex-credit-suisse-chair-fined-for-spying-scandals/92369383",
-          "https://www.finews.com/news/english-news/74462-urs-rohner-busse-edf-beschattungsaffaere"
-        ],
-        "summary": "The Federal Department of Finance has penalised Urs Rohner, Credit Suisse chair from 2011 to 2021, for knowingly giving FINMA false information about the bank's surveillance of staff, according to SRF Investigativ and Republik. The order of"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "fnz|restructuring|offices-headcount",
-        "headline": "Wealth platform FNZ cuts jobs and narrows its footprint to core markets",
-        "urls": [
-          "https://www.scottishfinancialnews.com/articles/fnz-to-accelerate-transformation-plans-as-it-announces-plans-to-reduce-headcount",
-          "https://www.moneymarketing.co.uk/news/fnz-cuts-jobs-as-wealth-platform-accelerates-transformation-plan/"
-        ],
-        "summary": "FNZ, which administers USD 2.5 trillion for 30 million investors, said on 12 November it will cut headcount, reduce global and regional overheads and narrow its geographic footprint. Offices in Singapore, the Nordics, Spain, Italy and Franc"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "allocare|acquired|volaris",
-        "headline": "Lucerne wealthtech Allocare joins Constellation Software's Volaris Group",
-        "urls": [
-          "https://www.finews.com/news/english-news/74459-canadian-software-group-acquires-swiss-wealthtech-firm-allocare",
-          "https://www.inside-it.ch/luzerner-allocare-wird-teil-der-volaris-group-20261112"
-        ],
-        "summary": "Allocare, which makes portfolio management, compliance and reporting software for banks, independent wealth managers and family offices, has belonged to Volaris since 1 October, it said on 12 November. It keeps its brand and operational ind"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "rothschild-co|appoint|ctoo-de-ridder",
-        "headline": "Rothschild & Co hires Lombard Odier's technology and operations head as group CTOO",
-        "urls": [
-          "https://www.finews.ch/news/banken/74470-rothschilt-und-co-geoffroy-de-ridder-ctoo"
-        ],
-        "summary": "Rothschild & Co has named Geoffroy de Ridder group chief technology and operations officer, a new role he takes up in December alongside the same post for wealth and asset management, finews reports. He led technology and operations at Lomb"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "avaloq|study|uk-wealth-ai-trust",
-        "headline": "Avaloq: 44 percent of UK investors want AI out of product recommendations",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/uk-wealth-managers-have-higher-client-ratios%2C-admin-takes-up-more-time--avaloq-study"
-        ],
-        "summary": "UK wealth managers handle larger client books and spend more time on administration than peers elsewhere, according to Avaloq research reported by WealthBriefing on 12 November. Ninety percent of UK managers expect AI to benefit the industr"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "hsbc-uk|launch|stripe-tap-to-pay",
-        "headline": "HSBC UK adds Stripe-powered Tap to Pay to its business banking app",
-        "urls": [
-          "https://fintechnews.ch/london/stripe-hsbc-tap-to-pay-uk-small-business/87034/"
-        ],
-        "summary": "Sole traders and small businesses banking with HSBC UK can now accept contactless payments on a compatible smartphone, without a separate card reader, by switching the feature on in the bank's business app, Fintech News Switzerland reports."
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "sba|study|bak-value-added-2025",
-        "headline": "Swiss banks generated CHF 74.5 billion in value added in 2025, SBA study finds",
-        "urls": [
-          "https://www.swissinfo.ch/eng/swiss-economy/swiss-banks-generate-value-added-of-chf-74-5-billion/92368551"
-        ],
-        "summary": "Banks' direct gross value added reached CHF 43.8 billion in 2025, about 5.1 percent of the Swiss total, with 157,700 full-time staff, according to a BAK Economics study for the Swiss Bankers Association reported by Keystone-SDA. With indire"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "zurich-insurance|results|9m-2026",
-        "headline": "Zurich lifts property and casualty premiums 7 percent despite European storm losses",
-        "urls": [
-          "https://www.finews.com/news/english-news/74465-zurich-insurance-earnings-q3-2026-gross-premium-growth"
-        ],
-        "summary": "Gross written premiums in property and casualty rose 7 percent on a comparable basis to USD 42.1 billion in the first nine months, with motor up 14 percent, Zurich said on 12 November. Storms in Switzerland, Germany and Italy raised the cat"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "swiss-franc|markets|carry-squeeze-smi-record",
-        "headline": "Franc rally squeezes carry trades as the SMI sets a record above 15,200",
-        "urls": [
-          "https://www.swissinfo.ch/eng/macroeconomics/swiss-franc-carry-trade-squeeze-adds-fuel-to-haven-rally/92370964",
-          "https://www.swissinfo.ch/eng/swiss-economy/the-smi-sets-a-new-record-high-of-over-15200-points/92372030"
-        ],
-        "summary": "Year-to-date returns from selling the franc against the euro fell to 0.1 percent last week from 3.4 percent at the end of September, Bloomberg reports, after the franc touched 0.91376 per euro, its strongest since May. SNB officials told th"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "metro-bank|sale|formal-sale-process",
-        "headline": "Metro Bank launches a formal sale process as part of a strategic review",
-        "urls": [
-          "https://www.tradingview.com/news/eqs:044b91d99094b:0-announcement-of-strategic-review-including-commencement-of-formal-sale-process/",
-          "https://www.globalbankingandfinance.com/uks-metro-bank-up-sale-part-strategic-review/"
-        ],
-        "summary": "Metro Bank said on 12 November its board is reviewing options, including a formal sale, and that it is in no active discussions with any potential bidder. The UK lender, valued at GBP 1.2 billion before the news according to Reuters, reaffi"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "google|release|gemini-4-hydrogen",
-        "headline": "Google launches Gemini 4 Hydrogen, a fast model for everyday coding and agents",
-        "urls": [
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-          "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/"
-        ],
-        "summary": "Google said on 12 November that Hydrogen scores 51 on the Artificial Analysis Intelligence Index at its default setting, ahead of Gemini 4 Argon's 50, and costs USD 1.50 per million input tokens and USD 7.50 per million output tokens across"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "microsoft|outage|m365-2026-11-12",
-        "headline": "Microsoft 365 outage disrupts Outlook, Teams and Copilot for hours worldwide",
-        "urls": [
-          "https://techcrunch.com/2026/11/12/microsofts-outlook-email-hit-by-new-outage/",
-          "https://www.srf.ch/news/wirtschaft/software-riese-microsoft-stundenlanger-ausfall-beeintraechtigt-outlook-und-teams"
-        ],
-        "summary": "Microsoft said on 12 November that a large number of servers had become unexpectedly unavailable, cutting access to Exchange Online mailboxes in any region, with Teams, SharePoint, Copilot and Defender XDR also hit, TechCrunch reports. Rest"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "fireworks-ai|breach|notion-ai-transcripts",
-        "headline": "Breach at AI host Fireworks exposes Notion AI chat transcripts",
-        "urls": [
-          "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/"
-        ],
-        "summary": "Fireworks AI, which serves open models to developers, said attackers breached its cloud provider and reached a development system holding customers' billing information and some datasets, TechCrunch reports. Notion said about 1 percent of i"
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "united-airlines|restrict|personal-ai-agents",
-        "headline": "United Airlines blocks personal AI agents from booking, citing credential risks",
-        "urls": [
-          "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/"
-        ],
-        "summary": "United said on 12 November it will restrict unauthorised third-party AI agents from its booking and account systems, directly and through agencies and aggregators, warning that shared credentials can lead to unintended purchases or account "
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "t-systems-schweiz|launch|swiss-ai-factory",
-        "headline": "T-Systems Switzerland launches a sovereign AI platform for firms with sensitive data",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-12/t-systems-schweiz-lanciert-plattform-fuer-souveraene-ki"
-        ],
-        "summary": "The Swiss AI Factory combines GPU capacity in T-Systems' Swiss data centres, open-source models and an AI gateway that applies anonymisation, access control and audit logs, Netzwoche reports. Customers choose their models and where data is "
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "revolut|ecb-approval|lithuania-france-transfer",
-        "headline": "ECB approves moving part of Revolut's Lithuanian bank to its new French bank",
-        "urls": [
-          "https://fintechnews.ch/virtual-banking/revolut-ecb-approval-lithuania-france/87031/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "consulting-network-switzerland|study|ai-driven-consulting-2026",
-        "headline": "Swiss consultancies use AI widely; 55 percent see no effect on prices or margins",
-        "urls": [
-          "https://www.inside-it.ch/ki-noch-kein-geschaeft-fuer-schweizer-consultants-20261112"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "epfl|launch|ai-bachelor-2027",
-        "headline": "EPFL will launch a bachelor's degree in artificial intelligence in autumn 2027",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-12/lepfl-lance-un-bachelor-dedie-a-lia-des-la-rentree-2027"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-13",
-        "mode": "daily",
-        "key": "michael-page|report|swiss-salaries-2027",
-        "headline": "Michael Page: Swiss pay broadly flat for 2027, while AI specialists see sharp rises",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-12/schweizer-it-loehne-steigen-besonders-jene-der-ki-profis"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-16",
         "mode": "daily",
@@ -3998,175 +3789,566 @@
           "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "cryptography|weekly|ai-findings-pqc-2026-12-06",
+        "headline": "AI labs find flaws in widely used cryptography as supervisors press banks to migrate",
+        "urls": [
+          "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "https://www.anthropic.com/news/joint-statement-cryptography",
+          "https://www.insurancejournal.com/news/international/2026/12/03/894391.htm",
+          "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        ],
+        "summary": "The US Office of the National Cyber Director, the NSA and CISA said on 2 December that US frontier AI companies had disclosed discoveries affecting some cryptography in use, though they see no immediate and widespread threat. On 5 December "
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "finma|weekly|risk-monitor-supplier-breaches-2026-12-06",
+        "headline": "FINMA flags AI agents and cyber risk as Avaloq and Maerki Baumann disclose breaches",
+        "urls": [
+          "https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/",
+          "https://www.maerki-baumann.ch/en/our-bank/media-releases/cyber-attack-external-it-service-provider",
+          "https://www.finews.com/news/english-news/74776-avaloq-security-incident-software-repository-cyberattack",
+          "https://www.srf.ch/news/wirtschaft/cyberangriffe-zehn-gemeldete-faelle-ki-hackt-sich-in-schweizer-systeme"
+        ],
+        "summary": "FINMA's Risk Monitor 2026, presented on 2 December, expects credit, cyber and sanctions risks to rise over the next three years. A new section says increasingly autonomous AI models and agents can make poor decisions, leak data and add depe"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "eba-esma-boe|weekly|ai-supervision-2026-12-06",
+        "headline": "European supervisors find nearly all banks use AI and plan checks for 2027",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+          "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+          "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
+          "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+          "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+        ],
+        "summary": "The EBA said on 3 December that 99 percent of EU banks now use AI, up 26 percentage points since 2023, and that growing reliance on a small number of mostly non-EU providers creates concentration and dependency risks. ESMA said on 1 Decembe"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "aws-anthropic-openai|weekly|ai-inside-perimeter-2026-12-06",
+        "headline": "AWS brings Claude on premises as frontier AI moves inside bank perimeters",
+        "urls": [
+          "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "https://claude.com/resources/articles/run-claude-on-premises-via-aws-ai-factories",
+          "https://openai.com/index/openai-aws-reinvent-2026/",
+          "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "https://evidentinsights.com/insights"
+        ],
+        "summary": "AWS and Anthropic said on 2 December that Claude now runs in AWS AI Factories, infrastructure AWS builds and operates inside a customer's own data centre, through the same Bedrock APIs. Akbank, Forlex and Petrobras are among the organisatio"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "eu-banks|weekly|consolidation-2026-12-06",
+        "headline": "Europe's big bank deals advance as UniCredit forces a Commerzbank board vote",
+        "urls": [
+          "https://www.globalbankingandfinance.com/commerzbank-calls-shareholder-vote-february-4-unicredit/",
+          "https://www.globalbankingandfinance.com/italys-intesa-secures-antitrust-approval-monte-dei-paschi/",
+          "https://fintechnews.ch/fintechgermany/deutsche-borse-allfunds-eu-approval/87505/"
+        ],
+        "summary": "Commerzbank called an investor vote for 4 February on the board overhaul sought by UniCredit, its controlling shareholder with a 47.6 percent voting stake, which wants confidence withdrawn in the whole management board, Reuters reported on "
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "hslu-finup|study|independent-asset-managers-ai",
+        "headline": "Swiss independent asset managers use AI in research, but none run agents yet",
+        "urls": [
+          "https://www.finews.com/news/english-news/74766-ai-readiness-swiss-asset-managers-hslu-study-vsv-tech-fair"
+        ],
+        "summary": "A Lucerne University of Applied Sciences study with Finup found 20 of 41 independent asset managers use AI, 14 of them in investment research, according to finews. Interviews found no firm using AI agents, and only about one in ten applicat"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "openai|expansion|dots-plus-eea-uk-switzerland",
+        "headline": "OpenAI's dots agents reach Switzerland as US banks move to bar such agents",
+        "urls": [
+          "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "https://www.wpxi.com/news/local/pnc-moves-bar-third-party-ai-agents-transacting-customer-accounts/BHYF3QBF3NE2NI63USTQUO4Y3M/"
+        ],
+        "summary": "OpenAI said on 2 December that dots, its proactive personal agents, now reach ChatGPT Plus and its plans in the EEA, the UK and Switzerland, and can use logins saved in a password manager with the user's approval. PNC will keep third-party "
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "salesforce-openai|launch|chatgptforce",
+        "headline": "Salesforce and OpenAI put CRM work inside ChatGPT with ChatGPTforce",
+        "urls": [
+          "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+        ],
+        "summary": "Salesforce and OpenAI announced ChatGPTforce on 2 December. A Salesforce plugin built on Salesforce's new MCP server lets employees review pipeline, prepare meetings and update records by voice in ChatGPT under their existing Salesforce per"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "bcg|report|retail-banking-ai-switching-2026",
+        "headline": "Customers who use AI switch banks up to five times as often, BCG finds",
+        "urls": [
+          "https://www.prnewswire.com/news-releases/customers-who-use-ai-for-financial-decisions-are-up-to-five-times-as-likely-to-switch-banks-302956201.html"
+        ],
+        "summary": "In six of eight markets surveyed, retail customers who use AI for financial decisions moved a product to another bank two and a half to five times as often as others, BCG's Global Retail Banking Report 2026 says. BCG says the survey shows a"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "wef|appoint|lagarde-president",
+        "headline": "WEF board elects outgoing ECB president Christine Lagarde as its president",
+        "urls": [
+          "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
+          "https://www.finews.ch/news/finanzplatz/74844-wef-christine-lagarde-wahl-praesidentin"
+        ],
+        "summary": "The World Economic Forum's board of trustees elected Christine Lagarde as president on 4 December, SRF reported. She leaves the ECB on 7 February and is expected to take office in the second half of March 2027. The WEF loosened its 12-year "
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "swiss-re|targets|2027-guidance",
+        "headline": "Swiss Re guides to lower 2027 profit and adds a USD 1 billion buyback",
+        "urls": [
+          "https://www.finews.ch/news/versicherungen/74841-swiss-re-guidance-2027-gewinn-ziel"
+        ],
+        "summary": "Swiss Re targets 2027 earnings per share of USD 15, a group net income above USD 4.2 billion, against a USD 4.5 billion target for 2026, finews reported on 4 December. It will buy back up to USD 1 billion of shares from 9 December to the en"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "ubs|scrutiny|us-national-bank-charter",
+        "headline": "US Treasury watchdog reviews chartering after Grassley targets UBS's new US charter",
+        "urls": [
+          "https://www.grassley.senate.gov/news/news-releases/grassley-raises-questions-over-ubs-banks-us-charter-amid-ongoing-investigation-of-nazi-linked-accounts",
+          "https://www.pymnts.com/legal/bank-regulation/2026/ubs-rejects-senator-chuck-grassley-claims-seeks-bank-charter-review/"
+        ],
+        "summary": "Senate Judiciary chairman Chuck Grassley asked Treasury and the Comptroller of the Currency on 2 December to investigate UBS's recently approved US national bank charter, citing anti-money laundering penalties and the bank's response to his"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "berkshire-hathaway|death|warren-buffett",
+        "headline": "Warren Buffett dies at 96, Berkshire Hathaway announces",
+        "urls": [
+          "https://www.berkshirehathaway.com/dec0126.pdf"
+        ],
+        "summary": "Berkshire Hathaway said on 1 December that Warren E. Buffett, its chairman emeritus, died peacefully that day at the age of 96. Chief executive Greg Abel called him the greatest investor of all time. Buffett retired as chairman in September"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "anthropic|delay|next-model-pretraining-pacing-essay",
+        "headline": "Anthropic delays its next model by six weeks as Amodei proposes AI speed limits",
+        "urls": [
+          "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        ],
+        "summary": "Anthropic chief executive Dario Amodei said on 30 November that the company has delayed pretraining its next model by at least six weeks, from November to January, to improve the security of its model weights and the quality of its alignmen"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "openai-apollo|dispute|evaluator-access",
+        "headline": "Apollo Research says OpenAI is narrowing its independent safety testing",
+        "urls": [
+          "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        ],
+        "summary": "Alex Meinke, head of research at Apollo Research, an evaluator OpenAI chose for a safety pilot, said OpenAI has interpreted the full scope of its assessment to be one part of one model's training, TechCrunch reported on 4 December. Mark Che"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "cognition|funding|78bn-valuation",
+        "headline": "Cognition raises over USD 3 billion at a USD 78 billion valuation",
+        "urls": [
+          "https://cognition.com/blog/cognition-at-78b"
+        ],
+        "summary": "The maker of the Devin coding agent said on 3 December that its revenue run-rate has grown from nearly USD 900 million to over USD 1.4 billion since September. It says Citi has deployed Devin across 14,000 engineers and cut technology vendo"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "nvidia|filing|late-10q-huang-probe",
+        "headline": "Nvidia delays its quarterly report as its board investigates Jensen Huang",
+        "urls": [
+          "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        ],
+        "summary": "Nvidia missed the deadline for its quarterly 10-Q filing and filed a notice of late filing, TechCrunch reported on 4 December. The notice says the board is still investigating chief executive Jensen Huang's affair with a former executive at"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "afori|launch|swiss-insurance-brokers",
+        "headline": "Afori brings its AI platform for insurance brokers to Switzerland",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/74833-afori-ki-plattform-versicherungsmakler-software"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "zurich-insurance|appoint|geiger-financial-crime",
+        "headline": "SIX's financial crime compliance head Roman Geiger moves to Zurich Insurance",
+        "urls": [
+          "https://www.finews.com/news/english-news/74835-six-zurich-roman-geiger-head-financial-crime-compliance"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "infomaniak|pricing|public-cloud-2027",
+        "headline": "Infomaniak raises Swiss public cloud prices from 1 January, tripling some",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-03/infomaniak-erhoeht-public-cloud-preise"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "nvidia|expansion|zurich-400-staff",
+        "headline": "Nvidia reportedly plans to grow its Zurich site to about 400 staff",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-11-30/nvidia-baut-seinen-standort-in-zuerich-aus"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "epfl|research|ai-designed-consensus-protocol",
+        "headline": "EPFL researchers use an AI agent to design a faster consensus protocol",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-03/a-lepfl-un-agent-ia-fait-progresser-linformatique-distribuee"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "aikido|funding|series-c-4bn",
+        "headline": "Belgian security start-up Aikido raises USD 370 million at a USD 4 billion valuation",
+        "urls": [
+          "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "FINMA's Risk Monitor 2026 sets expectations for AI agents and flags mortgage exceptions",
+        "urls": [
+          "https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/"
+        ],
+        "summary": "Adds a section on increasingly autonomous AI models and agents, which FINMA expects institutions to assess before deployment and throughout operation, and expects credit, cyber and sanctions risks to rise over three years. It also criticise"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "FINMA says action is required at a number of institutions on quantum-safe encryption",
+        "urls": [
+          "https://www.insurancejournal.com/news/international/2026/12/03/894391.htm"
+        ],
+        "summary": "A FINMA survey of 60 Swiss financial institutions found awareness of the risk but many without concrete strategies or implementation plans for quantum-safe encryption. FINMA wants firms to plan migration well in advance, since data stolen t"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Federal Council appoints former AXA Switzerland chief Fabrizio Petrillo to FINMA's board",
+        "urls": [
+          "https://www.finma.ch/en/news/2026/12/20261204-mm-wechsel-vr/"
+        ],
+        "summary": "Petrillo succeeds Benjamin Gentsch, who steps down on 31 December to take up a mandate in the financial sector abroad."
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "ESMA and national supervisors will examine AI use in investment services in 2027",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+        ],
+        "summary": "Supervisors will review chatbots, tools supporting investment and portfolio decisions, governance and oversight, staff training, the use of third-party and public AI tools, and safeguards against inaccurate outputs and bias, against MiFID I"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EBA finds 99 percent of EU banks use AI and urges post-quantum preparation now",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security"
+        ],
+        "summary": "Flags concentration and dependency risks from a small number of mostly non-EU technology providers and growing use of tokenised deposits and e-money tokens, and says banks need to start preparing now for post-quantum cryptography."
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "US cyber agencies call for a faster move to post-quantum cryptography",
+        "urls": [
+          "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        ],
+        "summary": "Says US frontier AI companies disclosed discoveries affecting some cryptography in use, sees no immediate and widespread threat, and asks industry and government to upgrade digital infrastructure quickly. Anthropic, OpenAI and other large t"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EU AI Act ban on AI that generates non-consensual intimate images applies",
+        "urls": [
+          "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+        ],
+        "summary": "AI systems that generate non-consensual sexually explicit or intimate content, including nudification apps, or child sexual abuse material cannot be placed on the EU market, put into service or used. The Commission also sent requests for in"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "FCA finalises rules to make limited-scope and tiered advice easier to offer",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives"
+        ],
+        "summary": "Firms can offer limited-scope advice on specific decisions, such as investing savings or pension choices, and build tiered ongoing advice services, while advice must still be suitable and in customers' interests. Nineteen firms already have"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "ECB will test a beta digital euro with 36 payment service providers",
+        "urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+        ],
+        "summary": "The Eurosystem will test how the digital euro works in practice with 36 payment service providers and merchants in store, online and on mobile, after selecting connectivity network providers and agreeing to use existing European open standa"
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Basel Committee keeps reviewing banks' cryptoasset rules, with an update due in early 2027",
+        "urls": [
+          "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures"
+        ],
+        "summary": "The Committee is still reviewing targeted elements of its prudential standard for banks' cryptoasset exposures. No change has been decided yet."
+      },
+      {
+        "date": "2026-12-06",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EIOPA sets out a staged rollout of the insurance recovery and resolution rules",
+        "urls": [
+          "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en"
+        ],
+        "summary": "A proportionate, sequential and iterative rollout spreads implementation over time for insurers and national authorities, with coordinated pacing for cross-border groups."
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-04",
-        "event": "Swiss Re sets out its financial targets for 2027",
-        "url": "https://allnews.ch/content/ev%C3%A8nements-cl%C3%A9s-des-semaines-48-%C3%A0-51-7",
-        "added": "2026-11-22",
-        "checked": "2026-12-04"
-      },
-      {
-        "date": "2026-12-04",
-        "event": "AWS re:Invent closes in Las Vegas",
-        "url": "https://aws.amazon.com/events/reinvent/",
-        "added": "2026-12-01",
-        "checked": "2026-12-03"
-      },
-      {
         "date": "2026-12-08",
         "event": "Claude Sonnet 4.6 leaves the model selector on Claude's Free, Pro, Max and Ultra plans",
         "url": "https://support.claude.com/en/articles/12138966-release-notes",
         "added": "2026-12-04",
-        "checked": "2026-12-04"
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-09",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-12-04"
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-09",
         "event": "New Claude projects turn on by default for eligible Team organisations unless an owner opts out",
         "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
         "added": "2026-12-01",
-        "checked": "2026-12-04"
+        "checked": "2026-12-06"
+      },
+      {
+        "date": "2026-12-09",
+        "event": "Swiss Re starts its share buyback of up to USD 1 billion",
+        "url": "https://www.finews.ch/news/versicherungen/74841-swiss-re-guidance-2027-gewinn-ziel",
+        "added": "2026-12-06",
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-10",
         "event": "SNB monetary policy assessment",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-12-04"
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-16",
         "event": "National Council debates the capital rules for UBS",
         "url": "https://www.finews.com/news/english-news/74648-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat",
         "added": "2026-11-29",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-17",
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-01",
         "event": "SBA due diligence code CDB 27 in force (four-month transition)",
         "url": "https://www.swissbanking.ch/en/media-politics/news/cdb-27-revised-code-of-conduct-on-combating-money-laundering-from-2027",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-01",
         "event": "BVG minimum interest rate rises to 2.0 percent",
         "url": "https://www.finews.ch/news/versicherungen/74331-bvg-mindestzins-bundesrat-anhebung-svv",
         "added": "2026-11-08",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-01",
         "event": "Revised FINMA Anti-Money Laundering Ordinance in force",
         "url": "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/",
         "added": "2026-11-15",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-01",
         "event": "New York RAISE Act in force; large frontier AI developers must be registered",
         "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
         "added": "2026-11-15",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-01",
         "event": "FINMA levy for insurance intermediaries rises to CHF 1,575 a year",
         "url": "https://www.finma.ch/en/news/2026/11/20261123-mm-aa-versicherungsvermittler/",
         "added": "2026-11-29",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
+      },
+      {
+        "date": "2027-01-01",
+        "event": "Fabrizio Petrillo joins FINMA's Board of Directors",
+        "url": "https://www.finma.ch/en/news/2026/12/20261204-mm-wechsel-vr/",
+        "added": "2026-12-06",
+        "checked": "2026-12-06"
+      },
+      {
+        "date": "2027-01-01",
+        "event": "Infomaniak's higher public cloud prices take effect",
+        "url": "https://www.netzwoche.ch/news/2026-12-03/infomaniak-erhoeht-public-cloud-preise",
+        "added": "2026-12-06",
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-05",
         "event": "Comments due on the US Section 301 tariff proposals, Switzerland included",
         "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
         "added": "2026-11-29",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-08",
         "event": "SNB preliminary annual result for 2026",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-13",
         "event": "Partners Group assets under management at 31 December",
         "url": "https://www.partnersgroup.com/en/shareholders/financial-calendar",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-14",
         "event": "Basel Committee consultation on technical amendments closes",
         "url": "https://www.bis.org/publications/various-technical-amendments",
         "added": "2026-12-01",
-        "checked": "2026-12-01"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-15",
         "event": "FINMA consultation on Circular 2019/2 (interest rate risks) closes",
         "url": "https://www.finma.ch/en/news/2026/11/20261104-mm-rs-19-02/",
         "added": "2026-11-05",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-25",
         "event": "US hearings on the Section 301 tariff proposals begin",
         "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
         "added": "2026-11-29",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-27",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-01-30",
         "event": "Insurance Recovery and Resolution Directive applies in the EU",
         "url": "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en",
         "added": "2026-12-01",
-        "checked": "2026-12-01"
+        "checked": "2026-12-06"
+      },
+      {
+        "date": "2027-02-04",
+        "event": "Commerzbank shareholder vote on the board overhaul sought by UniCredit",
+        "url": "https://www.globalbankingandfinance.com/commerzbank-calls-shareholder-vote-february-4-unicredit/",
+        "added": "2026-12-06",
+        "checked": "2026-12-06"
       },
       {
         "date": "2027-02-07",
         "event": "Christine Lagarde due to step down; Pablo Hernández de Cos to take over at the ECB, subject to confirmation",
         "url": "https://fintechnews.ch/fintech/ecb-president-de-cos-lagarde-successor/87472/",
         "added": "2026-11-29",
-        "checked": "2026-11-29"
+        "checked": "2026-12-06"
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-06",
+      "mode": "weekly",
+      "overview": "AI labs find weaknesses in widely used cryptography as supervisors press banks to migrate, FINMA flags AI agents while Avaloq and Maerki Baumann disclose breaches, European supervisors map banks' reliance on a few AI providers, AWS brings Claude into customers' own data centres, and Europe's big bank deals take their next steps.",
+      "headlines": [
+        "AI labs find flaws in widely used cryptography as supervisors press banks to migrate",
+        "FINMA flags AI agents and cyber risk as Avaloq and Maerki Baumann disclose breaches",
+        "European supervisors find nearly all banks use AI and plan checks for 2027",
+        "AWS brings Claude on premises as frontier AI moves inside bank perimeters",
+        "Europe's big bank deals advance as UniCredit forces a Commerzbank board vote"
+      ],
+      "audio_url": "audio/signal-2026-12-06-weekly.mp3",
+      "duration": 782.47,
+      "slug": "2026-12-06-weekly"
+    },
     {
       "date": "2026-12-04",
       "mode": "daily",
@@ -4339,19 +4521,6 @@
       "audio_url": "audio/signal-2026-11-20.mp3",
       "duration": 670.54,
       "slug": "2026-11-20"
-    },
-    {
-      "date": "2026-11-19",
-      "mode": "daily",
-      "overview": "Anthropic prices a record IPO at USD 83 a share, FINMA introduces a 15-day fintech fast track, and Singapore sets AI missions for finance with a sandbox for agent payments.",
-      "headlines": [
-        "Update: Anthropic prices its IPO at USD 83 a share, above its range",
-        "FINMA introduces a 15-day fintech fast track and cuts reporting burdens",
-        "Singapore sets AI missions for finance, including safe payments by AI agents"
-      ],
-      "audio_url": "audio/signal-2026-11-19.mp3",
-      "duration": 706.4,
-      "slug": "2026-11-19"
     }
   ]
 }

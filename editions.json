@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-04T04:50+01:00",
+  "updated": "2026-12-06T04:50+01:00",
   "editions": [
+    {
+      "date": "2026-12-06",
+      "mode": "weekly",
+      "slug": "2026-12-06-weekly",
+      "title": "Signal · Sunday 6 December",
+      "kind": "Weekly watch",
+      "duration": 782.47,
+      "stories": 23,
+      "overview": "AI labs find weaknesses in widely used cryptography as supervisors press banks to migrate, FINMA flags AI agents while Avaloq and Maerki Baumann disclose breaches, European supervisors map banks' reliance on a few AI providers, AWS brings Claude into customers' own data centres, and Europe's big bank deals take their next steps.",
+      "path": "d/2026-12-06-weekly/",
+      "edition": "d/2026-12-06-weekly/edition.json"
+    },
     {
       "date": "2026-12-04",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "UBS and the Swiss Bankers Association reject key parts of the banking stability package, the ECB finds gaps in cyber and ICT controls at 92 percent of the banks it supervises, and JPMorgan, Visa and Mastercard say vendor breaches exposed customer data.",
       "path": "d/2026-11-20/",
       "edition": "d/2026-11-20/edition.json"
-    },
-    {
-      "date": "2026-11-19",
-      "mode": "daily",
-      "slug": "2026-11-19",
-      "title": "Signal · Thursday 19 November",
-      "kind": "Daily briefing",
-      "duration": 706.4,
-      "stories": 22,
-      "overview": "Anthropic prices a record IPO at USD 83 a share, FINMA introduces a 15-day fintech fast track, and Singapore sets AI missions for finance with a sandbox for agent payments.",
-      "path": "d/2026-11-19/",
-      "edition": "d/2026-11-19/edition.json"
     }
   ]
 }
