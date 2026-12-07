@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-06T04:50+01:00",
+  "updated": "2026-12-07T04:44+01:00",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "mode": "daily",
+      "slug": "2026-12-07",
+      "title": "Signal · Monday 7 December",
+      "kind": "Daily briefing",
+      "duration": 691.7,
+      "stories": 19,
+      "overview": "HSBC puts its whole technology workforce on cyber defence, Brussels readies its first AI Act cases against OpenAI and Anthropic, and the Federal Council puts post-quantum cryptography on its 2027 digital agenda.",
+      "path": "d/2026-12-07/",
+      "edition": "d/2026-12-07/edition.json"
+    },
     {
       "date": "2026-12-06",
       "mode": "weekly",
@@ -157,18 +169,6 @@
       "overview": "UBS and the bankers' association push back on Swiss capital rules, an AI sell-off follows supervisors' warnings on AI debt, Anthropic closes a record IPO, the ECB finds ICT gaps at 96 percent of banks as AI attacks spread, and US banks make customers liable for their AI agents.",
       "path": "d/2026-11-22-weekly/",
       "edition": "d/2026-11-22-weekly/edition.json"
-    },
-    {
-      "date": "2026-11-20",
-      "mode": "daily",
-      "slug": "2026-11-20",
-      "title": "Signal · Friday 20 November",
-      "kind": "Daily briefing",
-      "duration": 670.54,
-      "stories": 24,
-      "overview": "UBS and the Swiss Bankers Association reject key parts of the banking stability package, the ECB finds gaps in cyber and ICT controls at 92 percent of the banks it supervises, and JPMorgan, Visa and Mastercard say vendor breaches exposed customer data.",
-      "path": "d/2026-11-20/",
-      "edition": "d/2026-11-20/edition.json"
     }
   ]
 }

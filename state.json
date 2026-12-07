@@ -1,7 +1,7 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-04T04:50+01:00",
+      "daily": "2026-12-07T04:44+01:00",
       "weekly": "2026-12-06T04:50+01:00"
     },
     "stories": [
@@ -4151,6 +4151,198 @@
           "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en"
         ],
         "summary": "A proportionate, sequential and iterative rollout spreads implementation over time for insurers and national authorities, with coordinated pacing for cross-border groups."
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "hsbc|pause|non-mandatory-tech-change-cyber",
+        "headline": "HSBC pauses non-essential tech changes to put all tech staff on cyber defence",
+        "urls": [
+          "https://www.crowdfundinsider.com/2026/12/327342-hsbc-shifts-entire-tech-workforce-to-cyber-resilience-amid-rising-ai-attack-concerns/",
+          "https://econotimes.com/HSBC-Puts-Nonmandatory-System-Changes-on-Hold-for-Cybersecurity-Push-1783318"
+        ],
+        "summary": "HSBC has paused non-mandatory system changes and directed all available technology resources to its cyber resilience until the end of 2026, according to a memo from group chief information officer Stuart Riley reported by Sky News on 4 Dece"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "european-commission|proceedings|openai-anthropic-agent-incidents",
+        "headline": "Brussels prepares first AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
+        "urls": [
+          "https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/",
+          "https://wisevoter.com/world/2026/12/06/eu-proceedings-openai-anthropic-ai-act"
+        ],
+        "summary": "The European Commission could open formal proceedings against OpenAI and Anthropic under the AI Act as early as this month, Bloomberg reported on 4 December, citing people familiar with the matter. The cases concern summer incidents in whic"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "federal-council|priorities|digital-switzerland-2027",
+        "headline": "Federal Council makes post-quantum cryptography a Swiss digital priority for 2027",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest"
+        ],
+        "summary": "On 4 December the Federal Council named four focus topics for its Digital Switzerland strategy in 2027, namely AI in education, post-quantum cryptography, digital sovereignty and the launch of the e-ID. A new federal strategy on post-quantu"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "hypothekarbank-lenzburg|launch|3a-vested-benefits-foundations",
+        "headline": "Hypothekarbank Lenzburg launches digital pillar 3a and vested benefits foundations with ElleXX",
+        "urls": [
+          "https://www.finews.ch/news/banken/74837-hypi-lenzburg-vorsorgeloesung-stiftung-ellexx"
+        ],
+        "summary": "Hypothekarbank Lenzburg has put two legally independent foundations into operation, the HBL 3a Vorsorgestiftung and the HBL Freizügigkeitsstiftung, which offer digital solutions for pillar 3a and vested benefits, finews reported on 4 Decemb"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "ecb|standards|digital-euro-epc-qr-vop",
+        "headline": "ECB will reuse European payment standards for digital euro QR codes and payee checks",
+        "urls": [
+          "https://fintechnews.ch/payments/digital-euro-payment-standards-ecb-epc/87598/"
+        ],
+        "summary": "The ECB has signed a memorandum of understanding with the European Payments Council to reuse its QR code standard and its Verification of Payee check for online digital euro payments, Fintech News Switzerland reported on 4 December. The ECB"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "wyden|client|bpce-hexarq",
+        "headline": "Groupe BPCE's crypto unit Hexarq runs its bank brokerage on Wyden's platform",
+        "urls": [
+          "https://fintechnews.ch/blockchain_bitcoin/wyden-hexarq-bpce-crypto-brokerage/87599/"
+        ],
+        "summary": "Hexarq, Groupe BPCE's MiCA-licensed digital asset subsidiary, has become a client of Wyden, whose platform it uses to offer crypto brokerage to customers of Banque Populaire and Caisse d'Epargne, Fintech News Switzerland reported on 4 Decem"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "swiss-life|nomination|frost-chairman",
+        "headline": "Swiss Life nominates former chief executive Patrick Frost to succeed Rolf Dörig as chairman",
+        "urls": [
+          "https://www.cash.ch/news/top-news/swiss-life-nominiert-patrick-frost-als-verwaltungsratsprasidenten-990599"
+        ],
+        "summary": "Swiss Life's board will propose Patrick Frost for election as chairman at the general meeting on 11 May 2027, succeeding Rolf Dörig, whose departure was announced in December 2025, the insurer said on 4 December. Frost was group chief execu"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "jpmorganchase-institute|report|small-business-ai-revenue",
+        "headline": "JPMorganChase Institute finds small firms that keep using AI grow revenue about 4 percent",
+        "urls": [
+          "https://cryptobriefing.com/jpmorgan-institute-ai-small-business-revenue/"
+        ],
+        "summary": "Small businesses that kept using AI tools saw first-year revenue rise by about USD 47,000 on average, roughly 4 percent, in a JPMorganChase Institute study of about 124,000 Chase business accounts published on 3 December, Crypto Briefing re"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "nsa|restrictions|ai-cryptography-research",
+        "headline": "Update: NSA weighs limits on AI code-breaking research as Google, OpenAI and Anthropic pause",
+        "urls": [
+          "https://www.rappler.com/technology/national-security-agency-weighing-restrictions-ai-powered-cryptography-work/"
+        ],
+        "summary": "The US National Security Agency is weighing restrictions on AI-powered cryptography research, including security clearances for sensitive work and a first look at significant findings, Reuters reported on 7 December, citing two people famil"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "anthropic|publication|pretraining-loss-curve-pacing",
+        "headline": "Anthropic publishes its pretraining loss curve in reply to OpenAI's pacing proposal",
+        "urls": [
+          "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        ],
+        "summary": "Jared Kaplan, Anthropic's co-founder and chief science officer, published the company's pretraining loss curve on 4 December, answering OpenAI chief scientist Jakub Pachocki's proposal that labs adopt common limits based on loss. Kaplan arg"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "white-house-ai-task-force|deadline|lab-external-auditors",
+        "headline": "Six frontier labs must hire outside safety auditors by 31 December, Semafor reports",
+        "urls": [
+          "https://explainx.ai/blog/ai-task-force-dec-31-deadline-frontier-labs-safety-teams-external-auditors-semafor-december-2026"
+        ],
+        "summary": "The White House AI task force told SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic to set up internal safety teams and engage external auditors by 31 December, according to Semafor. Independent compliance committees and internal control "
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "anthropic|beta|inference-hooks-file-checks",
+        "headline": "Claude Enterprise lets an organisation's security server block uploads before Claude stores them",
+        "urls": [
+          "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks"
+        ],
+        "summary": "Anthropic put file checks for inference hooks into beta for Claude Enterprise organisations on 4 December. An organisation's AI security server can now allow or deny some files that members upload on claude.ai before they are stored."
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "anthropic|release|claude-code-2026-12-04",
+        "headline": "Claude Code can now run skills in the background and install plugins from git",
+        "urls": [
+          "https://code.claude.com/docs/en/changelog.md"
+        ],
+        "summary": "Claude Code's 4 December release adds Run in background for a running skill in Desktop, cloud and Remote Control sessions, and installs a plugin from a pasted git address. Plugin configuration now refuses options for plugins an organisation"
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "eiopa|consultation|natcat-definitions",
+        "headline": "EIOPA consults on common natural catastrophe definitions for insurance contracts",
+        "urls": [
+          "https://www.eiopa.europa.eu/eiopa-invites-stakeholders-consider-merits-and-limitations-common-natural-catastrophe-definitions-2026-12-04_en"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "boe|reappointment|benjamin-fpc",
+        "headline": "Bank of England reappoints Nathanaël Benjamin to the Financial Policy Committee",
+        "urls": [
+          "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "fca|statement|globacap-liquidation",
+        "headline": "FCA says Globacap Limited has entered creditors' voluntary liquidation",
+        "urls": [
+          "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "isfb|launch|family-officer-certificate-english",
+        "headline": "ISFB launches an English-language Family Officer Certificate in Geneva from February",
+        "urls": [
+          "https://www.wealthbriefing.com/html/article.php/english_dash_language-family-officer-certificate-programme-launched-in-geneva-"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "fit|grants|digital-grants-2026-12",
+        "headline": "Vaud's FIT backs Lausanne start-up NativeAI, which masks client data sent to AI tools",
+        "urls": [
+          "https://www.startupticker.ch/en/news/nativeai-nevertwice-querano-and-pilae-awarded-fit-digital-grants"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-07",
+        "mode": "daily",
+        "key": "rain|acquisition|dipocket",
+        "headline": "Bank of Lithuania approves US payments firm Rain's purchase of e-money firm DiPocket",
+        "urls": [
+          "https://fintechnews.ch/payments/rain-acquires-dipocket-lithuania-eu/87609/"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -4164,11 +4356,18 @@
         "checked": "2026-12-06"
       },
       {
+        "date": "2026-12-08",
+        "event": "Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max and Ultra plans",
+        "url": "https://claude.com/changelog",
+        "added": "2026-12-07",
+        "checked": "2026-12-07"
+      },
+      {
         "date": "2026-12-09",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-07"
       },
       {
         "date": "2026-12-09",
@@ -4189,7 +4388,14 @@
         "event": "SNB monetary policy assessment",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-07"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The standalone Claude Design site closes; projects now live in Claude",
+        "url": "https://claude.com/changelog",
+        "added": "2026-12-07",
+        "checked": "2026-12-07"
       },
       {
         "date": "2026-12-16",
@@ -4334,6 +4540,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-07",
+      "mode": "daily",
+      "overview": "HSBC puts its whole technology workforce on cyber defence, Brussels readies its first AI Act cases against OpenAI and Anthropic, and the Federal Council puts post-quantum cryptography on its 2027 digital agenda.",
+      "headlines": [
+        "HSBC pauses non-essential tech changes to put all tech staff on cyber defence",
+        "Brussels prepares first AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
+        "Federal Council makes post-quantum cryptography a Swiss digital priority for 2027"
+      ],
+      "audio_url": "audio/signal-2026-12-07.mp3",
+      "duration": 691.7,
+      "slug": "2026-12-07"
+    },
     {
       "date": "2026-12-06",
       "mode": "weekly",
@@ -4508,19 +4727,6 @@
       "audio_url": "audio/signal-2026-11-22-weekly.mp3",
       "duration": 726.15,
       "slug": "2026-11-22-weekly"
-    },
-    {
-      "date": "2026-11-20",
-      "mode": "daily",
-      "overview": "UBS and the Swiss Bankers Association reject key parts of the banking stability package, the ECB finds gaps in cyber and ICT controls at 92 percent of the banks it supervises, and JPMorgan, Visa and Mastercard say vendor breaches exposed customer data.",
-      "headlines": [
-        "UBS and the Swiss Bankers Association reject key parts of the banking stability package",
-        "ECB finds gaps in cyber, third-party and ICT controls at 92 percent of banks",
-        "JPMorgan, Visa and Mastercard say vendors' breaches exposed some customer data"
-      ],
-      "audio_url": "audio/signal-2026-11-20.mp3",
-      "duration": 670.54,
-      "slug": "2026-11-20"
     }
   ]
 }
