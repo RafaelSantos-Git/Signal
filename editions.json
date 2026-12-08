@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-07T04:44+01:00",
+  "updated": "2026-12-08T04:44+01:00",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "mode": "daily",
+      "slug": "2026-12-08",
+      "title": "Signal · Tuesday 8 December",
+      "kind": "Daily briefing",
+      "duration": 767.39,
+      "stories": 23,
+      "overview": "Standard Chartered shuts its digital banking after attempted cyberattacks, UK authorities set a timetable for tokenised markets, and unemployment among Swiss bank staff rises almost 20 percent.",
+      "path": "d/2026-12-08/",
+      "edition": "d/2026-12-08/edition.json"
+    },
     {
       "date": "2026-12-07",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "After a quiet weekend, a mathematician's claim to have proved the Riemann hypothesis with Claude, the UBS capital bill reaching a National Council committee and OpenAI's proposal for measuring AI progress lead this morning.",
       "path": "d/2026-11-23/",
       "edition": "d/2026-11-23/edition.json"
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "weekly",
-      "slug": "2026-11-22-weekly",
-      "title": "Signal · Sunday 22 November",
-      "kind": "Weekly watch",
-      "duration": 726.15,
-      "stories": 25,
-      "overview": "UBS and the bankers' association push back on Swiss capital rules, an AI sell-off follows supervisors' warnings on AI debt, Anthropic closes a record IPO, the ECB finds ICT gaps at 96 percent of banks as AI attacks spread, and US banks make customers liable for their AI agents.",
-      "path": "d/2026-11-22-weekly/",
-      "edition": "d/2026-11-22-weekly/edition.json"
     }
   ]
 }
