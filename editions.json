@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-08T04:44+01:00",
+  "updated": "2026-12-09T04:48+01:00",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "mode": "daily",
+      "slug": "2026-12-09",
+      "title": "Signal · Wednesday 9 December",
+      "kind": "Daily briefing",
+      "duration": 758.71,
+      "stories": 25,
+      "overview": "UBS weighs cost cuts and bank partnerships before next week's capital vote, Brussels names AWS and Azure the first cloud gatekeepers, and the US bank lobby sets terms for AI agents in customer accounts.",
+      "path": "d/2026-12-09/",
+      "edition": "d/2026-12-09/edition.json"
+    },
     {
       "date": "2026-12-08",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Julius Baer posts a record ten-month profit, US banks tighten controls on their own AI agents, and Nvidia brings back Jensen Huang.",
       "path": "d/2026-11-24/",
       "edition": "d/2026-11-24/edition.json"
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "daily",
-      "slug": "2026-11-23",
-      "title": "Signal · Monday 23 November",
-      "kind": "Daily briefing",
-      "duration": 668.08,
-      "stories": 18,
-      "overview": "After a quiet weekend, a mathematician's claim to have proved the Riemann hypothesis with Claude, the UBS capital bill reaching a National Council committee and OpenAI's proposal for measuring AI progress lead this morning.",
-      "path": "d/2026-11-23/",
-      "edition": "d/2026-11-23/edition.json"
     }
   ]
 }
