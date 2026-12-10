@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-09T04:48+01:00",
+  "updated": "2026-12-10T04:46+01:00",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "mode": "daily",
+      "slug": "2026-12-10",
+      "title": "Signal · Thursday 10 December",
+      "kind": "Daily briefing",
+      "duration": 733.91,
+      "stories": 19,
+      "overview": "The ECB will inspect banks' data-centre lending next year, the Fed raises rates to 4 to 4.25 percent on the eve of the SNB's decision, and Google takes its Gemini business agent worldwide.",
+      "path": "d/2026-12-10/",
+      "edition": "d/2026-12-10/edition.json"
+    },
     {
       "date": "2026-12-09",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "A National Council committee backs 90 percent capital cover for UBS's foreign units, the SNB explores a Swiss Financial Ledger with eight partners, and the UK's cyber centre reports a rise in attacks by autonomous AI tools.",
       "path": "d/2026-11-25/",
       "edition": "d/2026-11-25/edition.json"
-    },
-    {
-      "date": "2026-11-24",
-      "mode": "daily",
-      "slug": "2026-11-24",
-      "title": "Signal · Tuesday 24 November",
-      "kind": "Daily briefing",
-      "duration": 734.24,
-      "stories": 22,
-      "overview": "Julius Baer posts a record ten-month profit, US banks tighten controls on their own AI agents, and Nvidia brings back Jensen Huang.",
-      "path": "d/2026-11-24/",
-      "edition": "d/2026-11-24/edition.json"
     }
   ]
 }
