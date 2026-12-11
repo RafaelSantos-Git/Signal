@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-10T04:46+01:00",
+  "updated": "2026-12-11T04:54+01:00",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "mode": "daily",
+      "slug": "2026-12-11",
+      "title": "Signal · Friday 11 December",
+      "kind": "Daily briefing",
+      "duration": 687.29,
+      "stories": 25,
+      "overview": "The SNB holds at zero, EU negotiators agree the rules for a digital euro, and Avaloq moves the banks it runs onto Oracle's cloud.",
+      "path": "d/2026-12-11/",
+      "edition": "d/2026-12-11/edition.json"
+    },
     {
       "date": "2026-12-10",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "FINMA calls UBS's resolution strategy executable, Switzerland's cyber office reports the first successful AI-agent attacks on Swiss firms, and Washington proposes tariffs of up to 15 percent on Swiss goods, citing the franc.",
       "path": "d/2026-11-26/",
       "edition": "d/2026-11-26/edition.json"
-    },
-    {
-      "date": "2026-11-25",
-      "mode": "daily",
-      "slug": "2026-11-25",
-      "title": "Signal · Wednesday 25 November",
-      "kind": "Daily briefing",
-      "duration": 715.77,
-      "stories": 21,
-      "overview": "A National Council committee backs 90 percent capital cover for UBS's foreign units, the SNB explores a Swiss Financial Ledger with eight partners, and the UK's cyber centre reports a rise in attacks by autonomous AI tools.",
-      "path": "d/2026-11-25/",
-      "edition": "d/2026-11-25/edition.json"
     }
   ]
 }
