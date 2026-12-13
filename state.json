@@ -2,253 +2,9 @@
   "log": {
     "last_delivery": {
       "daily": "2026-12-11T04:54+01:00",
-      "weekly": "2026-12-06T04:50+01:00"
+      "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "ubs-sba|consultation-response|banking-stability-package",
-        "headline": "UBS and the Swiss Bankers Association reject key parts of the banking stability package",
-        "urls": [
-          "https://www.swissbanking.ch/en/media-politics/press-releases/banking-stability-the-sba-calls-for-fundamental-corrections-to-reform-package",
-          "https://www.ubs.com/global/en/our-firm/bankingstability.html",
-          "https://investrends.ch/aktuell/news/ubs-verlangt-substanzielle-aenderungen-an-neuer-bankenregulierung/"
-        ],
-        "summary": "In consultation responses published on 19 November, UBS said it rejects significant portions of the Federal Council's third too-big-to-fail package, and the Swiss Bankers Association called it excessive and unbalanced. Both oppose wider FIN"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "ecb|srep|2027-requirements-priorities",
-        "headline": "ECB finds gaps in cyber, third-party and ICT controls at 92 percent of banks",
-        "urls": [
-          "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261119~4cb883c88e.en.html"
-        ],
-        "summary": "Publishing its 2026 supervisory review of 108 banks on 19 November, the ECB kept overall CET1 requirements and guidance broadly stable at 11.3 percent of risk-weighted assets for 2027, against 11.2 percent for 2026. Operational and ICT risk"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "jpmorgan-visa-mastercard|breach|third-party-vendors",
-        "headline": "JPMorgan, Visa and Mastercard say vendors' breaches exposed some customer data",
-        "urls": [
-          "https://abcnews.com/US/jpmorgan-chase-reports-cyberattack-party-service-providers/story?id=138287705",
-          "https://qz.com/hackers-leak-visa-mastercard-jpmorgan-data-vendors-111926"
-        ],
-        "summary": "JPMorganChase said on 19 November that third parties providing services to it were the target of a cyberattack, and that attackers accessed marketing data that may include customer names and email addresses. Mastercard reported exposed emai"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "eba|report|risk-assessment-autumn-2026",
-        "headline": "EBA says EU banks already make extensive use of frontier AI models",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-continue-display-resilience-amid-sovereign-debt-pressures-borrower-vulnerabilities-and"
-        ],
-        "summary": "In its Autumn 2026 Risk Assessment Report, published on 19 November, the EBA said banks expect AI to improve productivity and already use frontier models to detect system weaknesses and strengthen controls. It warned that AI may raise expos"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "six|launch|rivero-amiko-disputes",
-        "headline": "SIX starts using Rivero's Amiko for debit card fraud and dispute claims",
-        "urls": [
-          "https://fintechnews.ch/payments/rivero-amiko-six-card-dispute-go-live/87178/"
-        ],
-        "summary": "SIX has launched Amiko, the fraud recovery and dispute platform of Swiss fintech Rivero, for its debit card business, starting with one partner bank and expanding in phases. Cardholders report fraud or dispute a payment in the debiX+ app, g"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "twint|pricing|hybrid-merchant-model",
-        "headline": "Twint adds a hybrid merchant fee and a tool comparing payment costs",
-        "urls": [
-          "https://www.finews.com/news/english-news/74574-twint-basis-hybrid-model-transaction-costs-markus-kilb-payments-merchants"
-        ],
-        "summary": "Merchants with a direct Twint contract can keep the Basis model at 1.3 percent per transaction or choose a new Hybrid model: a flat 9 rappen below CHF 10, and 0.99 percent plus 9 rappen from CHF 10, according to finews. Twint also launched "
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "tether|investment|scrypt",
-        "headline": "Tether invests in Swiss platform Scrypt to expand stablecoin payments for institutions",
-        "urls": [
-          "https://www.finews.ch/news/finanzplatz/74586-tether-scrypt-investition-beteiligung-stablecoins-digitalassets-krypto"
-        ],
-        "summary": "Scrypt, a Swiss platform for round-the-clock trading, payments and custody of crypto assets, announced a strategic investment by Tether, issuer of the largest dollar stablecoin, according to finews. The funds are to support its expansion in"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "ubs|offshoring|group-functions-india",
-        "headline": "UBS to move hundreds of group function roles from Europe to India, Bloomberg reports",
-        "urls": [
-          "https://www.swissinfo.ch/eng/finance-banking/ubs-to-offshore-hundreds-of-roles-to-india/92407836"
-        ],
-        "summary": "UBS plans to shift hundreds of roles in finance, operations, risk control, compliance, legal and human resources to India over the next couple of years, according to Bloomberg, as reported by swissinfo. Most are junior to mid-level roles no"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "norges-bank|sale|uetlihof",
-        "headline": "Update: UBS property funds buy the Üetlihof for CHF 850 million",
-        "urls": [
-          "https://www.finews.com/news/english-news/74590-ubs-funds-acquire-uetlihof-zurich-norwegian-sovereign-wealth-fund-850-million"
-        ],
-        "summary": "Norges Bank Investment Management signed an agreement on 19 November to sell the Üetlihof office complex in Zurich to four Swiss real estate funds of UBS Asset Management for CHF 850 million, according to finews. Closing is planned for Janu"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "postfinance|results|9m-2026",
-        "headline": "PostFinance lifts nine-month operating profit by CHF 58 million to CHF 282 million",
-        "urls": [
-          "https://investrends.ch/aktuell/news/postfinance-steigert-betriebsgewinn-nach-neun-monaten-2026-deutlich/"
-        ],
-        "summary": "PostFinance raised its operating result for the first nine months of 2026 by CHF 58 million to CHF 282 million, driven by fee and payment income and lower costs, according to AWP via investrends. Interest income remained under pressure from"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "ing|strategy|wealth-double-revenues",
-        "headline": "ING aims to double wealth revenues within five years as it expands private banking",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/ing%27s-strong-wealth-management-ambitions-in-view-with-wider-footprint-"
-        ],
-        "summary": "ING wants its wealth business to double revenues in five years, about 15 percent growth a year, Anneka Treon, its global head of private banking, wealth management and investments, told WealthBriefing. The bank opened private banking in Spa"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "anthropic|ipo|trading-debut",
-        "headline": "Update: Anthropic shares close 17 percent above the IPO price on their first day",
-        "urls": [
-          "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-          "https://allnews.ch/content/march%C3%A9s/anthropic-s%E2%80%99envole-%C3%A0-wall-street-pour-son-ipo"
-        ],
-        "summary": "Anthropic's shares traded at USD 111.50 in their first minutes on Nasdaq on 19 November, 33 percent above the USD 83 offer price, according to TechCrunch. They closed up 17.07 percent at USD 97.17 after touching USD 115, according to AFP vi"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "meta|privacy|muse-cross-account-data",
-        "headline": "Meta's Muse agent showed staff other users' messages and bank balances, Reuters reports",
-        "urls": [
-          "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
-        ],
-        "summary": "Meta employees raised concerns in internal posts that the Muse agent mixed up conversations across accounts, surfacing childcare requests, product orders and bank account balances that were not theirs, according to a Reuters report cited by"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "databricks|mitigation|java4shell",
-        "headline": "Databricks restarts clusters to shield customers from the Java4Shell OpenJDK flaw",
-        "urls": [
-          "https://www.databricks.com/blog/java4shell-vulnerability-cve-2026-114938-assessment"
-        ],
-        "summary": "Databricks said on 19 November it had applied a mitigation that disables the vulnerable code in all supported Databricks Runtime versions, taking the rare step of proactively restarting affected clusters, and will release patched runtimes. "
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "european-commission|cyberattack|artex",
-        "headline": "EU Commission confirms cyberattack in which attackers reportedly used the AI tool Artex",
-        "urls": [
-          "https://www.inside-it.ch/eu-kommission-bestaetigt-cyberangriff-20261119"
-        ],
-        "summary": "The European Commission confirmed a cyberattack that disrupted internal platforms, including the Sysper HR system, for more than ten days, according to Politico as reported by Inside IT. CERT-EU detected the campaign in early November, and "
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "google|launch|gemini-mac-computer-use",
-        "headline": "Google lets the Gemini app operate Mac apps, files and websites for users",
-        "urls": [
-          "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
-        ],
-        "summary": "Google added computer use to the Gemini app for Mac on 19 November. Users describe a workflow and Gemini clicks, types and fills in forms across local files, desktop apps and the web in a separate window, while users choose which apps it ma"
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "finma|guidance|portfolio-managers-trustees-07-2026",
-        "headline": "FINMA simplifies supervision of portfolio managers and trustees, dropping its flat CHF 500 fee",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261119-mm-am-07-26/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "canton-zug|policy|m365-confidential-data",
-        "headline": "Canton of Zug lets staff process confidential data in Microsoft 365, tax data excepted",
-        "urls": [
-          "https://www.inside-it.ch/zug-will-vertrauliche-daten-verarbeiten-in-m365-20261119"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "publica|audit|pk-softech-breach",
-        "headline": "Federal pension fund Publica orders an external audit after its supplier's data leak",
-        "urls": [
-          "https://www.admin.ch/en/newnsb/A40p0VPerHSv"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "blkb|reorganisation|risk-management-sidler-exit",
-        "headline": "BLKB creates a separate risk management unit; wealth management head Béatrice Sidler leaves",
-        "urls": [
-          "https://www.finews.ch/news/banken/74564-blkb-risk-management-neuer-geschaeftsbereich-beatrice-sidler-wealth-management"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "amina-bank|launch|staking-sui-near",
-        "headline": "AMINA Bank adds SUI and NEAR, offering staking on ten digital assets",
-        "urls": [
-          "https://fintechnews.ch/blockchain_bitcoin/amina-bank-staking-sui-near-collateral/87171/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "adecco|survey|swiss-ai-agents-2026",
-        "headline": "Adecco: 71 percent of Swiss employees surveyed use AI agents, up from 47 percent",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-19/ki-agenten-verbreiten-sich-im-schweizer-arbeitsalltag"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "basel-landschaft|cyberattack|cantonal-it",
-        "headline": "Cyberattacks on the canton of Basel-Landschaft affect about 20 of its applications",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-20",
-        "mode": "daily",
-        "key": "f5|patch|nginx-five-critical",
-        "headline": "F5 fixes five critical Nginx flaws; 37,768 Swiss servers reportedly run vulnerable versions",
-        "urls": [
-          "https://www.inside-it.ch/kritische-schwachstellen-in-nginx-entdeckt-20261119"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-23",
         "mode": "daily",
@@ -4385,6 +4141,401 @@
           "https://www.finews.com/news/english-news/74942-ubs-uk-fim-business-rebecca-quirk"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "switzerland|weekly|cyberattacks-mobiliar-suppliers-2026-12-13",
+        "headline": "Cyberattacks reach Mobiliar and Swiss suppliers as banks abroad switch systems off",
+        "urls": [
+          "https://www.mobiliar.ch/ueber-uns/medien/medienmitteilung/mobiliar-schraenkt-nach-cyberangriff-digitale-kundendienste-ein",
+          "https://www.ictjournal.ch/news/2026-12-11/en-bref-nestle-bedag-helsana-manor-la-suisse-face-a-une-deferlante-de",
+          "https://www.finews.com/news/english-news/74965-abacus-cyberattack-update-service-recovery-edi-ebusiness-customer-data-cybersecurity",
+          "https://www.insurancejournal.com/news/international/2026/12/07/894799.htm",
+          "https://www.wealthbriefing.com/html/article.php/hargreaves-lansdown-hit-by-data-breach%2C-firm-says-client-money-is-safe",
+          "https://www.admin.ch/en/newnsb/1oSN7wl8OxwR"
+        ],
+        "summary": "Mobiliar said on 11 December that attackers had reached data of more than 10,000 policyholders through an interface it uses to identify customers, and it locked its customer portal and app. The Bern IT provider Bedag reported an AI-assisted"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "ubs|weekly|capital-vote-postponed-2026-12-13",
+        "headline": "Parliament puts off the UBS capital vote to March as US rules ease",
+        "urls": [
+          "https://www.parlament.ch/centers/eparl/sessions/2026%20IV/1-Sessionsprogramm%202026-11-30%202%20N%20DFI.pdf",
+          "https://www.finews.com/news/english-news/74981-ubs-capital-rules-national-council",
+          "https://www.swissinfo.ch/eng/swiss-economy/banks-the-council-of-states-backs-the-public-liquidity-backstop/92518312",
+          "https://www.finews.com/news/english-news/74895-ubs-regulation-adaptation-costs-measures-structure",
+          "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        ],
+        "summary": "The National Council will not debate on 16 December the rule requiring UBS to back its foreign subsidiaries 90 percent with CET1 capital at the parent. The item is gone from the chamber's programme as updated on 11 December, and finews, cit"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "banks-ai-agents|weekly|account-access-terms-2026-12-13",
+        "headline": "Banks set terms for AI agents in accounts as agent credentials arrive",
+        "urls": [
+          "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
+          "https://claude.com/resources/articles/workload-authorization-grant",
+          "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/",
+          "https://fintechnews.ch/payments/amnis-germany-expansion-mcp-ai-assistants/87693/"
+        ],
+        "summary": "The Bank Policy Institute published seven principles on 8 December for AI agents that access bank accounts. Agents should use bank-approved channels instead of customer passwords or screen scraping, carry their own credentials, keep records"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "ecb|weekly|ai-lending-scrutiny-2026-12-13",
+        "headline": "ECB turns AI infrastructure into a credit question for banks",
+        "urls": [
+          "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+          "https://uk.finance.yahoo.com/news/ecb-expands-bank-ai-probe-113852208.html",
+          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        ],
+        "summary": "Frank Elderson, Vice-Chair of the ECB's Supervisory Board, said on 9 December that supervisors will run targeted deep dives and on-site inspections of data-centre lending in 2027, focused on exposures to hyperscalers. Direct data-centre fin"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "digital-euro-tokenisation|weekly|rules-and-timetable-2026-12-13",
+        "headline": "EU agrees digital euro rules as the UK sets a tokenisation timetable",
+        "urls": [
+          "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability",
+          "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "https://www.finews.com/news/english-news/74967-amina-bank-tokenised-money-market-funds-blackrock-ubs"
+        ],
+        "summary": "European Parliament and Council negotiators agreed on 10 December the legal framework for a digital euro, usable online and offline. All payment service providers, banks included, may distribute it, most businesses must accept it, basic ser"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "avaloq-clientis|migration|oracle-cloud-finnova-neo",
+        "headline": "Avaloq moves about 30 banks to Oracle's cloud as Clientis plans Finnova Neo",
+        "urls": [
+          "https://www.inside-it.ch/avaloq-migriert-banken-in-die-oracle-cloud-20261210",
+          "https://www.inside-it.ch/clientis-verlaengert-mit-inventx-20261208"
+        ],
+        "summary": "Avaloq now runs its managed services for banks on Oracle Cloud Infrastructure and has moved about 30 clients, with Swiss banks in an Oracle Dedicated Region on its own servers in a local data centre, according to Inside IT. Clientis Banking"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "databricks|launch|genie-for-financial-services",
+        "headline": "Databricks launches Genie for Financial Services with five ready-made agent engines",
+        "urls": [
+          "https://www.databricks.com/blog/genie-for-financial-services"
+        ],
+        "summary": "Databricks launched Genie for Financial Services on 10 December with five Context Engines for credit risk, finance and treasury, anti-money laundering, insurance underwriting and investment research. Each pairs an agent with an industry ont"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "jpmorgan|launch|ai-market-lab-foundation-models",
+        "headline": "JPMorgan builds an AI lab to train foundation models for trading",
+        "urls": [
+          "https://qz.com/jpmorgan-ai-lab-foundation-models-trading-120926"
+        ],
+        "summary": "JPMorgan Chase is building foundation models in a new AI Market Lab, led by New York University professor Xi Chen, to predict price moves from its market data, Bloomberg reported via Quartz. The bank plans to use the forecasts in market-mak"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "commonwealth-bank|deploy|agentic-data-lineage",
+        "headline": "Commonwealth Bank's lineage agent halves impact analysis time for data changes",
+        "urls": [
+          "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+        ],
+        "summary": "Commonwealth Bank of Australia built an agent that reasons over a graph of its whole data estate and answers lineage questions in natural language, AWS said on 7 December. It cut the time for impact analysis of data changes by more than 50 "
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "snb-fed|rate-decisions|2026-12",
+        "headline": "SNB holds at zero as the Fed raises rates to 4 to 4.25 percent",
+        "urls": [
+          "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        ],
+        "summary": "The SNB left its policy rate at 0 percent on 10 December, as inflation rose from 0.8 percent in August to 1.4 percent in November and it saw initial signs of broader inflation dynamics. A day earlier the Federal Reserve raised its target ra"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "equipe-capital|acquire|gerd-kommer-invest",
+        "headline": "Zug's Equipe Capital buys a majority of German ETF manager Gerd Kommer Invest",
+        "urls": [
+          "https://www.finews.com/news/english-news/74976-equipe-capital-gerd-kommer-invest-acquisition-christoph-lieber-gregor-korte-wealth-management-consolidation"
+        ],
+        "summary": "Equipe Capital, founded by Christoph Lieber and Gregor Korte, signed its first acquisition on 25 November, a majority stake in Munich-based Gerd Kommer Invest, the companies said on 11 December. Gerd Kommer manages about EUR 3.5 billion of "
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "mbaer-merchant-bank|agm|liquidation-revolt",
+        "headline": "MBaer Merchant Bank shareholders vote down the liquidators' accounts and plan",
+        "urls": [
+          "https://www.finews.com/news/english-news/74956-mbaer-merchant-bank-shareholders-meeting-revolt-finma-kellerhals-carrard"
+        ],
+        "summary": "Shareholders of MBaer Merchant Bank in liquidation rejected the 2025 accounts, the opening liquidation balance sheet and the liquidation plan, replaced auditor BDO with Mazars and demanded a meeting to elect a board, FINMA confirmed to fine"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "intesa-sanpaolo|raise-offer|monte-dei-paschi",
+        "headline": "Intesa adds EUR 900 million in cash to its Monte dei Paschi offer",
+        "urls": [
+          "https://www.globalbankingandfinance.com/italys-intesa-pay-cash-mps-shareholders-if-hits-delisting/"
+        ],
+        "summary": "Intesa Sanpaolo will pay Monte dei Paschi shareholders EUR 1.55 in cash per share instead of EUR 1.25, an extra EUR 900 million, if its offer reaches at least 90 percent of the capital and allows a delisting, Reuters reported via Global Ban"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "openai|release|gpt-6-3-astra",
+        "headline": "OpenAI releases GPT-6.3 Astra as a report says its revenue growth stalled",
+        "urls": [
+          "https://openai.com/index/introducing-gpt-6-3-astra",
+          "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        ],
+        "summary": "OpenAI released GPT-6.3 Astra on 11 December, saying it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at a tenth of Fable's cost per task, with API prices unchanged. A day later TechCrunch, citing the Wall Street Journal, r"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "google|expansion|gemini-business-agent-global",
+        "headline": "Google takes its Gemini business agent worldwide, with Claude models inside",
+        "urls": [
+          "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        ],
+        "summary": "Sundar Pichai, chief executive of Google and Alphabet, said on 9 December that the Gemini agent for business is expanding globally. It works inside Workspace and other tools, connects to company data and runs coworker agents called minis, a"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "anthropic|launch|enterprise-controls-duet-2026-12",
+        "headline": "Anthropic adds enterprise security controls and opens Claude Duet outside Europe",
+        "urls": [
+          "https://claude.com/changelog/security-center-is-generally-available",
+          "https://claude.com/changelog/unified-claude-works-with-cmek",
+          "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+          "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        ],
+        "summary": "Anthropic made Security Center generally available for Claude Enterprise on 9 December and extended Unified Claude to customer-managed encryption keys. Claude Tag in Slack became generally available on 8 December, and Claude Duet, its proac"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "td-bank|appoint|cowles-chief-ai-officer",
+        "headline": "TD Bank names Google Cloud's Jason Cowles chief AI officer from 4 January",
+        "urls": [
+          "https://wisevoter.com/world/ca/2026/12/10/td-bank-names-jason-cowles-chief-ai-officer"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "partners-group|appoint|executive-team-2027",
+        "headline": "Partners Group adds its private credit and product heads to the executive team",
+        "urls": [
+          "https://www.finews.com/news/english-news/74970-partners-group-executive-team-andrew-bellis-yves-schneller-private-credit-roberto-cagnati-juri-jenkner-personnel"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "snb|nomination|wildhaber-bank-council",
+        "headline": "SNB proposes economiesuisse chair Silvan Wildhaber for its Bank Council",
+        "urls": [
+          "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261211_2"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "swiss-ai-weeks|results|2026",
+        "headline": "Swiss AI Weeks double to over 11,000 participants, with Apertus at the hackathons",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-11/frequentation-hackathons-apertus-le-bilan-des-swiss-ai-weeks"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "lombard-odier-im|appoint|wiederin-swiss-equities",
+        "headline": "Lombard Odier Investment Managers names Fabian Wiederin head of Swiss equities",
+        "urls": [
+          "https://www.finews.com/news/english-news/74963-lombard-odier-investment-managers-loim-fabian-wiederin-johan-utterman-swiss-equities-appointment"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "openai-mozilla|security|firefox-bugs",
+        "headline": "OpenAI says Mozilla found 146 Firefox bugs in about three weeks with GPT-6 Cyber",
+        "urls": [
+          "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "National Council postpones the UBS capital rules to its March session",
+        "urls": [
+          "https://www.parlament.ch/centers/eparl/sessions/2026%20IV/1-Sessionsprogramm%202026-11-30%202%20N%20DFI.pdf",
+          "https://www.finews.com/news/english-news/74981-ubs-capital-rules-national-council"
+        ],
+        "summary": "Nothing changes yet. The 90 percent CET1 rule for foreign subsidiaries is gone from the National Council's programme as updated on 11 December, and finews, citing the Parliamentary Services, said the budget and EU package debates ran long."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Council of States backs a public liquidity backstop paid for upfront by systemic banks",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-economy/banks-the-council-of-states-backs-the-public-liquidity-backstop/92518312",
+          "https://www.finews.ch/news/banken/74948-sbvg-staenderat-plb-sondersteuer"
+        ],
+        "summary": "Puts the backstop used for Credit Suisse in 2023 into ordinary law, funded by an upfront lump sum from UBS, Raiffeisen, PostFinance and Zürcher Kantonalbank; making UBS pay alone failed by 30 votes to 14. This follows Keystone-SDA, as Parli"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Federal Council finds the Armed Forces can already back the NCSC in severe cyber incidents",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/1oSN7wl8OxwR"
+        ],
+        "summary": "Cyber Command, non-career units included, can support the National Cyber Security Centre under a simplified procedure when an incident amounts to a disaster; other deployments need Federal Council approval."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EU negotiators agree the legal framework for a digital euro",
+        "urls": [
+          "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+        ],
+        "summary": "Banks and other payment service providers may distribute it, most businesses must accept it, basic services are free, holdings are capped by an ECB limit under a Council ceiling, and fees face a euro-area cap."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Commission designates AWS and Azure as the first cloud gatekeepers under the DMA",
+        "urls": [
+          "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+        ],
+        "summary": "Amazon and Microsoft have six months to bring AWS and Azure into line with the Digital Markets Act's obligations, which the Commission says will give business users more choice."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "ECB will inspect banks' data-centre lending and is reviewing their AI cyber plans",
+        "urls": [
+          "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html"
+        ],
+        "summary": "Deep dives and on-site inspections of data-centre lending focused on hyperscalers. The ECB is also analysing significant banks' plans against AI-enabled cyber threats, submitted by the end of October, and has begun asking how ready they are"
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EBA consults on guidelines to cut duplicate supervisory data requests",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-guidelines-supervisory-and-resolution-data-requests"
+        ],
+        "summary": "Common principles for authorities that request bank data beyond EU reporting, plus a public EU repository of such requests from spring 2027."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "EBA sets out its BRRD3 roadmap, with EU-wide crisis simulations from 2028",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive"
+        ],
+        "summary": "Seven new mandates and at least three reviewed standards in four batches from 2027 to 2031, and EU-wide crisis simulations every two years from 2028."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Basel Committee consults on targeted changes to its liquidity risk principles",
+        "urls": [
+          "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and"
+        ],
+        "summary": "Adds four themes to the 2008 principles, namely acute short-term liquidity shocks, the role of central bank facilities, operational readiness to use them, and banks' capacity to monetise assets."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "ESMA asks for evidence on whether the Active Account Requirement works",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement"
+        ],
+        "summary": "Tests whether requiring active accounts at EU clearing houses is cutting reliance on systemic third-country CCPs, after a July review found a gradual but limited shift."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "FCA and Bank of England set a timetable for tokenised wholesale markets",
+        "urls": [
+          "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+        ],
+        "summary": "A permanent regime for tokenised securities by mid-2028, integration with central bank money in 2028, and clarity on safeguarding, collateral and prudential treatment over the coming year."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "Bank of England's new resilience council takes on frontier AI cyber risk",
+        "urls": [
+          "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council"
+        ],
+        "summary": "Four workstreams, among them recovering core banking and payments after severe cyber disruption, and the risks and opportunities of frontier AI for cyber defence."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "PRA finalises higher capital charges for funded reinsurance",
+        "urls": [
+          "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+        ],
+        "summary": "UK life insurers must hold more capital for funded reinsurance, with more ways than first proposed to lower the charge through contractual protections."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "FCA confirms changes to listing rules for closed-ended investment funds",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds"
+        ],
+        "summary": "Stronger safeguards on conflicts of interest, with shareholder voting rights kept. A change to voting on investment policy was dropped, and the FCA will consult again early in 2027."
+      },
+      {
+        "date": "2026-12-13",
+        "mode": "weekly",
+        "key": "",
+        "headline": "US regulators finalise capital rules expected to lower requirements modestly for large banks",
+        "urls": [
+          "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+        ],
+        "summary": "Final Basel III components with one set of calculations for the largest banks, unrealised securities gains and losses counted in capital above USD 100 billion of assets, and an updated G-SIB surcharge. The agencies expect modest decreases f"
       }
     ]
   },
@@ -4392,175 +4543,197 @@
     "events": [
       {
         "date": "2026-12-14",
-        "event": "The standalone Claude Design site closes; projects now live in Claude",
-        "url": "https://claude.com/changelog",
-        "added": "2026-12-07",
-        "checked": "2026-12-09"
-      },
-      {
-        "date": "2026-12-14",
         "event": "Ascend Sport Technologies' planned first trading day on SIX Swiss Exchange",
         "url": "https://www.finews.ch/news/finanzplatz/74863-evonext-ascend-sport-technology-evolva-ipo-boersengang-reverse-merger",
         "added": "2026-12-08",
-        "checked": "2026-12-11"
+        "checked": "2026-12-13"
+      },
+      {
+        "date": "2026-12-14",
+        "event": "The standalone Claude Design site at claude.ai/design closes",
+        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+        "added": "2026-12-13",
+        "checked": "2026-12-13"
       },
       {
         "date": "2026-12-15",
         "event": "European Commission due to present the Quality Jobs Act, with rules on AI at work",
         "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers",
         "added": "2026-12-10",
-        "checked": "2026-12-11"
-      },
-      {
-        "date": "2026-12-16",
-        "event": "National Council debates the capital rules for UBS",
-        "url": "https://www.finews.com/news/english-news/74648-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat",
-        "added": "2026-11-29",
-        "checked": "2026-12-06"
-      },
-      {
-        "date": "2026-12-16",
-        "event": "National Council votes on the capital rules for UBS",
-        "url": "https://www.finews.com/news/english-news/74895-ubs-regulation-adaptation-costs-measures-structure",
-        "added": "2026-12-09",
-        "checked": "2026-12-11"
+        "checked": "2026-12-13"
       },
       {
         "date": "2026-12-17",
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-12-11"
+        "checked": "2026-12-13"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-12-11"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "SBA due diligence code CDB 27 in force (four-month transition)",
         "url": "https://www.swissbanking.ch/en/media-politics/news/cdb-27-revised-code-of-conduct-on-combating-money-laundering-from-2027",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "BVG minimum interest rate rises to 2.0 percent",
         "url": "https://www.finews.ch/news/versicherungen/74331-bvg-mindestzins-bundesrat-anhebung-svv",
         "added": "2026-11-08",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "Revised FINMA Anti-Money Laundering Ordinance in force",
         "url": "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/",
         "added": "2026-11-15",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "New York RAISE Act in force; large frontier AI developers must be registered",
         "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
         "added": "2026-11-15",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "FINMA levy for insurance intermediaries rises to CHF 1,575 a year",
         "url": "https://www.finma.ch/en/news/2026/11/20261123-mm-aa-versicherungsvermittler/",
         "added": "2026-11-29",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "Fabrizio Petrillo joins FINMA's Board of Directors",
         "url": "https://www.finma.ch/en/news/2026/12/20261204-mm-wechsel-vr/",
         "added": "2026-12-06",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-01",
         "event": "Infomaniak's higher public cloud prices take effect",
         "url": "https://www.netzwoche.ch/news/2026-12-03/infomaniak-erhoeht-public-cloud-preise",
         "added": "2026-12-06",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-05",
         "event": "Comments due on the US Section 301 tariff proposals, Switzerland included",
         "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
         "added": "2026-11-29",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-08",
         "event": "SNB preliminary annual result for 2026",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-13",
         "event": "Partners Group assets under management at 31 December",
         "url": "https://www.partnersgroup.com/en/shareholders/financial-calendar",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-14",
         "event": "Basel Committee consultation on technical amendments closes",
         "url": "https://www.bis.org/publications/various-technical-amendments",
         "added": "2026-12-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-15",
         "event": "FINMA consultation on Circular 2019/2 (interest rate risks) closes",
         "url": "https://www.finma.ch/en/news/2026/11/20261104-mm-rs-19-02/",
         "added": "2026-11-05",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-25",
         "event": "US hearings on the Section 301 tariff proposals begin",
         "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
         "added": "2026-11-29",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-27",
         "event": "Federal Reserve rate decision",
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-01-30",
         "event": "Insurance Recovery and Resolution Directive applies in the EU",
         "url": "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en",
         "added": "2026-12-01",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
+      },
+      {
+        "date": "2027-01-31",
+        "event": "EBA consultation on supervisory and resolution data requests closes",
+        "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-guidelines-supervisory-and-resolution-data-requests",
+        "added": "2026-12-13",
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-02-04",
         "event": "Commerzbank shareholder vote on the board overhaul sought by UniCredit",
         "url": "https://www.globalbankingandfinance.com/commerzbank-calls-shareholder-vote-february-4-unicredit/",
         "added": "2026-12-06",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
       },
       {
         "date": "2027-02-07",
         "event": "Christine Lagarde due to step down; Pablo Hernández de Cos to take over at the ECB, subject to confirmation",
         "url": "https://fintechnews.ch/fintech/ecb-president-de-cos-lagarde-successor/87472/",
         "added": "2026-11-29",
-        "checked": "2026-12-06"
+        "checked": "2026-12-13"
+      },
+      {
+        "date": "2027-02-12",
+        "event": "ESMA call for evidence on the Active Account Requirement closes",
+        "url": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
+        "added": "2026-12-13",
+        "checked": "2026-12-13"
+      },
+      {
+        "date": "2027-03-08",
+        "event": "Basel Committee consultation on its liquidity risk principles closes",
+        "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+        "added": "2026-12-13",
+        "checked": "2026-12-13"
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-13",
+      "mode": "weekly",
+      "overview": "Cyberattacks reach Mobiliar and Swiss suppliers, Parliament puts off the UBS capital vote to March, US banks set terms for AI agents in customer accounts, the ECB turns AI infrastructure into a credit question, and the EU agrees its digital euro rules as the UK sets a tokenisation timetable.",
+      "headlines": [
+        "Cyberattacks reach Mobiliar and Swiss suppliers as banks abroad switch systems off",
+        "Parliament puts off the UBS capital vote to March as US rules ease",
+        "Banks set terms for AI agents in accounts as agent credentials arrive",
+        "ECB turns AI infrastructure into a credit question for banks",
+        "EU agrees digital euro rules as the UK sets a tokenisation timetable"
+      ],
+      "audio_url": "audio/signal-2026-12-13-weekly.mp3",
+      "duration": 727.32,
+      "slug": "2026-12-13-weekly"
+    },
     {
       "date": "2026-12-11",
       "mode": "daily",
@@ -4733,19 +4906,6 @@
       "audio_url": "audio/signal-2026-11-27.mp3",
       "duration": 628.97,
       "slug": "2026-11-27"
-    },
-    {
-      "date": "2026-11-26",
-      "mode": "daily",
-      "overview": "FINMA calls UBS's resolution strategy executable, Switzerland's cyber office reports the first successful AI-agent attacks on Swiss firms, and Washington proposes tariffs of up to 15 percent on Swiss goods, citing the franc.",
-      "headlines": [
-        "FINMA approves UBS's recovery plan and calls its resolution strategy executable",
-        "Swiss cyber office reports first successful attacks by AI agents on Swiss firms",
-        "US proposes tariffs of up to 15 percent on Swiss goods, citing the franc"
-      ],
-      "audio_url": "audio/signal-2026-11-26.mp3",
-      "duration": 722.21,
-      "slug": "2026-11-26"
     }
   ]
 }
