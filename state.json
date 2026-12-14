@@ -1,7 +1,7 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-11T04:54+01:00",
+      "daily": "2026-12-14T04:48+01:00",
       "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
@@ -4536,6 +4536,218 @@
           "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
         ],
         "summary": "Final Basel III components with one set of calculations for the largest banks, unrealised securities gains and losses counted in capital above USD 100 billion of assets, and an updated G-SIB surcharge. The agencies expect modest decreases f"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "ecb|design|digital-euro-cryptoagility",
+        "headline": "ECB weighs 'cryptoagility' so the digital euro's encryption can be swapped quickly",
+        "urls": [
+          "https://www.thestar.com.my/tech/tech-news/2026/12/11/ecb-considers-039cryptographic-agility039-to-protect-digital-euro"
+        ],
+        "summary": "Piero Cipollone of the ECB's Executive Board said in Milan on 11 December that the digital euro will be quantum-safe from launch and that the ECB is considering a layer called cryptoagility, so its algorithms can be changed frequently and e"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "zkb|verdict|data-blackmail-former-employees",
+        "headline": "Court convicts two former ZKB employees over stolen client data and blackmail",
+        "urls": [
+          "https://allnews.ch/content/r%C3%A9glementation/chantage-aux-donn%C3%A9es-bancaires-condamnation-de-deux-ex-employ%C3%A9s-de-la-zkb"
+        ],
+        "summary": "The Uster District Court on 11 December sentenced the main defendant, a 24-year-old former ZKB apprentice, to two and a half years in prison, six months of it unsuspended, for breaching banking secrecy, attempted extortion and forgery. A se"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "databricks|release|instructed-retriever-2",
+        "headline": "Databricks releases a small search model that finds evidence for enterprise agents",
+        "urls": [
+          "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"
+        ],
+        "summary": "Databricks said on 11 December that Instructed-Retriever-2, a single small model, writes search queries and reranks results across tables, dashboards, documents and apps such as Slack, Jira and Google Drive, and now runs search in Genie Age"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "swiss-re|study|waymo-claims-2026",
+        "headline": "Swiss Re finds Waymo's driverless cars cause far fewer claims than human drivers",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-ai/swiss-re-self-driving-cars-cause-90-per-cent-fewer-accidents/92525177"
+        ],
+        "summary": "Swiss Re's third study with Waymo, released on 10 December, found property damage claims 93.7 percent lower and injury claims 95.2 percent lower than for human drivers, over more than 354 million kilometres in five US cities, Keystone-SDA r"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "apexx|breach|ryanair-passenger-data",
+        "headline": "Breach at payment provider Apexx exposes data of 500,000 Ryanair passengers",
+        "urls": [
+          "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        ],
+        "summary": "Ryanair said an unauthorised party accessed the database of APEXX, its third-party payment service provider, on or around 3 December, exposing passengers' names, contact details and booking references. No payment data was taken, the airline"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "commonwealth-bank|outage|app-netbank-2026-12-12",
+        "headline": "Commonwealth Bank says Saturday's app and NetBank outage was a technical fault",
+        "urls": [
+          "https://www.commbank.com.au/support/service-updates.html",
+          "https://au.news.yahoo.com/major-aus-bank-hit-outage-073038672.html"
+        ],
+        "summary": "The CommBank app and NetBank were unavailable for some customers on the evening of 12 December, while cards, online payments and ATMs kept working. The bank said the issue was fixed that evening and was not cyber related, and on 13 December"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "snb|statistics|direct-investment-2025",
+        "headline": "Swiss banks pulled CHF 6 billion from foreign subsidiaries in 2025, SNB data show",
+        "urls": [
+          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261211_1"
+        ],
+        "summary": "Companies based in Switzerland invested a net CHF 10 billion in their foreign subsidiaries in 2025, led by manufacturing, while banks withdrew CHF 6 billion and foreign-controlled finance and holding companies CHF 17 billion, the SNB said o"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "gam|board|dinechin-empain-depart-costanzo",
+        "headline": "GAM trims its board as two directors leave and a Gulf adviser joins",
+        "urls": [
+          "https://via.ritzau.dk/pressemeddelelse/15345442/gam-holding-ag?publisherId=90446",
+          "https://www.cash.ch/news/gam-verkleinert-verwaltungsrat-zwei-mitglieder-treten-zuruck-992421"
+        ],
+        "summary": "GAM Holding said on 11 December that Inès de Dinechin and Anne Empain left its board with immediate effect, by mutual agreement, to simplify the group. It will propose Francesco Costanzo, founder and chief executive of Invescore, for electi"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "proton|launch|lumo-code-api",
+        "headline": "Proton releases Lumo Code, an open-source coding agent on Swiss and EU servers",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-11/proton-lance-son-propre-agent-ia-de-developpement-logiciel"
+        ],
+        "summary": "The Geneva company announced Lumo Code on 10 December as an alternative to Claude Code and Codex, ICTjournal reported. It edits code, runs commands and tests, and has permission levels and a review view. With Proton's own models, requests a"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "microsoft|vulnerability|nemesiis-iis-aspnet",
+        "headline": "Swiss cyber office warns as attackers exploit the critical NemesIIS web server flaw",
+        "urls": [
+          "https://www.inside-it.ch/dringliche-warnungen-vor-kritischer-microsoft-luecke-20261211"
+        ],
+        "summary": "Attackers are exploiting NemesIIS (CVE-2026-142748), a .NET Framework flaw that lets unauthenticated attackers run code on IIS web servers with ASP.NET, Inside IT reported on 11 December. Microsoft patched it on 8 December and rates it crit"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "anthropic|release|claude-code-2026-12-11",
+        "headline": "Claude Code adds tracing of system prompts and fixes long commands in cloud sessions",
+        "urls": [
+          "https://code.claude.com/docs/en/changelog#2-1-346"
+        ],
+        "summary": "Version 2.1.346, released on 11 December, can put custom system prompts, error types and tool names on OpenTelemetry trace spans, with prompts off by default. It hides secret header values in 'claude mcp get', keeps Claude Code's own progra"
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "google-mercor|pause|data-labelling-work",
+        "headline": "Google reportedly pauses work with data labeller Mercor amid a distillation dispute",
+        "urls": [
+          "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        ],
+        "summary": "Google, one of Mercor's biggest customers, has paused its work with the AI data labelling start-up, Forbes reported on 12 December, with sources saying the move was unrelated to Mercor's China business. Google declined to comment. Mercor's "
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "federal-council|sanctions|libya-2026-12",
+        "headline": "Federal Council expands Libya sanctions with vessel bans, in force from 12 December",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/t3b1AJLGojuQ"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "fca|asset-freeze|hunter-jones",
+        "headline": "High Court freezes assets of loan-note promoter Hunter Jones at the FCA's request",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "fca|refusal|grosvenor-annex-1",
+        "headline": "FCA refuses money laundering registration to two Grosvenor bridging lenders, which must stop lending",
+        "urls": [
+          "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "latentworlds|funding|seed-usd-31m",
+        "headline": "Zurich's LatentWorlds raises a USD 31 million seed round led by Northzone",
+        "urls": [
+          "https://www.startupticker.ch/en/news/latentworlds-raises-31m-to-build-the-data-infrastructure-stack-for-physical-ai"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "ascend-sport-technology|placing|chf-100m",
+        "headline": "Investors commit CHF 100 million to Ascend Sport Technology ahead of its SIX listing",
+        "urls": [
+          "https://www.startupticker.ch/en/news/investors-commit-chf100-million-to-ascend-ahead-of-its-ipo"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "e-csc|launch|energy-cyber-security-centre",
+        "headline": "About 30 Swiss energy suppliers found an Energy Cyber Security Centre with the NCSC",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/E66TOLtw-BMI"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "epa|study|medical-ai-patents-switzerland",
+        "headline": "Switzerland ranks eighth worldwide for medical AI patents, European Patent Office study finds",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-11/die-schweiz-gehoert-in-der-medizinischen-ki-zur-weltspitze"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "stadt-bern|licences|microsoft-2028-2030",
+        "headline": "Bern seeks CHF 8.07 million for Microsoft licences and plans a digital sovereignty role",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-11/stadt-bern-beantragt-8-millionen-franken-fuer-microsoft-lizenzen"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-14",
+        "mode": "daily",
+        "key": "boldbrain|competition|2026-neosens",
+        "headline": "Neosens wins the ninth Boldbrain Startup Challenge in Lugano",
+        "urls": [
+          "https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -4546,35 +4758,35 @@
         "event": "Ascend Sport Technologies' planned first trading day on SIX Swiss Exchange",
         "url": "https://www.finews.ch/news/finanzplatz/74863-evonext-ascend-sport-technology-evolva-ipo-boersengang-reverse-merger",
         "added": "2026-12-08",
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       },
       {
         "date": "2026-12-14",
         "event": "The standalone Claude Design site at claude.ai/design closes",
         "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
         "added": "2026-12-13",
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       },
       {
         "date": "2026-12-15",
         "event": "European Commission due to present the Quality Jobs Act, with rules on AI at work",
         "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers",
         "added": "2026-12-10",
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       },
       {
         "date": "2026-12-17",
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-12-13"
+        "checked": "2026-12-14"
       },
       {
         "date": "2027-01-01",
@@ -4719,6 +4931,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-14",
+      "mode": "daily",
+      "overview": "A quiet weekend: 12 stories this morning, led by the ECB's plan for a digital euro whose encryption can be swapped quickly, a verdict in the ZKB data blackmail case and a cheaper search model for agents from Databricks.",
+      "headlines": [
+        "ECB weighs 'cryptoagility' so the digital euro's encryption can be swapped quickly",
+        "Court convicts two former ZKB employees over stolen client data and blackmail",
+        "Databricks releases a small search model that finds evidence for enterprise agents"
+      ],
+      "audio_url": "audio/signal-2026-12-14.mp3",
+      "duration": 717.08,
+      "slug": "2026-12-14"
+    },
     {
       "date": "2026-12-13",
       "mode": "weekly",
@@ -4893,19 +5118,6 @@
       "audio_url": "audio/signal-2026-11-29-weekly.mp3",
       "duration": 791.4,
       "slug": "2026-11-29-weekly"
-    },
-    {
-      "date": "2026-11-27",
-      "mode": "daily",
-      "overview": "The Bank of England eases UK bank capital rules while warning on AI financing, euro countries pick Pablo Hernández de Cos to lead the ECB, and SAP weighs at least 10,000 AI-driven job cuts.",
-      "headlines": [
-        "Bank of England eases UK bank capital rules as it warns on AI financing",
-        "Euro countries pick Pablo Hernández de Cos to succeed Lagarde at the ECB",
-        "SAP weighs at least 10,000 job cuts in an AI restructuring, Bloomberg reports"
-      ],
-      "audio_url": "audio/signal-2026-11-27.mp3",
-      "duration": 628.97,
-      "slug": "2026-11-27"
     }
   ]
 }

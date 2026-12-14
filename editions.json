@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-13T04:56+01:00",
+  "updated": "2026-12-14T04:48+01:00",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "mode": "daily",
+      "slug": "2026-12-14",
+      "title": "Signal · Monday 14 December",
+      "kind": "Daily briefing",
+      "duration": 717.08,
+      "stories": 21,
+      "overview": "A quiet weekend: 12 stories this morning, led by the ECB's plan for a digital euro whose encryption can be swapped quickly, a verdict in the ZKB data blackmail case and a cheaper search model for agents from Databricks.",
+      "path": "d/2026-12-14/",
+      "edition": "d/2026-12-14/edition.json"
+    },
     {
       "date": "2026-12-13",
       "mode": "weekly",
@@ -157,18 +169,6 @@
       "overview": "A National Council committee backs 90 percent capital cover for UBS, the SNB starts work on a Swiss Financial Ledger, Swiss and UK agencies report attacks run by AI agents, the Bank of England eases capital as it warns on AI financing, and Washington proposes tariffs on Swiss goods citing the franc.",
       "path": "d/2026-11-29-weekly/",
       "edition": "d/2026-11-29-weekly/edition.json"
-    },
-    {
-      "date": "2026-11-27",
-      "mode": "daily",
-      "slug": "2026-11-27",
-      "title": "Signal · Friday 27 November",
-      "kind": "Daily briefing",
-      "duration": 628.97,
-      "stories": 22,
-      "overview": "The Bank of England eases UK bank capital rules while warning on AI financing, euro countries pick Pablo Hernández de Cos to lead the ECB, and SAP weighs at least 10,000 AI-driven job cuts.",
-      "path": "d/2026-11-27/",
-      "edition": "d/2026-11-27/edition.json"
     }
   ]
 }
