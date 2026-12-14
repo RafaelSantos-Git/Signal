@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T04:48+01:00",
+  "updated": "2026-12-14T04:49+01:00",
   "editions": [
     {
       "date": "2026-12-14",
@@ -10,7 +10,7 @@
       "kind": "Daily briefing",
       "duration": 717.08,
       "stories": 21,
-      "overview": "A quiet weekend: 12 stories this morning, led by the ECB's plan for a digital euro whose encryption can be swapped quickly, a verdict in the ZKB data blackmail case and a cheaper search model for agents from Databricks.",
+      "overview": "After a quiet weekend, the ECB's plan for a digital euro whose encryption can be swapped quickly leads, with a verdict in the ZKB data blackmail case and a cheaper search model for agents from Databricks.",
       "path": "d/2026-12-14/",
       "edition": "d/2026-12-14/edition.json"
     },
