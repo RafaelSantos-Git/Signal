@@ -1,192 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-14T04:49+01:00",
+      "daily": "2026-12-15T04:52+01:00",
       "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "anthropic|proof|riemann-hypothesis-lean",
-        "headline": "An Anthropic mathematician says he proved the Riemann hypothesis with Claude",
-        "urls": [
-          "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-          "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
-        ],
-        "summary": "Levent Alpöge, a mathematician at Anthropic, said on 20 November that working with Claude he had found a proof of the Riemann hypothesis and its generalised form, formalised in the Lean proof language. Several mathematicians, including MIT'"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "ubs|capital-rules|economists-rebuttal",
-        "headline": "UBS capital bill reaches a National Council committee as economists dispute UBS's case",
-        "urls": [
-          "https://www.cash.ch/news/presseschau-vom-wochenende-47-2122-november-987186"
-        ],
-        "summary": "The National Council's economic affairs committee takes up the capital bill for UBS on 23 and 24 November. Over the weekend three economists quoted by the SonntagsZeitung rejected the arguments UBS published on 19 November, according to the"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "openai|proposal|perplexity-pacing-metric",
-        "headline": "OpenAI's chief scientist proposes perplexity as the yardstick for limits on AI progress",
-        "urls": [
-          "https://openai.com/index/perplexity-and-intelligence/",
-          "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/"
-        ],
-        "summary": "In a post on 22 November, Jakub Pachocki, OpenAI's chief scientist, argued that perplexity, a measure of how well a model predicts the next token, should become the shared metric for comparing developers and informing common safety standard"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "standard-bank|automation|genai-risk-assessment-aws",
-        "headline": "Standard Bank automates risk assessments of its generative AI use cases with AWS",
-        "urls": [
-          "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/"
-        ],
-        "summary": "Standard Bank Group scores each generative AI use case against international AI standards and its own policies with an automated assessment built with AWS Professional Services, AWS said on 20 November. A model on Amazon Bedrock checks the "
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "payhawk|funding|series-c-2bn",
-        "headline": "Payhawk raises USD 280 million at a USD 2 billion valuation for finance agents",
-        "urls": [
-          "https://fintechnews.ch/london/payhawk-2-billion-valuation-goldman-sachs/87209/"
-        ],
-        "summary": "The spend management firm's Series C was led by Growth Equity at Goldman Sachs Alternatives, Fintech News Switzerland reported on 20 November. Payhawk plans what it calls a Finance Operating System, in which AI agents do finance work under "
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "titanbay|survey|private-markets-operations-2026",
-        "headline": "Most asset managers say onboarding one wealth distributor takes three months or more",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/operational-complexity-curbs-private-market-distribution--survey"
-        ],
-        "summary": "Among asset managers distributing private market funds through wealth managers and private banks, 58 percent said onboarding a single distributor takes three months or more, according to a Titanbay survey reported by WealthBriefing on 20 No"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "fedpol|proposal|bank-account-register",
-        "headline": "Fedpol investigator calls for a Swiss register of bank accounts",
-        "urls": [
-          "https://www.finanzen.ch/nachrichten/aktien/presseschau-vom-wochenende-47-21-22-november-1036790087"
-        ],
-        "summary": "Urs Geier, head of the state security and criminal organisations division at the Federal Office of Police, told the NZZ am Sonntag that Switzerland needs a bank account register on the European model, according to the AWP press review. It w"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "sspa|statistics|structured-products-q3-2026",
-        "headline": "Swiss structured products turnover slips to CHF 62 billion in the third quarter",
-        "urls": [
-          "https://www.finews.com/news/english-news/74600-sspa-structured-products-third-quarter-2026-georg-von-wattenwyl"
-        ],
-        "summary": "The largest members of the Swiss Structured Products Association turned over CHF 62 billion from July to September, up from CHF 53 billion a year earlier but down from CHF 67 billion in the second quarter and CHF 79 billion in the first, fi"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "close-brothers|trading-update|q1-fy2027",
-        "headline": "Close Brothers grows its loan book and holds its motor finance provision",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/uk%27sclose-brothers-grows-loan-book%2C-motor-finance-provision-holds"
-        ],
-        "summary": "The London-listed lender said its underlying loan book grew 1.5 percent in the three months to 31 October, the first quarter of its 2027 financial year, WealthBriefing reported on 20 November. Its provision for motor finance commissions sta"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "openai|safeguards|adversarial-distillation",
-        "headline": "OpenAI cuts the success of reasoning-extraction attacks from 54 to 0.2 percent",
-        "urls": [
-          "https://openai.com/index/combatting-adversarial-distillation/"
-        ],
-        "summary": "OpenAI set out on 20 November how it detects and disrupts adversarial distillation, the unauthorised use of a model's outputs to train a copy without its safeguards. It said that in an internal test, the success rate of attacks recovering p"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "aws|release|textract-insights",
-        "headline": "AWS releases Textract Insights, document extraction with confidence scores and page references",
-        "urls": [
-          "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/"
-        ],
-        "summary": "Amazon Textract Insights became generally available on 20 November. Users describe the fields they want in plain language and submit a document or a mixed packet of up to 3,000 pages, and each value comes back with a confidence score and pa"
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "armory-castle|exploit|vmware-vcenter-zero-day",
-        "headline": "Suspected Chinese spies exploited a critical VMware vCenter flaw from September",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-20/spionagegruppe-nutzt-kritische-luecke-in-vmware-vcenter-aus"
-        ],
-        "summary": "A suspected China-linked espionage group, Armory Castle, used a then unknown flaw in VMware vCenter from early September to bypass sign-in and gain administrator rights, Netzwoche reported on 20 November, citing BleepingComputer and Google "
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "ecb|speech|lagarde-acting-in-time",
-        "headline": "ECB's Lagarde warns that Europe's dependencies can now be used against it",
-        "urls": [
-          "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "ecb|speech|montagner-demographic-change",
-        "headline": "ECB's Patrick Montagner sets out what an ageing Europe means for banks and supervisors",
-        "urls": [
-          "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261120~269037727b.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "eba|list|third-country-groups-branches-2026",
-        "headline": "EBA counts 441 third-country banking groups in the EU, 58 of them through branches",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-updated-information-third-country-groups-and-branches-operating-eueea"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "basel-landschaft|data-theft|cross-border-permits",
-        "headline": "Update: Basel-Landschaft says attackers probably took 97,000 records on cross-border commuters",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-19/cyberkriminelle-greifen-it-des-kantons-basel-landschaft-an"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "fdfa|meeting|digital-switzerland-advisory-board-geneva",
-        "headline": "Digital Switzerland Advisory Board looks at cybersecurity and AI for International Geneva",
-        "urls": [
-          "https://www.admin.ch/en/newnsb/ZWMlnMSSoRzU"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-23",
-        "mode": "daily",
-        "key": "vse|study|datacentre-electricity-2050",
-        "headline": "Swiss data centres could use up to 10 percent of electricity by 2050",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-20/rechenzentren-koennten-2050-ein-zehntel-des-schweizer-stroms-verbrauchen"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-24",
         "mode": "daily",
@@ -4748,45 +4566,285 @@
           "https://www.startupticker.ch/en/news/boldbrain-2026-neosens-wins-first-prize-in-the-ninth-edition"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "snb|adjustment|sight-deposit-threshold-factor-2027",
+        "headline": "SNB lowers the threshold factor for interest on banks' sight deposits to 12",
+        "urls": [
+          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261214",
+          "https://www.finews.com/news/english-news/75003-snb-sight-deposit-factor-interest-feb-2027"
+        ],
+        "summary": "The Swiss National Bank said on 14 December that it will cut the threshold factor for banks subject to minimum reserve requirements from 13.5 to 12, effective 1 February 2027. Balances up to the threshold earn the policy rate. Balances abov"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "nubank|launch|agents-account-access",
+        "headline": "Nubank lets customers connect ChatGPT to their accounts to prepare payments",
+        "urls": [
+          "https://nu.com/en/newsroom/company/nubank-customers-can-now-use-ai-agents-to-check-their-accounts-and-prepare-online-payments"
+        ],
+        "summary": "Nubank launched Nubank for Agents in Brazil on 14 December. Customers can connect an outside assistant such as ChatGPT, choose whether it may read balances, transactions and statements, prepare Pix payments, or both, and set limits in the a"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "merkur-privatbank|rescue|deposit-fund-guarantees",
+        "headline": "German private banks' deposit fund backs Merkur Privatbank with up to EUR 175 million",
+        "urls": [
+          "https://www.finews.com/news/english-news/75013-crisis-german-real-estate-market-deposit-insurance-fund-of-german-private-banks-merkur-privatbank-gets-up-to-175-million-euros-under-the-arms"
+        ],
+        "summary": "Munich-based Merkur Privatbank said on Sunday evening that the deposit insurance fund of the Association of German Banks will provide guarantees of up to EUR 175 million, about EUR 146 million of it for value adjustments, according to finew"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "swica|incident|third-party-provider-breach",
+        "headline": "Swica says attackers saw staff data through a security gap at an outside provider",
+        "urls": [
+          "https://www.inside-it.ch/swica-meldet-cybervorfall-20261214",
+          "https://allnews.ch/content/corporate/swica-%C3%A0-son-tour-victime-d%E2%80%99une-cyberattaque"
+        ],
+        "summary": "The health and accident insurer said on 14 December that attackers used a gap at an external service provider to view some non-sensitive staff information and a few internal documents. Its core systems and the data of about 1.6 million insu"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "bank-of-japan|test|tokenised-current-account-deposits",
+        "headline": "Bank of Japan is reportedly testing tokenised current account deposits",
+        "urls": [
+          "https://thepaypers.com/crypto-web3-and-cbdc/news/bank-of-japan-reportedly-tests-tokenised-current-account-deposits"
+        ],
+        "summary": "The Bank of Japan has begun a technical review of whether banks' current account deposits at the central bank can be tokenised and moved instantly on a blockchain, The Paypers reported on 14 December, citing reports. It is studying interban"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "jpmorgan|strategy|switzerland-private-banking-2030",
+        "headline": "J.P. Morgan aims to double its Swiss private banking market share again by 2030",
+        "urls": [
+          "https://www.finews.com/news/english-news/74985-jp-morgan-switzerland-reinout-boettcher-private-banking-market-share-2030-growth-strategy-investment-banking"
+        ],
+        "summary": "J.P. Morgan has doubled its share of Swiss private banking since 2023 and wants to double it again by 2030, Reinout Böttcher, its head of Switzerland, told finews on 14 December. Almost half of the staff expansion the plan needs is done, an"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "zurich-insurance|appoint|global-specialty-leadership",
+        "headline": "Zurich names its specialty leaders as Greco calls the world badly underinsured against cyber",
+        "urls": [
+          "https://www.finews.com/news/english-news/75011-zurich-insurance-group-integration-specialty-insurer-beazley-new-management-team-additional-annual-revenue-of-around-1-5-billion-dollars",
+          "https://www.inside-it.ch/zurich-chef-wittert-wachstumspotenzial-bei-cyberversicherungen-20261214"
+        ],
+        "summary": "Zurich Insurance Group named the leadership of its Global Specialty business under Beazley chief executive Kristof Terryn on 14 December, effective 1 January 2027, according to finews. Chief executive Mario Greco told NZZ am Sonntag that th"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "google|launch|proactive-gemini-agent",
+        "headline": "Google launches a proactive Gemini agent that runs errands across apps in the background",
+        "urls": [
+          "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        ],
+        "summary": "Google introduced the new Gemini agent on 14 December, free in the US, Canada, Australia and South Korea. In one ongoing conversation it builds a morning rundown from Gmail and Calendar, flags items such as unpaid invoices, signs in through"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "openai|launch|skydive-computer-use",
+        "headline": "OpenAI's Skydive lets ChatGPT operate a Mac by voice, though not yet in Switzerland",
+        "urls": [
+          "https://openai.com/index/meet-skydive/",
+          "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        ],
+        "summary": "OpenAI released Skydive on 14 December in the ChatGPT desktop app for macOS. It clicks, types and moves through apps on spoken or typed instructions, and OpenAI says it finished desktop benchmark tasks in about 2 minutes against 11 before. "
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "anthropic|launch|claude-enterprise-model-router",
+        "headline": "Anthropic adds Auto, a model router in beta, to Claude Enterprise",
+        "urls": [
+          "https://claude.com/resources/articles/auto-model-router",
+          "https://claude.com/changelog"
+        ],
+        "summary": "Admins of eligible Claude Enterprise organisations can now turn on Auto, Anthropic said on 14 December. It reads the first message of each new chat and picks Claude Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level, and users can still "
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "anthropic|release|claude-code-2026-12-14",
+        "headline": "Claude Code lets users allow actions auto mode blocked and adds company sign-in",
+        "urls": [
+          "https://code.claude.com/docs/en/changelog#2-1-347"
+        ],
+        "summary": "Claude Code 2.1.347, released on 14 December, adds a prompt to allow an action that auto mode blocked, sign-in through a company identity provider set in managed settings, and a check that refuses to delete a home folder or a whole disk. Br"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "microsoft|pricing|dynamics-365-agent-credits-2027",
+        "headline": "Microsoft will bill Dynamics 365 agents by the work each task takes, from January",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-14/microsoft-revoit-la-facturation-de-ses-agents-ia-un-defi-pour-les-cio"
+        ],
+        "summary": "From January 2027, a Dynamics 365 agent action will no longer cost a fixed number of Copilot Credits. Use will depend on the model, the runtime, the context and the tools called, ICTjournal reported on 14 December. Microsoft estimates 70 to"
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "federal-council|consultation|data-protection-legal-remedies",
+        "headline": "Federal Council consults until 2 April on letting people challenge FDPIC decisions in court",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-14/bundesrat-will-datenschutzrecht-staerken"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "fca|policy-statement|ps26-29-consumer-investment-disclosure",
+        "headline": "FCA simplifies investment cost disclosure, with new cost rules applying from 15 December",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "ecb|extension|ratings-implicit-government-support",
+        "headline": "ECB lets banks use ratings that assume government support until end-2027",
+        "urls": [
+          "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "ecb|opinion|de-cos-boone-brunnermeier",
+        "headline": "ECB raises no objection to Hernández de Cos, Boone and Brunnermeier for its board",
+        "urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "fsb|consultation|nonbank-leverage-sovereign-bond-metrics",
+        "headline": "FSB consults on common metrics to monitor nonbank leverage in sovereign bond markets",
+        "urls": [
+          "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "esma|report|eu-equity-market-structure",
+        "headline": "ESMA sees no urgent need for major rule changes in EU equity market structure",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "oag-fedpol|operation|akira-ransomware-infrastructure",
+        "headline": "Swiss prosecutors help dismantle Akira ransomware servers after attacks on over 200 Swiss firms",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/vnIhx6VzSTtZ"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "1b-assurance|funding|first-round",
+        "headline": "Zug insurtech 1B Assurance raises CHF 850,000, with ex-Commerzbank chief Manfred Knof as co-founder",
+        "urls": [
+          "https://www.startupticker.ch/en/news/roboter-versicherer-1b-mit-ueberzeichneter-finanzierungsrunde-vor-dem-launch"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "black-forest-labs|acquire|mimic-robotics",
+        "headline": "Black Forest Labs buys ETH Zurich spin-off mimic robotics in its first acquisition",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-14/la-start-up-mimic-robotics-passe-dans-le-giron-de-lallemand-black-forest-labs"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "canton-geneva|strategy|digital-sovereignty-m365",
+        "headline": "Geneva details its digital sovereignty plans and finds replacing Microsoft 365 costly",
+        "urls": [
+          "https://www.inside-it.ch/genf-praezisiert-strategie-fuer-digitale-souveraenitaet-20261214"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "t-rowe-price|listing|six-active-etfs",
+        "headline": "T. Rowe Price lists two actively managed equity ETFs on SIX Swiss Exchange",
+        "urls": [
+          "https://www.six-group.com/en/newsroom/media-releases/2026/20261214-troweprice-etf-issuer.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-15",
+        "mode": "daily",
+        "key": "santander-uk|appoint|carvalho-retail-business-banking",
+        "headline": "Santander UK hires HSBC's José Carvalho to run retail and business banking",
+        "urls": [
+          "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/14/santander-uk-appoints-hsbcs-carvalho-to-mirror-global-retail-model/"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-14",
-        "event": "Ascend Sport Technologies' planned first trading day on SIX Swiss Exchange",
-        "url": "https://www.finews.ch/news/finanzplatz/74863-evonext-ascend-sport-technology-evolva-ipo-boersengang-reverse-merger",
-        "added": "2026-12-08",
-        "checked": "2026-12-14"
-      },
-      {
-        "date": "2026-12-14",
-        "event": "The standalone Claude Design site at claude.ai/design closes",
-        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
-        "added": "2026-12-13",
-        "checked": "2026-12-14"
-      },
-      {
         "date": "2026-12-15",
         "event": "European Commission due to present the Quality Jobs Act, with rules on AI at work",
         "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers",
         "added": "2026-12-10",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
+      },
+      {
+        "date": "2026-12-15",
+        "event": "FCA's simplified costs and charges rules take effect, with a transition until 7 June 2028",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+        "added": "2026-12-15",
+        "checked": "2026-12-15"
       },
       {
         "date": "2026-12-17",
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       },
       {
         "date": "2027-01-01",
@@ -4931,6 +4989,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-15",
+      "mode": "daily",
+      "overview": "The SNB lowers the factor that sets how much of banks' sight deposits escapes its negative rate, Nubank opens customer accounts to AI assistants, and German private banks' deposit fund steps in at Merkur Privatbank.",
+      "headlines": [
+        "SNB lowers the threshold factor for interest on banks' sight deposits to 12",
+        "Nubank lets customers connect ChatGPT to their accounts to prepare payments",
+        "German private banks' deposit fund backs Merkur Privatbank with up to EUR 175 million"
+      ],
+      "audio_url": "audio/signal-2026-12-15.mp3",
+      "duration": 732.06,
+      "slug": "2026-12-15"
+    },
     {
       "date": "2026-12-14",
       "mode": "daily",
@@ -5103,21 +5174,6 @@
       "audio_url": "audio/signal-2026-11-30.mp3",
       "duration": 715.21,
       "slug": "2026-11-30"
-    },
-    {
-      "date": "2026-11-29",
-      "mode": "weekly",
-      "overview": "A National Council committee backs 90 percent capital cover for UBS, the SNB starts work on a Swiss Financial Ledger, Swiss and UK agencies report attacks run by AI agents, the Bank of England eases capital as it warns on AI financing, and Washington proposes tariffs on Swiss goods citing the franc.",
-      "headlines": [
-        "National Council committee backs 90 percent capital cover for UBS's foreign units",
-        "SNB starts work on a Swiss Financial Ledger as the ECB accepts tokenised collateral",
-        "Swiss cyber office reports first attacks by AI agents, all of them successful",
-        "Bank of England lowers UK bank capital needs as it warns on AI financing",
-        "US proposes tariffs of up to 15 percent on Swiss goods, citing the franc"
-      ],
-      "audio_url": "audio/signal-2026-11-29-weekly.mp3",
-      "duration": 791.4,
-      "slug": "2026-11-29-weekly"
     }
   ]
 }

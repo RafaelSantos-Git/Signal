@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-14T04:49+01:00",
+  "updated": "2026-12-15T04:52+01:00",
   "editions": [
+    {
+      "date": "2026-12-15",
+      "mode": "daily",
+      "slug": "2026-12-15",
+      "title": "Signal · Tuesday 15 December",
+      "kind": "Daily briefing",
+      "duration": 732.06,
+      "stories": 24,
+      "overview": "The SNB lowers the factor that sets how much of banks' sight deposits escapes its negative rate, Nubank opens customer accounts to AI assistants, and German private banks' deposit fund steps in at Merkur Privatbank.",
+      "path": "d/2026-12-15/",
+      "edition": "d/2026-12-15/edition.json"
+    },
     {
       "date": "2026-12-14",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "SAP confirms that attackers reached its GitHub code with stolen staff tokens, Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat, and China's upgraded trade deal adds little new access for Swiss banks.",
       "path": "d/2026-11-30/",
       "edition": "d/2026-11-30/edition.json"
-    },
-    {
-      "date": "2026-11-29",
-      "mode": "weekly",
-      "slug": "2026-11-29-weekly",
-      "title": "Signal · Sunday 29 November",
-      "kind": "Weekly watch",
-      "duration": 791.4,
-      "stories": 23,
-      "overview": "A National Council committee backs 90 percent capital cover for UBS, the SNB starts work on a Swiss Financial Ledger, Swiss and UK agencies report attacks run by AI agents, the Bank of England eases capital as it warns on AI financing, and Washington proposes tariffs on Swiss goods citing the franc.",
-      "path": "d/2026-11-29-weekly/",
-      "edition": "d/2026-11-29-weekly/edition.json"
     }
   ]
 }
