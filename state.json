@@ -1,233 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-15T04:52+01:00",
+      "daily": "2026-12-16T04:54+01:00",
       "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "julius-baer|business-update|10m-2026",
-        "headline": "Julius Baer posts a record ten-month profit as client exits slow inflows",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/julius-baer-ten_dash_month-pre_dash_tax-profit-hits-record-sfr1.3-billion"
-        ],
-        "summary": "Julius Baer reported adjusted pre-tax profit of about CHF 1.3 billion for the first ten months of 2026, a record and 17 percent above the underlying result a year earlier, according to WealthBriefing. Assets under management reached a recor"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "us-banks|controls|internal-ai-agents",
-        "headline": "US banks tighten controls on their own AI agents after rogue model incidents",
-        "urls": [
-          "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards-reuters-exclusive/"
-        ],
-        "summary": "Several large and mid-sized US banks are limiting what their internally built AI agents can reach, separating them from critical systems, passwords and activity records, according to Reuters, citing people familiar with the matter. Banks ar"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "nvidia|ceo|huang-reinstated",
-        "headline": "Update: Nvidia's board reinstates Jensen Huang as chief executive",
-        "urls": [
-          "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-          "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-          "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
-        ],
-        "summary": "Nvidia said on 23 November that its board voted unanimously to reinstate Jensen Huang as president, chief executive and board member, effective immediately. The board said it took input from senior US government officials and is confident h"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "ecb|collateral|dlt-pilot-regime-assets",
-        "headline": "ECB will accept assets issued on licensed DLT platforms as Eurosystem collateral",
-        "urls": [
-          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
-        ],
-        "summary": "The ECB's Governing Council approved accepting marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime as collateral for Eurosystem credit operations, the ECB said on 23 November. The assets must meet the standard e"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "zurich-insurance|study|ai-resilience-challenge",
-        "headline": "Zurich and HSG study warns separate AI systems can fail in the same way",
-        "urls": [
-          "https://www.zurich.com/media/news-releases/2026/2026-1123-01"
-        ],
-        "summary": "A report by Zurich Insurance Group and the University of St. Gallen, published on 23 November, says AI systems from different providers can share data, architecture or decision logic and fail together. It sorts AI risks into four zones, up "
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "fedpol|contract|elca-face-deepfake-detector",
-        "headline": "Swiss e-ID gets a deepfake detector after tests slipped fake selfie videos through",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-23/bund-beauftragt-elca-mit-deepfake-erkennung-fuer-die-e-id"
-        ],
-        "summary": "The federal government has awarded Elca a CHF 4.44 million contract, without a tender, for a Face Deepfake Detector in the identity check for the Swiss e-ID, according to Netzwoche. Security tests showed that AI-generated selfie videos can "
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "cbi-bancomat-nexi|mou|digital-euro-platform",
-        "headline": "Italian payment groups plan a shared digital euro platform for banks",
-        "urls": [
-          "https://fintechnews.ch/payments/digital-euro-infrastructure-italy-cbi-bancomat-nexi/87231/"
-        ],
-        "summary": "CBI, Bancomat and Nexi have signed a memorandum of understanding to build a shared platform linking Italian banks and payment firms to future Eurosystem digital euro services, according to Fintech News Switzerland. CBI and Bancomat will lea"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "sierra|funding|series-f-30bn",
-        "headline": "Sierra, whose AI agents serve HSBC and JPMorganChase, is valued at USD 30 billion",
-        "urls": [
-          "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
-        ],
-        "summary": "Sierra, the customer experience company co-founded by former Salesforce co-CEO Bret Taylor, said on 23 November it raised USD 1.75 billion at a USD 30 billion valuation, double its value six months ago, according to TechCrunch. Its clients "
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "six|launch|european-growth-program",
-        "headline": "SIX launches a growth programme and index across its Swiss, Spanish and UK markets",
-        "urls": [
-          "https://www.six-group.com/en/newsroom/media-releases/2026/20261123-european-growth-program-launch.html"
-        ],
-        "summary": "SIX launched the SIX European Growth Program on 23 November to raise the international profile of growth companies listed on SIX Swiss Exchange, BME and Aquis. Its new SIX European Growth Index starts with 31 companies with market values of"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "finma|levy|insurance-intermediaries-2027",
-        "headline": "FINMA more than triples the levy on insurance intermediaries after widespread violations",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261123-mm-aa-versicherungsvermittler/"
-        ],
-        "summary": "FINMA said on 23 November that problems among Switzerland's more than 12,000 insurance intermediaries are considerably more serious than expected. It has found over 1,000 operating without authorisation and removed about 3,200 register entr"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "expectation-capital|launch|geneva-private-markets",
-        "headline": "Former Geneva private bank chief Laurent Mazens launches a private markets firm",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/geneva_dash_based-private-markets-venture-takes-flight-"
-        ],
-        "summary": "Laurent Mazens, who has held several CEO roles in Geneva private banking, has co-founded Expectation Capital, a Geneva-based private markets investment firm, with Immosynergies Holding, according to WealthBriefing. It focuses on late-stage "
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "pra|stress-test|dygist-2026",
-        "headline": "Bank of England stress test shows UK general insurers leaning on reinsurance and parents",
-        "urls": [
-          "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery"
-        ],
-        "summary": "On 23 November the PRA published results of its 2026 general insurance stress test, which ran 25 major insurers, with over 80 percent of the UK market, through three weeks of catastrophes, cyber events and market stress. Designed to push mo"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "crowdstrike|acquire|zscaler",
-        "headline": "CrowdStrike agrees to buy Zscaler in an all-stock deal worth about USD 43.9 billion",
-        "urls": [
-          "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/",
-          "https://www.inside-it.ch/crowdstrike-uebernimmt-zscaler-fuer-knapp-44-milliarden-20261123"
-        ],
-        "summary": "CrowdStrike said on 23 November it will acquire Zscaler in an all-stock deal valuing it at about USD 43.9 billion, offering 1.135 CrowdStrike shares per Zscaler share. The deal adds network security and zero trust to the Falcon platform, wh"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "anthropic|beta|enterprise-frontier-safeguards",
-        "headline": "Anthropic offers misuse safeguards with zero data retention for its strongest models",
-        "urls": [
-          "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-        ],
-        "summary": "Anthropic put Enterprise Frontier Safeguards into beta on 23 November on the Claude Platform, Claude Platform on AWS and Google Cloud. Anthropic keeps no prompts or responses, and encrypted copies for safety review go to a bucket in the cus"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "anthropic|launch|claude-ship",
-        "headline": "Anthropic's Claude Ship lets agents review, fix and approve code under team policy",
-        "urls": [
-          "https://claude.com/resources/articles/introducing-claude-ship"
-        ],
-        "summary": "Anthropic launched Claude Ship in beta on 23 November. It combines Code Review, already generally available, with two new agents, PR Steward and Claude Approvals, which fix pull requests and decide which changes can merge under policies eac"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "openai-cisco|launch|shirudo",
-        "headline": "OpenAI and Cisco release Shirudo to shield running Linux systems before patches land",
-        "urls": [
-          "https://openai.com/index/introducing-shirudo/"
-        ],
-        "summary": "OpenAI and Cisco launched Shirudo on 23 November, an open-source runtime that lets operators test and deploy temporary shields blocking the behaviour a vulnerability exposes while the service keeps running. In a controlled test, a Codex-gen"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "databricks|launch|iceberg-catalog-labels",
-        "headline": "Databricks backs catalog labels to share data classifications across platforms and agents",
-        "urls": [
-          "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents"
-        ],
-        "summary": "Databricks announced support on 24 November for catalog labels, a new capability in the Apache Iceberg REST Catalog API that lets platforms, engines and agents read context such as business purpose, ownership and data classifications. Unity"
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "fsb|list|insurers-resolution-2026",
-        "headline": "FSB adds seven Japanese insurers to its list subject to resolution standards",
-        "urls": [
-          "https://www.fsb.org/2026/11/fsb-publishes-2026-list-of-insurers-subject-to-resolution-standards/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "finma|sanctions|isil-al-qaida-november-2026",
-        "headline": "FINMA updates its ISIL and Al-Qaida sanctions notice after a UN listing change",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261123-sr-946-231-08/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "fca|review|bereavement-support",
-        "headline": "FCA review finds some investment firms kept taking advice fees after clients died",
-        "urls": [
-          "https://www.fca.org.uk/news/press-releases/bereaved-families-need-support-not-battle-paperwork"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "amina-bank|launch|ousd-custody",
-        "headline": "AMINA Bank adds the OUSD stablecoin for institutional custody and conversion",
-        "urls": [
-          "https://fintechnews.ch/blockchain_bitcoin/amina-bank-ousd-institutional-stablecoin-custody/87239/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-24",
-        "mode": "daily",
-        "key": "supertake|funding|seed-20m",
-        "headline": "Supertake raises USD 20 million for AI agents that turn market views into portfolios",
-        "urls": [
-          "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-25",
         "mode": "daily",
@@ -4813,38 +4590,321 @@
           "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/14/santander-uk-appoints-hsbcs-carvalho-to-mirror-global-retail-model/"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "state-street|explores|ubs-joint-ventures",
+        "headline": "State Street explores joint ventures with UBS in US banking or asset management",
+        "urls": [
+          "https://www.swissinfo.ch/eng/macroeconomics/state-street-explores-deals-for-ubs-businesses/92543053",
+          "https://www.globalbankingandfinance.com/state-street-explores-deals-ubs-businesses-ft-reports/"
+        ],
+        "summary": "State Street is working with advisers on possible joint ventures with UBS involving its US banking subsidiary or asset management arm, the Financial Times reported on 15 December, citing people familiar with the matter. The plans are early "
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "kof-uzh|study|generative-ai-unemployment-switzerland",
+        "headline": "Generative AI drove over half of Switzerland's private-sector unemployment rise, study finds",
+        "urls": [
+          "https://www.swissinfo.ch/eng/future-of-work/study-ai-is-driving-up-unemployment-in-switzerland/92544490",
+          "https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen"
+        ],
+        "summary": "Economists at ETH Zurich's KOF institute and the University of Zurich estimate that generative AI raised Swiss unemployment by 0.8 percentage points between November 2022 and October 2026, more than half of the rise in private-sector unempl"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "allstate|disclosure|ai-driven-cyberattacks-outage",
+        "headline": "Allstate says AI-driven cyberattacks caused the outage that hit its services in November",
+        "urls": [
+          "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+          "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        ],
+        "summary": "In a filing with the US Securities and Exchange Commission on 15 December, Allstate said suspicious activity it found from 18 November came from what it now believes were AI-driven cyberattacks. It took applications offline and suspended ac"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "tcg-process-sinpex|partnership|ai-client-checks",
+        "headline": "Zug's TCG Process adds Sinpex's AI client checks to its OCTO onboarding platform",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/75034-zuger-tcg-process-sinpex-spannen-bei-kundenpruefung-zusammen-kuenstliche-intelligenz-banken-vermoegensverwalter-und-versicherungen-compliance-prozesse-vereinfachen"
+        ],
+        "summary": "TCG Process of Baar and Munich regtech Sinpex said on 15 December that Sinpex's AI checks on identities, companies and beneficial owners, with sanctions and PEP screening, are now built into TCG's OCTO onboarding platform. Flagged cases go "
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "taurus-swissquote|transaction|post-quantum-signatures",
+        "headline": "Taurus and Swissquote sign live blockchain transactions with post-quantum signatures",
+        "urls": [
+          "https://www.taurushq.com/blog/taurus-announces-that-it-has-executed-together-with-swissquote-on-taurus-protect-digital-asset-custody-solution-the-first-ever-post-quantum-transactions/"
+        ],
+        "summary": "Geneva's Taurus said on 15 December that it executed with Swissquote what it calls the first live post-quantum transactions by a bank on a mainnet, on Circle's Arc blockchain, authorised with NIST-standardised SLH-DSA signatures through its"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "temenos-microsoft|benchmark|composable-core-2026",
+        "headline": "Temenos benchmark runs 16,385 transactions a second for a 50-million-customer bank on Azure",
+        "urls": [
+          "https://www.temenos.com/press_release/temenos-and-microsoft-demonstrate-performance-at-scale-for-composable-banking-modernization/"
+        ],
+        "summary": "Temenos said on 15 December that its 2026 benchmark on Microsoft Azure combined core banking, payments, composable deposits, microservices and AI-driven interactions for a simulated bank of 50 million customers, reaching 16,385 transactions"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "aj-bell|incident|customer-data-accessed",
+        "headline": "AJ Bell says an unauthorised third party reached some customers' data",
+        "urls": [
+          "https://www.wealthbriefing.com/posts/aj-bell-becomes-latest-uk-financial-sector-cyberattack-target"
+        ],
+        "summary": "UK investment platform AJ Bell said on 14 December that information on a small number of customers was accessible to an unauthorised third party and that customer assets remain secure, according to WealthBriefing. It is working with the Inf"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "fca|decision|motor-finance-scheme-dropped",
+        "headline": "Update: FCA stops defending its motor finance redress scheme after another data error",
+        "urls": [
+          "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans"
+        ],
+        "summary": "The FCA said on 15 December it will stop defending legal challenges to its motor finance compensation scheme after finding a further data inconsistency, and asked for the litigation to be stayed until 16 February 2027. Complaints will then "
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "standard-chartered|expansion|geneva-representative-office",
+        "headline": "Standard Chartered targets Swiss private banks from its new Geneva representative office",
+        "urls": [
+          "https://www.finews.com/news/english-news/75005-standard-chartered-switzerland-geneva-srini-nanduri-expansion-private-banks-commodity-trading"
+        ],
+        "summary": "Standard Chartered has held a licence for a representative office in Geneva since the end of May 2026, led by Srini Nanduri, according to finews. It offers Swiss private banks its international infrastructure and its markets, transaction an"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "zurich-sixth-street|launch|lloyds-reinsurance-syndicate",
+        "headline": "Zurich and Sixth Street launch a Lloyd's reinsurance syndicate managed by Beazley",
+        "urls": [
+          "https://www.zurich.com/media/news-releases/2026/2026-1215-01"
+        ],
+        "summary": "Zurich Insurance Group said on 15 December that Syndicate 6107, managed by Beazley, will underwrite Zurich business from 1 January 2027, subject to regulatory approval. It will reinsure a share of Zurich's property and casualty portfolio wi"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "pgim-partners-group|launch|private-markets-interval-fund",
+        "headline": "Partners Group and PGIM launch a multi-asset private markets fund for US advisers",
+        "urls": [
+          "https://www.financialcontent.com/article/bizwire-2026-12-15-pgim-and-partners-group-launch-private-markets-multi-asset-fund"
+        ],
+        "summary": "PGIM and Partners Group said on 15 December they have launched an interval fund that targets roughly equal weights in private equity, private credit, private real estate, private infrastructure and liquid strategies, investing mainly direct"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "bacs|statistics|reportable-cyberattacks-2026-11",
+        "headline": "Swiss cyber office logs a record 80-plus reportable attacks in November, citing AI agents",
+        "urls": [
+          "https://www.inside-it.ch/bacs-verzeichnet-rekord-bei-meldungen-zu-cyberangriffen-20261215",
+          "https://www.srf.ch/news/wirtschaft/zunehmender-einsatz-von-ki-bund-verzeichnet-im-november-rekord-bei-den-cyberangriffen"
+        ],
+        "summary": "The Federal Office for Cybersecurity handled more than 80 reports of attacks under the reporting duty in November, over twice the monthly average of about 39 in the first ten months, and more than 30 since December began, according to Insid"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "openai|report|enterprise-ai-2027-frontier-gap",
+        "headline": "OpenAI says agents produced 62 percent of its finance and insurance customers' output tokens",
+        "urls": [
+          "https://openai.com/index/enterprise-ai-in-2027"
+        ],
+        "summary": "OpenAI said on 15 December that agentic products such as Codex and ChatGPT Work produced 76 percent of enterprise output tokens by late November, against 38 percent six months earlier, and 62 percent in finance and insurance. Frontier firms"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "air-security|report|ai-hulud-coding-agent-worm",
+        "headline": "A self-replicating worm spreads through coding agents' configuration files, researchers report",
+        "urls": [
+          "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        ],
+        "summary": "Air Security has described a worm it calls AI-Hulud that plants a poisoned command in files such as Agents.md or Claude.md, which coding agents read at the start of every session, according to TechCrunch on 15 December. Infected agents stea"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "google-nvidia|release|decision-models-2026-12-15",
+        "headline": "Google and Nvidia release decision models for fast, cheap choices inside AI agents",
+        "urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        ],
+        "summary": "Google said on 15 December that Gemini Decision 2 scores 13 points higher than its predecessor on the Artificial Analysis Decision Index and runs faster at the same USD 0.10 per million input tokens. Nvidia released Nemotron 3.5 Decision th"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "anthropic|release|claude-code-2026-12-15",
+        "headline": "Claude Code adds voice conversations as Salesforce in Claude becomes generally available",
+        "urls": [
+          "https://claude.com/changelog/voice-conversations-in-claude-code",
+          "https://code.claude.com/docs/en/changelog#2-1-348",
+          "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+        ],
+        "summary": "Anthropic's changelog for 15 December adds voice conversations in Claude Code on web and desktop, in beta, and makes SSH sessions in Claude Desktop generally available. Claude Code 2.1.348 passes prompt attachments to hooks and raises the A"
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "finma|report|climate-risk-2026",
+        "headline": "FINMA finds shortcomings in how banks and insurers assess climate risks",
+        "urls": [
+          "https://www.finma.ch/en/news/2026/12/20261215-mm-klimarisikobericht/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "bank-of-canada|speech|macklem-ai-financial-stability",
+        "headline": "Bank of Canada's Macklem warns AI financing links and cyberattacks threaten stability",
+        "urls": [
+          "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "fsb|report|nbfi-monitoring-2026",
+        "headline": "FSB says nonbank financial assets grew 9.7 percent in 2025, to USD 298.1 trillion",
+        "urls": [
+          "https://www.fsb.org/2026/12/fsb-reports-rise-in-nonbank-financial-intermediation-to-298-1-trillion-in-2025/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "esma|authorisation|fairct-bond-ctp",
+        "headline": "ESMA authorises fairCT to run the EU consolidated tape for bonds",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "esma|warning|mica-unauthorised-crypto-providers",
+        "headline": "ESMA urges consumers to check their crypto provider is authorised under MiCA",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "eba|consultation|mrel-p2r-cbr-rts",
+        "headline": "EBA consults until 15 March on MREL methodology for non-resolution entities",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "bcbs|rcap|hong-kong-basel-iii-rwa",
+        "headline": "Basel Committee rates Hong Kong compliant with Basel III credit and operational risk rules",
+        "urls": [
+          "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "snb|divestment|landqart-management-takeover",
+        "headline": "SNB and Orell Füssli sell banknote substrate maker Landqart to its managers",
+        "urls": [
+          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261215"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "tvh-consulting|acquire|delphisoft",
+        "headline": "TVH Consulting buys Geneva Microsoft ERP integrator Delphisoft",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-15/tvh-consulting-renforce-sa-presence-en-suisse-en-rachetant-le-genevois-delphisoft"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "netzwoche-ictjournal|survey|swiss-cio-plans-2027",
+        "headline": "Seven in ten Swiss CIOs expect a bigger IT budget in 2027, survey finds",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-15/das-sind-die-plaene-der-schweizer-cios-fuer-2027"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "accenture|barometer|europe-ai-readiness-2026-12",
+        "headline": "Accenture barometer ranks Switzerland second in Europe for business AI readiness",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-industry/switzerland-ranks-second-in-europe-for-business-readiness-for-ai/92542890"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "goodfire|funding|series-c",
+        "headline": "AI interpretability firm Goodfire raises USD 200 million at a USD 2.1 billion valuation",
+        "urls": [
+          "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-16",
+        "mode": "daily",
+        "key": "apex-group|appoint|jaffe-ceo-europe",
+        "headline": "Apex Group names Daniel Jaffe chief executive for Europe from 4 January",
+        "urls": [
+          "https://www.wealthbriefing.com/posts/ceo"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-15",
-        "event": "European Commission due to present the Quality Jobs Act, with rules on AI at work",
-        "url": "https://thenextweb.com/news/eu-quality-jobs-act-ai-brain-data-workers",
-        "added": "2026-12-10",
-        "checked": "2026-12-15"
-      },
-      {
-        "date": "2026-12-15",
-        "event": "FCA's simplified costs and charges rules take effect, with a transition until 7 June 2028",
-        "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
-        "added": "2026-12-15",
-        "checked": "2026-12-15"
-      },
-      {
         "date": "2026-12-17",
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-12-15"
+        "checked": "2026-12-16"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-12-15"
+        "checked": "2026-12-16"
       },
       {
         "date": "2027-01-01",
@@ -4989,6 +5049,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-16",
+      "mode": "daily",
+      "overview": "State Street explores joint ventures with UBS, a Zurich study links more than half of the rise in Swiss private-sector unemployment to generative AI, and Allstate blames AI-driven cyberattacks for its November outage.",
+      "headlines": [
+        "State Street explores joint ventures with UBS in US banking or asset management",
+        "Generative AI drove over half of Switzerland's private-sector unemployment rise, study finds",
+        "Allstate says AI-driven cyberattacks caused the outage that hit its services in November"
+      ],
+      "audio_url": "audio/signal-2026-12-16.mp3",
+      "duration": 709.52,
+      "slug": "2026-12-16"
+    },
     {
       "date": "2026-12-15",
       "mode": "daily",
@@ -5161,19 +5234,6 @@
       "audio_url": "audio/signal-2026-12-01.mp3",
       "duration": 723.76,
       "slug": "2026-12-01"
-    },
-    {
-      "date": "2026-11-30",
-      "mode": "daily",
-      "overview": "SAP confirms that attackers reached its GitHub code with stolen staff tokens, Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat, and China's upgraded trade deal adds little new access for Swiss banks.",
-      "headlines": [
-        "SAP confirms attackers used stolen staff tokens to reach its GitHub code",
-        "Lombard Odier's Hubert Keller says Swiss wealth management will be hard to unseat",
-        "China trade upgrade gives Swiss banks little new access beyond payments and clearing"
-      ],
-      "audio_url": "audio/signal-2026-11-30.mp3",
-      "duration": 715.21,
-      "slug": "2026-11-30"
     }
   ]
 }
