@@ -1,225 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-16T04:54+01:00",
+      "daily": "2026-12-17T04:50+01:00",
       "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "wak-n|recommendation|ubs-capital-90-percent",
-        "headline": "Update: National Council committee backs 90 percent capital cover for UBS's foreign units",
-        "urls": [
-          "https://www.swissbanking.ch/en/media-politics/press-releases/the-sba-firmly-rejects-switzerlands-far-reaching-decision-to-act-unilaterally-on-capital-requirements",
-          "https://www.finews.com/news/english-news/74648-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat",
-          "https://allnews.ch/content/r%C3%A9glementation/lex-ubs-la-commission-du-national-s%E2%80%99aligne-sur-les-etats"
-        ],
-        "summary": "The National Council's Economic Affairs and Taxation Committee voted on 24 November for UBS to back its foreign subsidiaries with 90 percent CET1 capital, in line with the Council of States. The option beat 80 percent by 13 votes to 12, and"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "snb|project|swiss-financial-ledger",
-        "headline": "SNB, UBS, SIX and six other firms explore a shared Swiss Financial Ledger",
-        "urls": [
-          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2",
-          "https://crypto.news/swiss-national-bank-ubs-six-tokenized-settlement"
-        ],
-        "summary": "The Swiss National Bank said on 24 November it has started an exploratory project with UBS, SIX, Zürcher Kantonalbank, PostFinance, Banque Cantonale Vaudoise, Basler Kantonalbank, Sygnum Bank and the settlement platform Seturion. They will "
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "ncsc|warning|ai-driven-attacks-technical-debt",
-        "headline": "UK cyber centre reports a marked rise in attacks by autonomous AI hacking tools",
-        "urls": [
-          "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
-        ],
-        "summary": "The UK's National Cyber Security Centre said in a blog post that several incidents since September involved autonomous hacking tools and caused intrusions and downtime, according to TechCrunch on 24 November. The tools go after long-standin"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "eiopa|report|data-use-principles-insurance",
-        "headline": "EIOPA expert group sets five principles for responsible data use in insurance",
-        "urls": [
-          "https://www.eiopa.europa.eu/eiopas-consultative-expert-group-data-use-puts-forward-key-principles-responsible-data-use-insurance-2026-11-24_en"
-        ],
-        "summary": "EIOPA published on 24 November the report of its Consultative Expert Group on Data Use in Insurance. Its five principles cover access, fair and affordable outcomes, transparency and meaningful choice, prudential soundness and safe progress,"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "dell-hpe-lenovo-supermicro|price-rise|ai-servers",
-        "headline": "XTX Markets unit sues Dell as AI server makers raise prices on existing orders",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-24/hersteller-verlangen-fuer-ki-server-nachtraeglich-bis-zu-45-prozent-mehr"
-        ],
-        "summary": "Dell, HPE, Lenovo and Supermicro are charging some customers up to 45 percent more for AI servers already ordered, mainly because memory chips cost more, according to the Financial Times as reported by Netzwoche. A Finnish subsidiary of tra"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "efg|business-update|10m-2026",
-        "headline": "EFG International reaches a record CHF 206.1 billion in assets as its margin narrows",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/efg-international%27s-10_dash_month-profit-rises%3B-aum-hits-record-",
-          "https://www.finews.com/news/english-news/74627-private-bank-efg-international-ten-months-2026-growth-pace-managed-assets-record-high-profit-rises-by-around-ten-percent-margin-under-pressure"
-        ],
-        "summary": "EFG International said on 24 November that net profit for the first ten months was about CHF 300 million, up around 10 percent excluding a 2025 insurance recovery. Assets under management hit a record CHF 206.1 billion and net new assets CH"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "fso|statistics|2nd-pillar-lump-sums-2025",
-        "headline": "Swiss pension lump-sum payouts have almost doubled in ten years, FSO says",
-        "urls": [
-          "https://www.admin.ch/en/newnsb/Oo4HssBK3PDd"
-        ],
-        "summary": "The Federal Statistical Office said on 24 November that the number of people drawing new occupational pension benefits rose by more than 34 percent between 2015 and 2025. Amounts taken as a lump sum almost doubled over the decade, and a mar"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "boe|appoint|pinto-fpc",
-        "headline": "Former JPMorgan vice chairman Daniel Pinto joins the Bank of England's Financial Policy Committee",
-        "urls": [
-          "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc"
-        ],
-        "summary": "The Chancellor has appointed Daniel Pinto, most recently Vice Chairman of JPMorgan Chase and before that its President and Chief Operating Officer, as an external member of the Financial Policy Committee, the Bank of England said on 24 Nove"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "ffa-snb|calendar|confederation-bonds-2027",
-        "headline": "Swiss Confederation cuts planned bond issuance to about CHF 3 billion in 2027",
-        "urls": [
-          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_1"
-        ],
-        "summary": "The Federal Finance Administration plans to auction Confederation bonds with a nominal value of around CHF 3 billion in 2027, against CHF 4.5 billion in 2026, the SNB and the FFA said on 24 November. With CHF 2.9 billion maturing in June, b"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "microsoft|vulnerability|azure-api-management-classic",
-        "headline": "Microsoft closes an Azure API Management flaw that may have exposed stored secrets",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-24/microsoft-schliesst-sicherheitsluecke-in-azure-api-management"
-        ],
-        "summary": "Microsoft found on 18 November that an unauthorised party could have reached secrets stored in Azure API Management Classic instances and fixed it the next day, Netzwoche reported, citing BleepingComputer. Client secrets, subscription keys "
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "anthropic|launch|skills-over-mcp",
-        "headline": "MCP servers can now ship skills to Claude, with background tasks and sign-off prompts",
-        "urls": [
-          "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-          "https://code.claude.com/docs/en/changelog"
-        ],
-        "summary": "Anthropic said on 24 November that Skills over MCP is in public beta in Claude and Claude Code, so a server can publish skills that update with it. Tasks, for long-running work, and Elicitation, which pauses to ask a user for input or appro"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "anthropic|launch|artifacts-desktop-apps",
-        "headline": "Claude artifacts can now be installed as Mac and Windows apps, in beta",
-        "urls": [
-          "https://claude.com/resources/articles/install-as-app"
-        ],
-        "summary": "Anthropic began rolling out Install as app in beta on 24 November. An installed artifact runs in its own window, uses Claude and the user's connectors, and can send notifications. Permissions range from browser-only to full computer access,"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "anthropic|ipo|shares-below-ipo-price",
-        "headline": "Update: Anthropic shares fall below their USD 83 IPO price as AI stocks slide",
-        "urls": [
-          "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
-        ],
-        "summary": "Anthropic's stock traded as low as USD 76 by midday on 24 November, below its USD 83 IPO price and down nearly 12 percent from Monday's close, according to TechCrunch. Nvidia fell more than 7 percent by midday, giving back part of Monday's "
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "openai|research|gpt-6-protein-design",
-        "headline": "OpenAI says GPT-6 models design proteins without specialised biology models",
-        "urls": [
-          "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-        ],
-        "summary": "OpenAI said on 24 November that its GPT-6 models can design new protein shapes and sequences using only reasoning and code. Its latest models performed comparably to or better than specialised models on most of 14 tasks, though full structu"
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "ecb|speech|vujcic-ceei-2026",
-        "headline": "ECB's Vujčić draws resilience lessons for Europe from central and eastern Europe",
-        "urls": [
-          "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261124~17928e5456.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "fsb|meeting|rcg-asia-sydney-2026-11",
-        "headline": "FSB's Asia group discusses AI adoption in financial services at its Sydney meeting",
-        "urls": [
-          "https://www.fsb.org/2026/11/fsb-regional-consultative-group-for-asia-meets-in-sydney-2/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "zodia-markets|appoint|brzezek-ceo",
-        "headline": "Zodia Markets names Crypto Finance founder Jan Brzezek chief executive",
-        "urls": [
-          "https://fintechnews.ch/london/jan-brzezek-zodia-markets-ceo-stablecoin/87267/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "relai|launch|stacks",
-        "headline": "Swiss bitcoin app Relai lets users keep up to five separate savings pots",
-        "urls": [
-          "https://www.finews.com/news/english-news/74634-bitcoin-fintech-relai-expands-app-multiple-savings-plans-in-parallel-up-to-five-separate-bitcoin-savings-pots"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "coprod|funding|pre-seed",
-        "headline": "Lausanne start-up Coprod raises USD 6 million to speed up robot design",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-24/la-start-up-lausannoise-coprod-leve-6-millions-pour-faciliter-la-conception-de"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "kaspersky|survey|swiss-executives-cyber-liability",
-        "headline": "Swiss executives know their cyber liability but few act on it, Kaspersky finds",
-        "urls": [
-          "https://www.inside-it.ch/schweizer-chefs-kennen-cyberrisiken%252C-handeln-aber-selten-20261124"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-25",
-        "mode": "daily",
-        "key": "ndb|procurement|ai-analysis-software",
-        "headline": "Swiss intelligence service buys AI-assisted research tools for CHF 5.4 million without tender",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-24/ndb-investiert-54-millionen-franken-in-ki-analyse-software"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-26",
         "mode": "daily",
@@ -4887,6 +4672,274 @@
           "https://www.wealthbriefing.com/posts/ceo"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "ncsc|report|ai-agent-threats-2026-12",
+        "headline": "Update: Swiss cyber centre logs 101 attack reports in two weeks, urges 24-hour patching",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/e49tO-t4z6Nk",
+          "https://www.srf.ch/news/wirtschaft/hacker-angriffe-cyber-chef-des-bundes-warnt-vor-automatisierten-ki-attacken",
+          "https://www.netzwoche.ch/news/2026-12-16/hacker-erbeuten-daten-von-4850-feldschloesschen-geschaeftskunden"
+        ],
+        "summary": "The National Cyber Security Centre (NCSC) said on 16 December that critical infrastructure operators filed 101 reports in the first two weeks of December, after 82 in November and about 40 a month until recently. Attacks using AI agents are"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "hsbc|policy|third-party-ai-agents",
+        "headline": "HSBC bars third-party AI agents from customer accounts and transactions",
+        "urls": [
+          "https://www.hsbc.com/ai-agents"
+        ],
+        "summary": "HSBC said on 16 December that it does not permit third-party AI agents to access customers' accounts or transact on its digital banking platforms. The bar covers payments, deposits, custody, contract execution, fund transfers, security sett"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "us-state-ags|lawsuit|frontier-ai-safety",
+        "headline": "Four US states sue AI labs to halt high-risk models until independently checked",
+        "urls": [
+          "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+          "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+        ],
+        "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire sued Anthropic, Google, OpenAI, Meta, SpaceX and four Chinese firms in federal court on 16 December. They ask the court to halt training and release of new high-risk AI until it is indepe"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "cognizant|acquire|ohpen-mortgage-utility",
+        "headline": "Cognizant buys Ohpen and takes over part of Rabobank's mortgage processing",
+        "urls": [
+          "https://finovate.com/cognizant-acquires-ohpen-launches-ai-powered-mortgage-utility-with-rabobank/"
+        ],
+        "summary": "Cognizant has bought Dutch cloud core banking provider Ohpen, in a deal that closed on 15 December, to launch an AI-enabled Mortgage Utility for European lenders. Rabobank signed a 10-year agreement covering three of its mortgage businesses"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "esas|designation|dora-ctpp-2026",
+        "headline": "EU supervisors keep 19 technology providers under DORA oversight for 2027",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation"
+        ],
+        "summary": "The EBA, EIOPA and ESMA published their second annual list of critical ICT third-party providers on 16 December, again with 19 names, among them AWS, Microsoft, Google Cloud, SAP, IBM, Bloomberg and LSEG. Oracle EMEA Holdings and Digital Re"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "banque-de-france-euroclear|launch|tokenised-neu-cp",
+        "headline": "Banque de France and Euroclear launch tokenised commercial paper in Paris",
+        "urls": [
+          "https://fintechnews.ch/blockchain_bitcoin/banque-de-france-euroclear-tokenisation-neu-cp/87990/"
+        ],
+        "summary": "Banque de France and Euroclear have launched infrastructure for tokenised Negotiable European Commercial Paper under Project Pythagore, with first issues due this week, according to Fintech News Switzerland. Eight issuers, including Crédit "
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "clearwater-analytics|survey|emea-asset-managers-ai-risk",
+        "headline": "Two thirds of EMEA asset managers worry about hallucinations in AI investment research",
+        "urls": [
+          "https://www.financialinvestigator.nl/en/nieuws-detailpagina/2026/12/16/clearwater-analytics-asset-managers-in-emea-at-risk-from-increasing-use-of-ai"
+        ],
+        "summary": "Across 10 risk areas, an average of 60 percent of EMEA asset managers surveyed voice concern about risks from AI, research by Clearwater Analytics found. Sixty-six percent worry about hallucinations in investment research, 64 percent about "
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "oppenheimer|expansion|zurich-private-client-business",
+        "headline": "Oppenheimer picks Zurich over London for its European private client business",
+        "urls": [
+          "https://www.finews.com/news/english-news/75076-investment-bank-wealth-manager-oppenheimer-zurich-european-private-client-business-finma-license"
+        ],
+        "summary": "The US investment bank and wealth manager has FINMA authorisation for Oppenheimer (Switzerland) AG, which will serve private clients from Zurich offices opening in the first quarter of 2027. A second company for US clients awaits FINMA and "
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "swiss-re-institute|estimate|natcat-losses-2026",
+        "headline": "Swiss Re puts 2026 insured catastrophe losses at USD 90 billion",
+        "urls": [
+          "https://www.finews.com/news/english-news/75071-insured-natural-catastrophe-losses-2026-fall-below-100-billion-dollars-switzerland-costliest-storm"
+        ],
+        "summary": "Global insured natural catastrophe losses fell about 20 percent to USD 90 billion in 2026, below USD 100 billion for the first time in seven years, according to initial Swiss Re Institute estimates reported by finews. Storm Raphaela caused "
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "yougov|survey|lex-ubs-capital-2026-12",
+        "headline": "Poll finds 55 percent of Swiss back the 90 percent capital rule for UBS",
+        "urls": [
+          "https://www.finews.com/news/english-news/75077-lex-ubs-survey-yougov-support-tightening",
+          "https://www.swissinfo.ch/eng/swiss-economy/most-swiss-back-tougher-capital-rules-for-ubs-poll-finds/92551415"
+        ],
+        "summary": "A YouGov survey published on 16 December found 55 percent support for making UBS back its foreign subsidiaries with capital at 90 percent, as the Council of States proposes. Fifty-six percent put the financial system's safety ahead of banks"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "banque-cramer|settlement|milan-money-laundering",
+        "headline": "Banque Cramer settles its Milan money laundering case for under EUR 8 million",
+        "urls": [
+          "https://www.finews.com/news/english-news/75061-banque-cramer-settlement-money-laundering-italy-milan-fabian-kaeslin-martin-eichmann"
+        ],
+        "summary": "A Milan judge signed the settlement on 15 December, ending proceedings over claims that the Geneva private bank helped Italian clients launder untaxed money through the Bahamas from 2010 to 2018. The bank says it pays well under EUR 8 milli"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "eu-parliament|adoption|psr-psd3",
+        "headline": "EU adopts payment rules that make banks liable when fraud prevention fails",
+        "urls": [
+          "https://fintechnews.ch/regtech/eu-payment-fraud-rules-psd3-psr/87978/"
+        ],
+        "summary": "The European Parliament approved the Payment Services Regulation and the third Payment Services Directive, according to Fintech News Switzerland. Providers that fail to stop fraud will be liable for losses, impersonation victims who report "
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "google|release|gemini-titanium-cyber",
+        "headline": "Google releases Gemini Titanium, a cyber-defence model for vetted partners only",
+        "urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        ],
+        "summary": "Google DeepMind introduced Gemini Titanium on 16 December, available only through a new, more tightly governed Fairwind Beacon tier for approved partners. Google said it found 140 previously unknown vulnerabilities in Chromium, and helped W"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "databricks|launch|unity-ontology",
+        "headline": "Databricks moves its business ontology into Unity Catalog for any agent to use",
+        "urls": [
+          "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+        ],
+        "summary": "Databricks renamed Genie Ontology as Unity Ontology on 16 December and built it into Unity Catalog, so the same domains, tags and permissions govern data and business context. It is open-sourced in Unity Catalog OSS, any MCP-compatible agen"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "google|release|gemini-live-1-duplex-1",
+        "headline": "Google's Gemini Live 1 targets voice agents in more than 70 languages",
+        "urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        ],
+        "summary": "Google DeepMind released Gemini Live 1 and Gemini Live Duplex 1 on 16 December. Live 1 is its production model for voice agents across more than 70 languages and 2,000 voices, Duplex 1 can see, listen and talk at once, and cached input toke"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "anthropic|release|claude-code-2026-12-16",
+        "headline": "Claude for Outlook reaches all paid plans, and MCP tunnels go live for Enterprise",
+        "urls": [
+          "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+          "https://code.claude.com/docs/en/changelog#2-1-349"
+        ],
+        "summary": "Anthropic made Claude for Outlook generally available on all paid plans on 16 December and improved redlining in Word and deck building in PowerPoint. MCP tunnels to servers inside private networks are generally available on Claude Enterpri"
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "ecb|appoint|president-hernandez-de-cos",
+        "headline": "Update: EU leaders formally appoint Hernández de Cos as ECB president",
+        "urls": [
+          "https://www.srf.ch/news/wirtschaft/europaeische-zentralbank-spanier-hernandez-de-cos-wird-neuer-ezb-praesident"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "ecb|statistics|supervisory-banking-q3-2026",
+        "headline": "ECB says significant banks' CET1 ratio eased to 15.74 percent in the third quarter",
+        "urls": [
+          "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "eba|review|authority-cooperation-proposals",
+        "headline": "EBA proposes ways for prudential and resolution authorities to work together better",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "esma|mou|ifsca-indian-ccps",
+        "headline": "ESMA deal with India's IFSCA clears the way to restore access to Indian CCPs",
+        "urls": [
+          "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "women-wealth-management|launch|zurich",
+        "headline": "Women Wealth Management opens in Zurich with ex-Aquila chief Carine Frick-Delaloye on its board",
+        "urls": [
+          "https://www.finews.com/news/english-news/75053-trio-launched-women-wealth-management-founders-ex-aquila-bank-head-carine-frick-delaloye-bente-roth-edith-aldewereld"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "university-of-basel|release|basil-1b",
+        "headline": "University of Basel releases Basil 1B, a reasoning diffusion model for maths and code",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-16/universitaet-basel-entwickelt-ki-sprachmodell-fuer-mathematik-und-code"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "centiel|contract|ai-data-centre-ups",
+        "headline": "Lugano's Centiel wins about CHF 35.5 million to power a European AI data centre",
+        "urls": [
+          "https://www.inside-it.ch/centiel-erhaelt-millionenauftrag-fuer-ki-rechenzentrum-20261216"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "cyera|funding|usd-1bn-agent-security",
+        "headline": "Cyera raises USD 1 billion at a USD 20 billion valuation for agent security",
+        "urls": [
+          "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "ramp|funding|usd-3bn-78bn-valuation",
+        "headline": "Ramp raises USD 3 billion at a USD 78 billion valuation",
+        "urls": [
+          "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-17",
+        "mode": "daily",
+        "key": "cognition|acquire|zellic",
+        "headline": "Cognition buys security firm Zellic, its second cyber acquisition in two months",
+        "urls": [
+          "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -4897,14 +4950,14 @@
         "event": "ECB monetary policy decision",
         "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
         "added": "2026-11-01",
-        "checked": "2026-12-16"
+        "checked": "2026-12-17"
       },
       {
         "date": "2026-12-17",
         "event": "Bank of England rate decision",
         "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
         "added": "2026-11-01",
-        "checked": "2026-12-16"
+        "checked": "2026-12-17"
       },
       {
         "date": "2027-01-01",
@@ -5049,6 +5102,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-17",
+      "mode": "daily",
+      "overview": "Switzerland's cyber centre logs 101 attack reports in two weeks and asks for 24-hour patching, HSBC bars third-party AI agents from customer accounts, and four US states sue the leading AI labs to halt new high-risk models.",
+      "headlines": [
+        "Update: Swiss cyber centre logs 101 attack reports in two weeks, urges 24-hour patching",
+        "HSBC bars third-party AI agents from customer accounts and transactions",
+        "Four US states sue AI labs to halt high-risk models until independently checked"
+      ],
+      "audio_url": "audio/signal-2026-12-17.mp3",
+      "duration": 716.45,
+      "slug": "2026-12-17"
+    },
     {
       "date": "2026-12-16",
       "mode": "daily",
@@ -5221,19 +5287,6 @@
       "audio_url": "audio/signal-2026-12-02.mp3",
       "duration": 734.96,
       "slug": "2026-12-02"
-    },
-    {
-      "date": "2026-12-01",
-      "mode": "daily",
-      "overview": "Anthropic delays its next model as Dario Amodei proposes rules to pace AI, Lombard Odier hires UBS's Stéphane Rey to run technology and operations, and Radicant hands back its banking licence.",
-      "headlines": [
-        "Anthropic delays its next model by six weeks as Amodei proposes AI speed limits",
-        "Lombard Odier hires UBS's Stéphane Rey to run technology and operations",
-        "Radicant hands back its banking licence as BLKB's wind-down nears its end"
-      ],
-      "audio_url": "audio/signal-2026-12-01.mp3",
-      "duration": 723.76,
-      "slug": "2026-12-01"
     }
   ]
 }

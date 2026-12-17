@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-16T04:54+01:00",
+  "updated": "2026-12-17T04:50+01:00",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "mode": "daily",
+      "slug": "2026-12-17",
+      "title": "Signal · Thursday 17 December",
+      "kind": "Daily briefing",
+      "duration": 716.45,
+      "stories": 26,
+      "overview": "Switzerland's cyber centre logs 101 attack reports in two weeks and asks for 24-hour patching, HSBC bars third-party AI agents from customer accounts, and four US states sue the leading AI labs to halt new high-risk models.",
+      "path": "d/2026-12-17/",
+      "edition": "d/2026-12-17/edition.json"
+    },
     {
       "date": "2026-12-16",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Warren Buffett has died at 96, Zurich private bank Maerki Baumann has lost archived client data through an IT supplier, and ESMA will examine how investment firms use AI.",
       "path": "d/2026-12-02/",
       "edition": "d/2026-12-02/edition.json"
-    },
-    {
-      "date": "2026-12-01",
-      "mode": "daily",
-      "slug": "2026-12-01",
-      "title": "Signal · Tuesday 1 December",
-      "kind": "Daily briefing",
-      "duration": 723.76,
-      "stories": 28,
-      "overview": "Anthropic delays its next model as Dario Amodei proposes rules to pace AI, Lombard Odier hires UBS's Stéphane Rey to run technology and operations, and Radicant hands back its banking licence.",
-      "path": "d/2026-12-01/",
-      "edition": "d/2026-12-01/edition.json"
     }
   ]
 }
