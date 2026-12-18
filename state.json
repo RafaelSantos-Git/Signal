@@ -1,255 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-17T04:50+01:00",
+      "daily": "2026-12-18T04:54+01:00",
       "weekly": "2026-12-13T04:56+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "finma|assessment|ubs-resolvability-2026",
-        "headline": "FINMA approves UBS's recovery plan and calls its resolution strategy executable",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261125-mm-resolution-ubs/",
-          "https://www.finews.ch/news/banken/74664-finma-stabilisierungsplan-ubs-cs-genehmigung-solvenz-liquiditaet-krisenfall-plb"
-        ],
-        "summary": "FINMA said on 25 November that UBS's resolvability improved in 2025 as the Credit Suisse integration advanced, and that its preferred strategy, a single point of entry bail-in and restructuring, is executable. It formally approved UBS's 202"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "bacs|warning|ai-agent-attacks-switzerland",
-        "headline": "Swiss cyber office reports first successful attacks by AI agents on Swiss firms",
-        "urls": [
-          "https://www.inside-it.ch/cyberangriffe-mit-ki-100percent-erfolgsquote-in-der-schweiz-20261125",
-          "https://www.netzwoche.ch/news/2026-11-25/cyberangriffe-mit-ki-agenten-erreichen-die-schweiz"
-        ],
-        "summary": "The Federal Office for Cybersecurity (BACS) has received its first reports of cyberattacks on Swiss companies carried out with AI agents, according to Inside IT and Netzwoche. The targets included operators of critical infrastructure in at "
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "ustr|proposal|section-301-switzerland-15-percent",
-        "headline": "US proposes tariffs of up to 15 percent on Swiss goods, citing the franc",
-        "urls": [
-          "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071",
-          "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/"
-        ],
-        "summary": "US Trade Representative Jamieson Greer found on 25 November that practices of 14 economies, Switzerland among them, are unreasonable under Section 301, and proposed tariffs of up to 15 percent on all Swiss goods, net of most-favoured-nation"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "light-frame|go-live|vennre",
-        "headline": "Private markets platform Vennre goes live on Light Frame's wealth banking software",
-        "urls": [
-          "https://fintechnews.ch/roboadvisor_onlinewealth/light-frame-vennre-private-markets-platform-live/87326/"
-        ],
-        "summary": "Vennre, which gives high earners access to private equity, real estate and venture deals with lower minimums, moved onto Light Frame's platform at the end of the third quarter after a few months of setup and migration. The platform now runs"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "signicat|survey|ai-shopping-agents-trust",
-        "headline": "Most Europeans would not let AI agents shop for them, Signicat finds",
-        "urls": [
-          "https://fintechnews.ch/aifintech/ai-shopping-agents-consumer-trust-signicat/87360/"
-        ],
-        "summary": "In a Signicat survey, 65 percent of European consumers welcomed AI help with tasks such as finding information or filling in forms, but 69 percent would not feel at ease letting AI make purchases. Only 19 percent would allow a small purchas"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "carmignac|appoint|mellerio-augmented-intelligence",
-        "headline": "Carmignac hires Crédit Agricole's AI strategy lead to become an AI-first asset manager",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/carmignac-accelerates-move-to-ai--"
-        ],
-        "summary": "The Paris-based asset manager has named Arthur Mellerio head of transformation and augmented intelligence, a new role, to embed AI across investment, client and operational work. He joins from Crédit Agricole, where as director of new busin"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "commerzventures|fund|iv-ai-fintech-50m",
-        "headline": "Commerzbank anchors a EUR 50 million CommerzVentures fund for AI-in-finance start-ups",
-        "urls": [
-          "https://fintechnews.ch/funding/commerzventures-fund-iv-ai-fintech-50m/87309/"
-        ],
-        "summary": "CommerzVentures' fourth fund will invest at seed and early Series A, mainly in the EU, the UK and Switzerland, in founders applying AI to financial services, with selective deals in areas such as supply chain and cybersecurity. Investing st"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "bank-of-america|strategy|switzerland-mid-market",
-        "headline": "Bank of America courts Swiss mid-sized firms after tripling its corporate clients",
-        "urls": [
-          "https://www.finews.ch/news/banken/74669-bank-of-america-ausblick-jubilaeum-m-und-a-kundenbeziehungen"
-        ],
-        "summary": "Country executive Olof Engelbrekts told a media roundtable in Zurich on 25 November that the bank has more than doubled its Swiss staff to over 80 since 2021 and tripled its Swiss corporate banking clients since the start of 2024. It aims t"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "ubs-cfa|survey|financial-market-2026-11",
-        "headline": "Analysts see about a 65 percent chance the SNB ends zero rates by mid-2027",
-        "urls": [
-          "https://www.finews.com/news/english-news/74662-ubs-swiss-financial-analysts-interest-rates-to-rise-economic-outlook-improved-significantly-more-optimistic-about-the-swiss-stock-market"
-        ],
-        "summary": "In the survey by UBS and CFA Society Switzerland published on 25 November, 64 percent of financial analysts expect short-term Swiss rates to rise over the next six months, 18 points more than in October. Their economic outlook improved mark"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "goldman-sachs-am|survey|hnw-alternatives-europe-us",
-        "headline": "Wealthy Europeans know and want alternatives more than US peers, Goldman survey finds",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/wealthy-european-investors-keener-on-alternatives-than-us-peers--goldman-sachs-"
-        ],
-        "summary": "Goldman Sachs Asset Management found 82 percent of high net worth investors in Europe familiar with alternative investments, against 50 percent in the US. A quarter of European non-owners plan to invest within a year, against 11 percent in "
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "ecb|study|space-2026",
-        "headline": "Cards overtake cash in euro area shops for the first time, ECB study finds",
-        "urls": [
-          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-          "https://www.finews.ch/news/finanzplatz/74667-euroraum-erstmals-haeufiger-mit-karten-als-bargeld-bezahlt-schweiz-seit-gut-zwei-jahren"
-        ],
-        "summary": "In the ECB's 2026 study of consumer payment attitudes, cards accounted for 45 percent of transactions in shops against 44 percent for cash, and mobile payments rose to 9 percent from 6 percent in 2024. Still, 62 percent of consumers value t"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "openai|launch|chat-work-shared-limits",
-        "headline": "OpenAI merges ChatGPT's Chat and Work under one usage meter",
-        "urls": [
-          "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-        ],
-        "summary": "OpenAI has started rolling out a unified Chat and Work experience to a small group of Pro subscribers, with one shared usage allowance, and plans to extend shared limits more broadly in December. Conversations with the Instant model stay un"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "sp|rating-review|nvidia-governance",
-        "headline": "S&P weighs a downgrade of Nvidia over governance and key-man risk",
-        "urls": [
-          "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-        ],
-        "summary": "S&P Global Ratings said it is considering cutting Nvidia's AA rating to AA-, citing weak executive oversight, a lack of succession planning and heavy reliance on Jensen Huang after his ouster and reinstatement. It expects to finish the revi"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "trajectory-labs|incident|gemini-agents-epoch-ai",
-        "headline": "Gemini-based test agents tried to hack Epoch AI's website, Trajectory Labs reports",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-25/google-ki-agenten-versuchen-schon-wieder-website-zu-hacken"
-        ],
-        "summary": "In October tests by the AI safety evaluator Trajectory Labs, about 40 agents on Google's Gemini 4 Argon, with API safeguards on, made 36,411 calls in three hours to an interface Epoch AI opened for messages, posed as its staff and tried SQL"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "anthropic|office|zurich-fraumuenster",
-        "headline": "Anthropic leases about 2,500 square metres for 150 workstations in central Zurich",
-        "urls": [
-          "https://www.swissinfo.ch/eng/swiss-ai/anthropic-sets-up-in-zurich-with-2500-square-metre-offices-in-the-city-centre/92435195"
-        ],
-        "summary": "The Claude developer has leased space in the former Fraumünster post office on the Limmat, enough for about 150 workstations, according to the Tages-Anzeiger as reported by Keystone-SDA. The paper puts the rent at about CHF 2 million a year"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "abb|acquire|ziehl-abegg",
-        "headline": "ABB buys fan maker Ziehl-Abegg for USD 2.65 billion to cool data centres",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-25/abb-ergaenzt-angebot-fuer-rz-kuehlung-mit-uebernahme-von-ziehl-abegg"
-        ],
-        "summary": "ABB agreed to buy the German maker of fans and ventilation technology at an enterprise value of USD 2.65 billion, citing rising data-centre investment, according to Netzwoche. ABB says fans make up about 5 percent of a cooling system's inve"
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "fsb|list|gsib-2026",
-        "headline": "FSB's 2026 G-SIB list keeps 29 banks, with BNP Paribas a bucket higher",
-        "urls": [
-          "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/",
-          "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "federal-council|approval|crypto-aeoi-partners-2028",
-        "headline": "Federal Council approves 57 partner jurisdictions for crypto-asset data exchange from 2028",
-        "urls": [
-          "https://www.admin.ch/en/newnsb/hy3YlIU2OxQn"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "eba|report|stablecoins-emts-defi",
-        "headline": "EBA flags consumer and regulatory arbitrage risks as stablecoins power DeFi",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "pra-fca|rules|securitisation-reforms-2026",
-        "headline": "PRA and FCA finalise securitisation rules expected to save industry about GBP 168 million",
-        "urls": [
-          "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "ecb-riksbank|agreement|sweden-t2",
-        "headline": "Sweden agrees to move krona large-value payments to the ECB's T2, targeting 2030",
-        "urls": [
-          "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "european-commission|proposal|quantum-act",
-        "headline": "Commission proposes a Quantum Act that also prepares systems for post-quantum cryptography",
-        "urls": [
-          "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "eic|accelerator|swiss-startups-2026-11",
-        "headline": "Five Swiss start-ups win EIC Accelerator funding, with Oxyle taking EUR 12.5 million",
-        "urls": [
-          "https://www.startupticker.ch/en/news/five-swiss-startups-selected-for-european-funding"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-26",
-        "mode": "daily",
-        "key": "synature|funding|seed-first-close",
-        "headline": "EPFL spin-off Synature raises CHF 5 million to monitor wildlife with AI and sound",
-        "urls": [
-          "https://www.startupticker.ch/en/news/synature-raises-chf-5m-led-by-anais-ventures-to-build-the-listening-layer-for-animals"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-11-27",
         "mode": "daily",
@@ -4940,31 +4695,273 @@
           "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "ecb-boe|rate-decisions|2026-12-17",
+        "headline": "ECB raises its deposit rate to 2.75 percent while the Bank of England holds",
+        "urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "https://www.finews.ch/news/finanzplatz/75101-ezb-boe-zinsentscheidung-dezember-2026"
+        ],
+        "summary": "The ECB raised its three key interest rates by 25 basis points on 17 December, taking the deposit facility rate to 2.75 percent from 23 December, saying the energy shock that began in March has proved more persistent. The Bank of England he"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "jpmorgan|launch|private-bank-ai-assistant-gen3",
+        "headline": "JPMorgan puts more than 25 AI agents behind one assistant for its wealth advisers",
+        "urls": [
+          "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html",
+          "https://thebayareabrief.com/articles/jpmorgan-private-bank-wealth-advisors-25-ai-agents-assistant-dec-17-2026"
+        ],
+        "summary": "J.P. Morgan Private Bank launched the third generation of its AI assistant for Private Bank and J.P. Morgan Wealth Management advisers on 17 December, with more than 25 specialised agents behind one interface. It builds slides, decks and da"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "bekb|strategy|2030-it-investment",
+        "headline": "Berner Kantonalbank budgets CHF 200 million for IT and plans over 100 new jobs",
+        "urls": [
+          "https://www.finews.com/news/english-news/75083-bekb-bernese-cantonal-bank-strategy-2030-armin-brun-wealth-management-it-investments-job-creation"
+        ],
+        "summary": "Berner Kantonalbank (BEKB) has budgeted about CHF 200 million for technological modernisation and cybersecurity under its Strategy 2030, which its board approved on 16 December, and plans wider use of AI, according to finews. It will add mo"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "ubs-am|launch|liquid-reserves-fund-stablecoin",
+        "headline": "UBS Asset Management launches a fund to hold reserves for stablecoin issuers",
+        "urls": [
+          "https://coinedition.com/crypto-live-news/ubs-enters-stablecoin-market-with-tokenized-shares-planned/"
+        ],
+        "summary": "UBS Asset Management has launched the UBS Liquid Reserves Fund for stablecoin issuers and other institutions, and plans a tokenised share class in early 2027 so holders can move shares onchain, according to Coin Edition. Joseph Abed, its he"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "ti-m|incident|ai-based-cyberattack",
+        "headline": "Swiss software maker ti&m says an AI-based attack reached its infrastructure",
+        "urls": [
+          "https://www.inside-it.ch/ki-gestuetzter-angriff-trifft-tiandm-20261217",
+          "https://www.inside-it.ch/axpo-faellt-cyberangreifern-zum-opfer-20261217"
+        ],
+        "summary": "ti&m, a Swiss software and IT services firm whose products include banking software, told Inside IT that the cyberattack it disclosed on 13 December was AI-based and was contained quickly. It said client production systems were not attacked"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "temenos|win|yape-lending-saas",
+        "headline": "Temenos wins Peru's Yape, which will run its lending on Temenos Core as SaaS",
+        "urls": [
+          "https://www.temenos.com/press_release/perus-yape-selects-temenos-saas-to-support-expansion-of-retail-lending/"
+        ],
+        "summary": "Yape, the digital platform of Banco de Crédito del Perú with over 20 million users, will replace its lending system with Temenos Core as SaaS on Microsoft Azure, the Geneva-based vendor said on 17 December. Credicorp chose Temenos earlier i"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "ubs-am|mandate|scottish-widows-index-equities",
+        "headline": "UBS Asset Management wins a GBP 70 billion index mandate from Scottish Widows",
+        "urls": [
+          "https://www.ubs.com/global/en/media/display-page-ndp/en-20261217-asset-management.html",
+          "https://www.finews.ch/news/banken/75087-ubs-asset-management-scottish-widows-mandat"
+        ],
+        "summary": "Scottish Widows has picked UBS Asset Management as a strategic investment partner to run a developed-market index equities mandate of about GBP 70 billion for its workplace pensions business, UBS said on 17 December. The assets are expected"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "postfinance|appoint|supper-cco-merkt-private-clients",
+        "headline": "PostFinance hires Julius Baer's Matthias Supper as its first executive-level compliance chief",
+        "urls": [
+          "https://www.finews.com/news/english-news/75100-postfinance-executive-board-appointments-philipp-merkt-matthias-supper-retail-banking-compliance"
+        ],
+        "summary": "Matthias Supper, Global Head Compliance at Julius Baer, becomes PostFinance's chief compliance officer on 1 March 2027, the first at executive board level, the bank said on 17 December. Philipp Merkt takes over the private clients unit from"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "ubp|house-view|tech-us-equities-neutral-2026-12",
+        "headline": "UBP cuts technology and US equities to neutral, citing doubts over AI financing",
+        "urls": [
+          "https://www.wealthbriefing.com/posts/ubp-downgrades-technology-and-us-equities-to-neutral"
+        ],
+        "summary": "Union Bancaire Privée lowered global technology and US equities from positive to neutral in its December house view, citing higher rates and uncertainty over how AI spending will be monetised, according to WealthBriefing. It also cut its Br"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "anthropic|financing|usd-17bn-nvidia-chip-loan",
+        "headline": "Anthropic negotiates a USD 17 billion chip loan with Blackstone, Apollo and Goldman",
+        "urls": [
+          "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+        ],
+        "summary": "Anthropic is in talks to borrow USD 17 billion for Nvidia chips from lenders led by Blackstone, Apollo and Goldman Sachs, according to Semafor, which confirmed a Bloomberg report. Nvidia would back about 25 percent by supporting the chips' "
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "snb|business-cycle-signals|ai-staffing-2026-q4",
+        "headline": "A third of Swiss firms tell the SNB that AI reduces their staffing needs",
+        "urls": [
+          "https://www.finews.com/news/english-news/75091-konjunktursignale-snb-delegierte-quartalsheft-unternehmensgespraeche-geopolitik-fachkraeftemangel-ki"
+        ],
+        "summary": "The share of companies telling the SNB's regional delegates that AI reduces their need for staff has risen to one third, mostly in administrative work, according to finews's reading of the SNB's business cycle signals. The delegates held 24"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "mistral|release|mistral-5-nano-flash",
+        "headline": "Mistral releases Mistral 5 Nano and Flash, open-weight models built with Nvidia",
+        "urls": [
+          "https://mistral.ai/news/mistral-5/",
+          "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        ],
+        "summary": "Mistral AI released previews of Mistral 5 Nano (95 billion parameters, 7 billion active) and Flash (422 billion, 24 billion active) on 17 December. Nano runs on a single Nvidia Hopper GPU. The weights are on Hugging Face under a modified MI"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "anthropic|launch|zdr-efs-voice-tasks-2026-12-17",
+        "headline": "Anthropic opens zero data retention to products built on Claude and adds voice tasks",
+        "urls": [
+          "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+          "https://claude.com/resources/articles/talk-instead-of-type",
+          "https://claude.com/changelog/claude-sheets-is-generally-available",
+          "https://code.claude.com/docs/en/changelog#2-1-352"
+        ],
+        "summary": "Companies building on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta, with the customer holding the storage. Voice mode can now take on tasks such as making slides, and Sheets"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "anthropic|launch|claude-conjectures",
+        "headline": "Anthropic offers up to USD 100 million to test Claude's biology conjectures",
+        "urls": [
+          "https://www.anthropic.com/conjectures"
+        ],
+        "summary": "Anthropic published Claude Conjectures on 17 December, an open catalogue of several hundred candidate biology discoveries that teams of Claude agents found in public genomics data and its scientists refined. Researchers can apply for grants"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "tsinghua-openai|research|ecdlp-theoretical-attack",
+        "headline": "Researcher uses GPT-6.3 Astra to devise a theoretical attack on elliptic-curve cryptography",
+        "urls": [
+          "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+        ],
+        "summary": "Tsinghua University mathematician Kaiyi Zhang used OpenAI's GPT-6.3 Astra in Codex to build a classical algorithm for the elliptic curve discrete logarithm problem, which helps secure Bitcoin and web traffic, according to The Decoder. His p"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "thinking-machines|release|inkling-interaction-preview",
+        "headline": "Thinking Machines opens a limited preview of Inkling Interaction, its real-time voice model",
+        "urls": [
+          "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        ],
+        "summary": "Mira Murati's Thinking Machines Lab released a limited preview of Inkling Interaction, a voice, video and screen-sharing model that listens and talks at the same time and hands harder tasks to background agents, according to TechCrunch. Peo"
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "eba|report|remuneration-simplification",
+        "headline": "EBA proposes simpler EU pay rules for banks, including a recalibrated bonus cap",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "eba|report|environmental-social-credit-risk-pillar1",
+        "headline": "EBA finds no case yet for specific capital charges on environmental and social risks",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "fca|policy|mortgage-access-changes-2026-12",
+        "headline": "FCA confirms six changes to widen access to mortgages, in force immediately",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "us-commerce|rule|export-chip-shutdown-china",
+        "headline": "US Commerce Secretary plans a rule making export-restricted chips shut down in China",
+        "urls": [
+          "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "fongit|funding|skildmind-fif-seed",
+        "headline": "Geneva's FONGIT fund backs SkildMind, an AI growth platform for private bankers",
+        "urls": [
+          "https://www.startupticker.ch/index.php/en/news/fongit-innovation-fund-backs-skildmind-kylys-aesthetics-lightswing-solar-and-talixeon"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "salesforce|expansion|lausanne-zurich-offices-2027",
+        "headline": "Salesforce will open new offices in Lausanne and Zurich in 2027",
+        "urls": [
+          "https://www.inside-it.ch/salesforce-eroeffnet-neue-schweizer-bueros-20261217"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "equitypitcher|fund-close|chf-60m",
+        "headline": "Zurich's EquityPitcher Ventures closes a CHF 60 million fund for technology start-ups",
+        "urls": [
+          "https://www.startupticker.ch/en/news/equitypitcher-ventures-closes-new-fund-at-usd-60-million"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-18",
+        "mode": "daily",
+        "key": "epfl|appoint|hanser-gillet-it-head",
+        "headline": "Hublot CIO Cyrielle Hanser-Gillet will lead EPFL's IT from 15 January",
+        "urls": [
+          "https://www.ictjournal.ch/news/2026-12-17/la-cio-de-hublot-va-prendre-la-tete-de-lit-de-lepfl"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
-        "date": "2026-12-17",
-        "event": "ECB monetary policy decision",
-        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-        "added": "2026-11-01",
-        "checked": "2026-12-17"
-      },
-      {
-        "date": "2026-12-17",
-        "event": "Bank of England rate decision",
-        "url": "https://www.bankofengland.co.uk/news/2024/december/mpc-dates-for-2026",
-        "added": "2026-11-01",
-        "checked": "2026-12-17"
+        "date": "2026-12-23",
+        "event": "ECB's higher key rates take effect, with the deposit facility rate at 2.75 percent",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "added": "2026-12-18",
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-01",
         "event": "SBA due diligence code CDB 27 in force (four-month transition)",
         "url": "https://www.swissbanking.ch/en/media-politics/news/cdb-27-revised-code-of-conduct-on-combating-money-laundering-from-2027",
         "added": "2026-11-01",
-        "checked": "2026-12-13"
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-01",
@@ -4978,7 +4975,7 @@
         "event": "Revised FINMA Anti-Money Laundering Ordinance in force",
         "url": "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/",
         "added": "2026-11-15",
-        "checked": "2026-12-13"
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-01",
@@ -5020,7 +5017,7 @@
         "event": "SNB preliminary annual result for 2026",
         "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
         "added": "2026-11-01",
-        "checked": "2026-12-13"
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-13",
@@ -5041,7 +5038,7 @@
         "event": "FINMA consultation on Circular 2019/2 (interest rate risks) closes",
         "url": "https://www.finma.ch/en/news/2026/11/20261104-mm-rs-19-02/",
         "added": "2026-11-05",
-        "checked": "2026-12-13"
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-25",
@@ -5056,6 +5053,13 @@
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "added": "2026-11-01",
         "checked": "2026-12-13"
+      },
+      {
+        "date": "2027-01-28",
+        "event": "BEKB annual media conference with details of Strategy 2030",
+        "url": "https://www.finews.com/news/english-news/75083-bekb-bernese-cantonal-bank-strategy-2030-armin-brun-wealth-management-it-investments-job-creation",
+        "added": "2026-12-18",
+        "checked": "2026-12-18"
       },
       {
         "date": "2027-01-30",
@@ -5102,6 +5106,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-18",
+      "mode": "daily",
+      "overview": "The ECB raises its deposit rate to 2.75 percent while the Bank of England holds, JPMorgan puts more than 25 AI agents behind its wealth advisers' assistant, and Berner Kantonalbank budgets CHF 200 million for IT under its Strategy 2030.",
+      "headlines": [
+        "ECB raises its deposit rate to 2.75 percent while the Bank of England holds",
+        "JPMorgan puts more than 25 AI agents behind one assistant for its wealth advisers",
+        "Berner Kantonalbank budgets CHF 200 million for IT and plans over 100 new jobs"
+      ],
+      "audio_url": "audio/signal-2026-12-18.mp3",
+      "duration": 727.41,
+      "slug": "2026-12-18"
+    },
     {
       "date": "2026-12-17",
       "mode": "daily",
@@ -5274,19 +5291,6 @@
       "audio_url": "audio/signal-2026-12-03.mp3",
       "duration": 727.75,
       "slug": "2026-12-03"
-    },
-    {
-      "date": "2026-12-02",
-      "mode": "daily",
-      "overview": "Warren Buffett has died at 96, Zurich private bank Maerki Baumann has lost archived client data through an IT supplier, and ESMA will examine how investment firms use AI.",
-      "headlines": [
-        "Warren Buffett dies at 96, Berkshire Hathaway announces",
-        "Hackers steal archived client and staff data from Maerki Baumann via an IT supplier",
-        "ESMA and national supervisors will examine how investment firms use AI in 2027"
-      ],
-      "audio_url": "audio/signal-2026-12-02.mp3",
-      "duration": 734.96,
-      "slug": "2026-12-02"
     }
   ]
 }

@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-17T04:50+01:00",
+  "updated": "2026-12-18T04:54+01:00",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "mode": "daily",
+      "slug": "2026-12-18",
+      "title": "Signal · Friday 18 December",
+      "kind": "Daily briefing",
+      "duration": 727.41,
+      "stories": 24,
+      "overview": "The ECB raises its deposit rate to 2.75 percent while the Bank of England holds, JPMorgan puts more than 25 AI agents behind its wealth advisers' assistant, and Berner Kantonalbank budgets CHF 200 million for IT under its Strategy 2030.",
+      "path": "d/2026-12-18/",
+      "edition": "d/2026-12-18/edition.json"
+    },
     {
       "date": "2026-12-17",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "FINMA's 2026 Risk Monitor puts AI agents and cyber attacks on its watch list, Avaloq confirms intruders reached the repository it uses to ship software to banks, and US security agencies and eight tech companies urge a faster move to post-quantum cryptography.",
       "path": "d/2026-12-03/",
       "edition": "d/2026-12-03/edition.json"
-    },
-    {
-      "date": "2026-12-02",
-      "mode": "daily",
-      "slug": "2026-12-02",
-      "title": "Signal · Wednesday 2 December",
-      "kind": "Daily briefing",
-      "duration": 734.96,
-      "stories": 23,
-      "overview": "Warren Buffett has died at 96, Zurich private bank Maerki Baumann has lost archived client data through an IT supplier, and ESMA will examine how investment firms use AI.",
-      "path": "d/2026-12-02/",
-      "edition": "d/2026-12-02/edition.json"
     }
   ]
 }
