@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-18T04:54+01:00",
+  "updated": "2026-12-20T04:53+01:00",
   "editions": [
+    {
+      "date": "2026-12-20",
+      "mode": "weekly",
+      "slug": "2026-12-20-weekly",
+      "title": "Signal · Sunday 20 December",
+      "kind": "Weekly watch",
+      "duration": 772.51,
+      "stories": 21,
+      "overview": "Swiss attack reports surge as AI agents spread, HSBC shuts outside agents out while Nubank lets them in, KOF ties more than half the rise in Swiss unemployment to generative AI, the ECB and Bank of Japan raise rates as the SNB stays at zero, and Julius Baer weighs dropping institutional clients.",
+      "path": "d/2026-12-20-weekly/",
+      "edition": "d/2026-12-20-weekly/edition.json"
+    },
     {
       "date": "2026-12-18",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption, EU and UK supervisors flag banks' reliance on a few AI providers, and Leonteq's chief executive steps down as its board orders a review.",
       "path": "d/2026-12-04/",
       "edition": "d/2026-12-04/edition.json"
-    },
-    {
-      "date": "2026-12-03",
-      "mode": "daily",
-      "slug": "2026-12-03",
-      "title": "Signal · Thursday 3 December",
-      "kind": "Daily briefing",
-      "duration": 727.75,
-      "stories": 27,
-      "overview": "FINMA's 2026 Risk Monitor puts AI agents and cyber attacks on its watch list, Avaloq confirms intruders reached the repository it uses to ship software to banks, and US security agencies and eight tech companies urge a faster move to post-quantum cryptography.",
-      "path": "d/2026-12-03/",
-      "edition": "d/2026-12-03/edition.json"
     }
   ]
 }
