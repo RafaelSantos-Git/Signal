@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-20T04:53+01:00",
+  "updated": "2026-12-21T04:53+01:00",
   "editions": [
+    {
+      "date": "2026-12-21",
+      "mode": "daily",
+      "slug": "2026-12-21",
+      "title": "Signal · Monday 21 December",
+      "kind": "Daily briefing",
+      "duration": 744.51,
+      "stories": 21,
+      "overview": "Microsoft pulls its post-quantum deadline forward to the end of 2027, Anthropic will block LLM pretraining research in its next Opus model, and the Federal Council keeps the SNB's Governing Board in office until 2033.",
+      "path": "d/2026-12-21/",
+      "edition": "d/2026-12-21/edition.json"
+    },
     {
       "date": "2026-12-20",
       "mode": "weekly",
@@ -157,18 +169,6 @@
       "overview": "AI labs find weaknesses in widely used cryptography as supervisors press banks to migrate, FINMA flags AI agents while Avaloq and Maerki Baumann disclose breaches, European supervisors map banks' reliance on a few AI providers, AWS brings Claude into customers' own data centres, and Europe's big bank deals take their next steps.",
       "path": "d/2026-12-06-weekly/",
       "edition": "d/2026-12-06-weekly/edition.json"
-    },
-    {
-      "date": "2026-12-04",
-      "mode": "daily",
-      "slug": "2026-12-04",
-      "title": "Signal · Friday 4 December",
-      "kind": "Daily briefing",
-      "duration": 764.43,
-      "stories": 21,
-      "overview": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption, EU and UK supervisors flag banks' reliance on a few AI providers, and Leonteq's chief executive steps down as its board orders a review.",
-      "path": "d/2026-12-04/",
-      "edition": "d/2026-12-04/edition.json"
     }
   ]
 }

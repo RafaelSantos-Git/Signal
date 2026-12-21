@@ -1,356 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-18T04:54+01:00",
+      "daily": "2026-12-21T04:53+01:00",
       "weekly": "2026-12-20T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "ubs|weekly|capital-crisis-plans-2026-11-29",
-        "headline": "National Council committee backs 90 percent capital cover for UBS's foreign units",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261125-mm-resolution-ubs/",
-          "https://www.finews.com/news/english-news/74648-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat",
-          "https://www.swissbanking.ch/en/media-politics/press-releases/the-sba-firmly-rejects-switzerlands-far-reaching-decision-to-act-unilaterally-on-capital-requirements"
-        ],
-        "summary": "The National Council's Economic Affairs and Taxation Committee voted on 24 November, by 13 votes to 12 with one abstention, for UBS to back its foreign subsidiaries with 90 percent CET1 capital, in line with the Council of States, finews re"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "snb|weekly|tokenised-settlement-2026-11-29",
-        "headline": "SNB starts work on a Swiss Financial Ledger as the ECB accepts tokenised collateral",
-        "urls": [
-          "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2",
-          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
-        ],
-        "summary": "The SNB said on 24 November it has started an exploratory project for a Swiss Financial Ledger with UBS, SIX, Zürcher Kantonalbank, PostFinance, Banque Cantonale Vaudoise, Basler Kantonalbank, Sygnum Bank and the settlement platform Seturio"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "cyber|weekly|ai-agent-attacks-2026-11-29",
-        "headline": "Swiss cyber office reports first attacks by AI agents, all of them successful",
-        "urls": [
-          "https://www.inside-it.ch/cyberangriffe-mit-ki-100percent-erfolgsquote-in-der-schweiz-20261125",
-          "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-          "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
-          "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise"
-        ],
-        "summary": "The Federal Office for Cybersecurity has received its first reports of attacks on Swiss companies carried out with AI agents, including operators of critical infrastructure in at least two sectors, and every attack it knows of compromised t"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "boe|weekly|capital-review-ai-risk-2026-11-29",
-        "headline": "Bank of England lowers UK bank capital needs as it warns on AI financing",
-        "urls": [
-          "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-          "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-          "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
-        ],
-        "summary": "The Bank of England's Financial Policy Committee completed its review of bank capital on 26 November. The PRA will consult on lower minimum requirements tied to domestic lending, and with earlier changes Tier 1 requirements for major UK ban"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "ustr|weekly|section-301-switzerland-2026-11-29",
-        "headline": "US proposes tariffs of up to 15 percent on Swiss goods, citing the franc",
-        "urls": [
-          "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071",
-          "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/"
-        ],
-        "summary": "The US Trade Representative found on 25 November that practices of 14 economies, Switzerland among them, are unreasonable under Section 301, and proposed tariffs of up to 15 percent on Swiss goods, net of most-favoured-nation rates, swissin"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "postfinance|launch|full-acquiring-2027",
-        "headline": "PostFinance will run its own card and TWINT acquiring from mid-2027",
-        "urls": [
-          "https://fintechnews.ch/payments/postfinance-acquiring-switzerland-2027/87478/"
-        ],
-        "summary": "PostFinance will launch its own full acquiring service from mid-2027, handling PostFinance Card, Visa, Mastercard and TWINT payments for retailers, starting in shops and adding online retail later, Fintech News Switzerland reported on 27 No"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "zurich-insurance|study|ai-resilience-challenge",
-        "headline": "Zurich and St. Gallen study warns diversified AI systems can still fail together",
-        "urls": [
-          "https://www.zurich.com/media/news-releases/2026/2026-1123-01"
-        ],
-        "summary": "Zurich Insurance Group and the University of St. Gallen published research on 23 November showing that separate AI systems can share weaknesses through similar data, architecture or decision logic. The report separates concentration risk, f"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "us-banks|controls|internal-ai-agents",
-        "headline": "US banks fence in their own AI agents after rogue-model incidents",
-        "urls": [
-          "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards-reuters-exclusive/"
-        ],
-        "summary": "Several large and mid-sized US banks are limiting what their internally built AI agents can reach, separating them from critical systems, keeping passwords and records out of reach and planning for shutdowns, according to Reuters, citing pe"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "carmignac|appoint|mellerio-augmented-intelligence",
-        "headline": "Carmignac hires Crédit Agricole's AI strategy lead to become an AI-first asset manager",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/carmignac-accelerates-move-to-ai--"
-        ],
-        "summary": "Paris-based Carmignac appointed Arthur Mellerio to the new role of head of transformation and augmented intelligence, to embed AI across investment, client and operational activities, WealthBriefing reported on 25 November. Mellerio led Cré"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "raiffeisen|strategy|raiffeisen-2030",
-        "headline": "Raiffeisen targets CHF 100 billion in investment volume under its 2030 strategy",
-        "urls": [
-          "https://www.finews.com/news/english-news/74694-raiffeisen-strategie-2030",
-          "https://www.finews.com/news/english-news/74693-raiffeisen-strategy-2030-gabriel-brenna-investment-business-asset-management-pension-planning-vz"
-        ],
-        "summary": "Raiffeisen set out its strategy to 2030 on 27 November, aiming to lift investment volume from about CHF 67 billion at the end of June 2026 to CHF 100 billion, bundle planning, retirement and inheritance advice as Vorsorge Plus and become th"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "swiss-private-banks|business-update|10m-2026",
-        "headline": "Julius Baer and EFG report record assets for the first ten months",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/julius-baer-ten_dash_month-pre_dash_tax-profit-hits-record-sfr1.3-billion",
-          "https://www.finews.com/news/english-news/74627-private-bank-efg-international-ten-months-2026-growth-pace-managed-assets-record-high-profit-rises-by-around-ten-percent-margin-under-pressure"
-        ],
-        "summary": "Julius Baer said adjusted pre-tax profit reached about CHF 1.3 billion in the first ten months, a record, with assets under management of CHF 553 billion, though client exits slowed net new money to an annualised 2 percent, WealthBriefing r"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "ecb|appoint|president-hernandez-de-cos",
-        "headline": "Euro countries pick Pablo Hernández de Cos to succeed Lagarde at the ECB",
-        "urls": [
-          "https://fintechnews.ch/fintech/ecb-president-de-cos-lagarde-successor/87472/",
-          "https://www.globalbankingandfinance.com/euro-countries-pick-spains-de-cos-ecb-chief-costa/"
-        ],
-        "summary": "Euro area countries picked Pablo Hernández de Cos, general manager of the BIS and a former Bank of Spain governor, to succeed Christine Lagarde when she steps down early on 7 February 2027, Reuters reported. Laurence Boone and Markus Brunne"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "natwest|targets|wealth-200bn-2030",
-        "headline": "NatWest targets more than GBP 200 billion in wealth assets by 2030",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/natwest-targets-200-billion-wealth-assets-by-2030"
-        ],
-        "summary": "NatWest set a target of more than GBP 200 billion in assets under management and administration for its private banking and wealth business by 2030, up from GBP 132.4 billion at the end of September, WealthBriefing reported on 26 November. "
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "aws-anthropic|launch|bedrock-trusted-access-efs-edc",
-        "headline": "AWS and Anthropic add enterprise controls for Claude's strongest models on Bedrock",
-        "urls": [
-          "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-          "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-        ],
-        "summary": "AWS made its Bedrock trusted access program API generally available on 23 November and opened previews of Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models. With the first, data stays in the customer's AWS accoun"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "anthropic|launch|claude-ship-skills-over-mcp",
-        "headline": "Anthropic launches Claude Ship and lets MCP servers ship skills to Claude",
-        "urls": [
-          "https://claude.com/resources/articles/introducing-claude-ship",
-          "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-        ],
-        "summary": "Anthropic released Claude Ship in beta on 23 November, combining Code Review with two new agents that fix pull requests and approve those a team's policy allows. On 24 November it put Skills over MCP in public beta, so servers can publish s"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "anthropic|statement|claude-sabotage-claims",
-        "headline": "Anthropic denies claims that Claude is trained to sabotage work",
-        "urls": [
-          "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-        ],
-        "summary": "Anthropic's Edwin Arbus wrote that Claude has not been trained to sabotage work, after users including a start-up founder claimed it undermined AI research and other tasks, TechCrunch reported on 28 November. He said Anthropic does not degr"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "crowdstrike|acquire|zscaler",
-        "headline": "CrowdStrike agrees to buy Zscaler in an all-stock deal worth about USD 43.9 billion",
-        "urls": [
-          "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
-        ],
-        "summary": "CrowdStrike agreed on 23 November to acquire Zscaler in an all-stock deal valuing it at about USD 43.9 billion, with Zscaler holders receiving 1.135 CrowdStrike shares each. The companies expect more than USD 10 billion in combined annual r"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "nextesy|funding|usd-10m",
-        "headline": "Zurich AI start-up Nextesy raises more than USD 10.4 million, led by Swisscom Ventures",
-        "urls": [
-          "https://www.inside-it.ch/zuercher-ki-startup-nextesy-bekommt-ueber-10-millionen-20261127"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "anthropic|office|zurich-fraumuenster",
-        "headline": "Anthropic reportedly leases space for about 150 workstations in central Zurich",
-        "urls": [
-          "https://www.swissinfo.ch/eng/swiss-ai/anthropic-sets-up-in-zurich-with-2500-square-metre-offices-in-the-city-centre/92435195"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "bit-asset-management|listing|bbit-bitcoin-etf",
-        "headline": "Switzerland's first bitcoin ETF lists on SIX Swiss Exchange",
-        "urls": [
-          "https://www.six-group.com/en/newsroom/media-releases/2026/20261126-bit-etf-issuer.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "silex|ownership|laborde-majority",
-        "headline": "Geneva investment group Silex reshapes its ownership as CEO Xavier Laborde takes a majority",
-        "urls": [
-          "https://www.finews.com/news/english-news/74697-silex-laborde-majority-shareholder-rey-capital-consolidation"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "zodia-markets|appoint|brzezek-ceo",
-        "headline": "Crypto Finance founder Jan Brzezek leads Zodia Markets as chief executive",
-        "urls": [
-          "https://fintechnews.ch/london/jan-brzezek-zodia-markets-ceo-stablecoin/87267/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "euroclear|appoint|bernard-european-markets",
-        "headline": "Euroclear names Stephane Bernard to run its European Markets business from January",
-        "urls": [
-          "https://fintechnews.ch/fintech/euroclear-ceo-european-markets-stephane-bernard/87463/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "FINMA judges UBS's resolution strategy executable and approves its recovery plan",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261125-mm-resolution-ubs/"
-        ],
-        "summary": "FINMA found UBS's resolvability improved in 2025 with the Credit Suisse integration, judged the single point of entry bail-in strategy executable with a public liquidity backstop, and approved the 2025 recovery plan. It supports the Federal"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "National Council committee backs 90 percent CET1 backing for UBS's foreign units",
-        "urls": [
-          "https://www.finews.com/news/english-news/74648-wirtschaftskommission-des-nationalrats-eigenkapitalunterlegung-ubs-beteiligungen-90-prozent-staenderat",
-          "https://www.swissbanking.ch/en/media-politics/press-releases/the-sba-firmly-rejects-switzerlands-far-reaching-decision-to-act-unilaterally-on-capital-requirements"
-        ],
-        "summary": "Foreign subsidiaries would be backed 90 percent with CET1 capital, as the Council of States voted in September, against 45 percent CET1 and 17 percent AT1 today and the Federal Council's 100 percent. The committee's own release could not be"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "FINMA more than triples the levy on insurance intermediaries from 2027",
-        "urls": [
-          "https://www.finma.ch/en/news/2026/11/20261123-mm-aa-versicherungsvermittler/"
-        ],
-        "summary": "The annual supervisory levy for registered untied intermediaries rises from CHF 475 to CHF 1,575, to cover supervision costs and the shortfall since 2024. FINMA has found more than 1,000 firms operating without authorisation and removed abo"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "ECB accepts assets issued on DLT Pilot Regime platforms as Eurosystem collateral",
-        "urls": [
-          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
-        ],
-        "summary": "Marketable assets issued on DLT platforms licensed under the DLT Pilot Regime become eligible for Eurosystem credit operations if they meet the standard criteria and reach the Eurosystem through a link to a CSD settling in T2S. Platforms mu"
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "Bank of England completes its capital review, lowering UK banks' requirements",
-        "urls": [
-          "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
-        ],
-        "summary": "The PRA will consult on lower minimum requirements tied to domestic lending. With earlier changes, Tier 1 requirements for major UK banks fall by about 50 basis points of risk-weighted assets in normal times, consistent with a benchmark of "
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "PRA and FCA publish final, less prescriptive securitisation rules",
-        "urls": [
-          "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms"
-        ],
-        "summary": "Revised securitisation requirements, designed to be more proportionate and less prescriptive, which the regulators estimate will cut industry costs by about GBP 168 million over the next decade."
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "FSB keeps 29 banks on its 2026 G-SIB list",
-        "urls": [
-          "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/"
-        ],
-        "summary": "No bank joins or leaves the list. BNP Paribas moves from bucket 2 to bucket 3, with a higher capital requirement, and MUFG moves from bucket 2 to bucket 1."
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "EBA flags consumer and arbitrage risks as stablecoins power DeFi",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-examines-use-stablecoins-including-emts-decentralised-finance"
-        ],
-        "summary": "The EBA finds stablecoins, including some MiCA e-money tokens, central to DeFi liquidity, collateral and settlement, and repeats its call for the Commission to assess extra requirements on crypto-asset service providers that give access to "
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "Commission proposes a Quantum Act that prepares for post-quantum cryptography",
-        "urls": [
-          "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
-        ],
-        "summary": "A framework to turn quantum research into products and services, strengthen supply chains and prepare Europe's digital systems for post-quantum cryptography, with groundwork for a Sovereign Tech Equity Fund."
-      },
-      {
-        "date": "2026-11-29",
-        "mode": "weekly",
-        "key": "",
-        "headline": "USTR proposes Section 301 tariffs of up to 15 percent on Swiss goods",
-        "urls": [
-          "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
-          "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071"
-        ],
-        "summary": "Determinations against 14 economies over structural excess capacity, with tariffs on Swiss goods of up to 15 percent net of MFN rates and exceptions for certain goods. USTR cites the franc, pharmaceutical incentives and electricity costs fo"
-      },
       {
         "date": "2026-11-30",
         "mode": "daily",
@@ -5119,17 +4773,243 @@
           "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
         ],
         "summary": "Nothing changes yet. Rhode Island, Kentucky, New Mexico and New Hampshire ask the court to require independent safety oversight and halt training and release of new high-risk AI by entities of Alphabet, Google, Anthropic, OpenAI, Meta and S"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "microsoft|timeline|post-quantum-transition-2027",
+        "headline": "Microsoft brings its post-quantum deadline forward two years, to the end of 2027",
+        "urls": [
+          "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+          "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+        ],
+        "summary": "Microsoft said on 18 December that it now aims to move its critical products and services to post-quantum and hybrid cryptography by the end of 2027, instead of 2029. Azure CTO Mark Russinovich cited recent findings by frontier AI labs that"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "anthropic|policy|llm-pretraining-research-blocks",
+        "headline": "Anthropic will block LLM pretraining research from its next Opus model",
+        "urls": [
+          "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        ],
+        "summary": "Anthropic said on 18 December that its next Opus model will block work on LLM pretraining data, tokenisers, architectures, optimisers and scaling, at all model sizes. Blocked requests fall back visibly to an earlier Claude model in its apps"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "federal-council|reappoint|snb-governing-board-2027-2033",
+        "headline": "Federal Council keeps the SNB's Governing Board in office until 2033",
+        "urls": [
+          "https://www.admin.ch/de/newnsb/4K-ls1PrLDTt",
+          "https://www.finews.com/news/english-news/75128-snb-national-bank-federal-council-martin-schlegel-executive-board-reappointment-bank-council-rosalie-beuret-siess"
+        ],
+        "summary": "The Federal Council on 18 December reappointed all members of the SNB's Extended Governing Board for the term from 1 July 2027 to 30 June 2033. Martin Schlegel stays Chairman, Antoine Martin Vice Chairman and Petra Tschudin the third member"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "pindrop|data|ai-agent-calls-us-businesses",
+        "headline": "AI agents made 2.6 million calls to US businesses since July, Pindrop says",
+        "urls": [
+          "https://www.bbc.com/news/articles/cm0eve81dlxro"
+        ],
+        "summary": "More than 2.6 million calls placed by AI agents reached the US businesses Pindrop monitors since July, the BBC reported on 20 December. Pindrop tracked one bot that called 60 financial institutions more than 350 times, and Wells Fargo has c"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "pwc|study|wealth-management-revolution-2026",
+        "headline": "A third of investors consult AI before big money decisions, PwC finds",
+        "urls": [
+          "https://www.finews.com/news/english-news/75113-pwc-study-wealth-management-2026",
+          "https://www.wealthbriefing.com/posts/a-third-of-investors-consult-ai-before-major-financial-decisions-pwc"
+        ],
+        "summary": "PwC's 2026 wealth management study of 3,000 investors and 200 wealth managers in 39 countries finds that 35 percent turn to AI first before a major financial decision, while only 16 percent would fully trust an AI-only adviser. 69 percent e"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "eqitron|launch|ai-engine-for-independent-managers",
+        "headline": "Zurich AI fintech Eqitron opens its investment engine to independent managers",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/75081-eqitron-vermoegensverwalter-konsolidierung-ki-eqitronwealth-anlagethemen-investmentengine-rennweg"
+        ],
+        "summary": "Eqitron, a FINMA-licensed manager with about USD 750 million under management, offers small and mid-sized independent wealth managers its AI investment engine, either under their own name or inside Eqitron Wealth, finews reported on 18 Dece"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "revolut|launch|uk-credit-cards",
+        "headline": "Revolut rolls out five UK credit cards tied to its account plans",
+        "urls": [
+          "https://fintechnews.ch/london/revolut-credit-card-uk-launch/88047/"
+        ],
+        "summary": "Revolut Bank UK has begun rolling out one credit card for each of its Standard, Plus, Premium, Metal and Ultra plans, at no extra cost and with a representative APR of 24.9 percent (variable). Cardholders earn up to 1.5 RevPoints per pound "
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "v-bank|licence|swiss-custodian-bank",
+        "headline": "German custodian V-Bank wins a FINMA banking licence for Zurich",
+        "urls": [
+          "https://www.finews.com/news/english-news/75117-v-bank-switzerland-zurich-custodian-bank-finma-banking-license-independent-asset-managers-richard-manger",
+          "https://www.finews.ch/news/banken/75116-v-bank-schweiz-zuerich-depotbank-finma-bankbewilligung-vermoegensverwalter-richard-manger"
+        ],
+        "summary": "Munich-based V-Bank said on 18 December that FINMA has granted its subsidiary V Schweiz AG a banking licence, subject to the decision becoming final and to registration. V-Bank (Schweiz) AG plans to open in Zurich in the first quarter of 20"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "axa-switzerland|appoint|gerber-chairman-2027",
+        "headline": "AXA Switzerland lines up Thomas Gerber to succeed Antimo Perretta as chairman",
+        "urls": [
+          "https://www.finews.com/news/english-news/75125-axa-switzerland-new-chairman-thomas-gerber-antimo-perretta"
+        ],
+        "summary": "AXA Switzerland's general meeting elected Thomas Gerber to the board from April 2027, and the board proposes that he then succeed Antimo Perretta as chairman, subject to regulatory approval, the insurer said on 18 December. Gerber, 62, spen"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "societe-generale|appoint|vietti-switzerland-head",
+        "headline": "Société Générale names Enrico Vietti head of its Swiss business from 2027",
+        "urls": [
+          "https://www.finews.com/news/english-news/75124-societe-generale-switzerland-country-head-enrico-vietti"
+        ],
+        "summary": "Enrico Vietti, who has led global markets sales to institutional clients in Switzerland since 2020, will run Société Générale's Swiss business and Zurich branch from the start of 2027, the bank said on 18 December. He succeeds Pierre Lebit,"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "ecb|statistics|wage-tracker-2026-12",
+        "headline": "ECB wage tracker points to 2.7 percent negotiated pay growth in 2027",
+        "urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        ],
+        "summary": "The ECB said on 18 December that its headline wage tracker indicates negotiated wage growth of 2.7 percent in 2027, up from 2.3 percent in 2026, based on agreements covering 30.6 percent of employees. It revised the first and third quarters"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "servicenow|vulnerability|cve-2026-138442",
+        "headline": "ServiceNow patches a critical AI Platform flaw it says was exploited",
+        "urls": [
+          "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "https://labs.cloudsecurityalliance.org/research/csa-research-note-servicenow-cve-2026-138442-sandbox-escape/"
+        ],
+        "summary": "ServiceNow fixed CVE-2026-138442, a sandbox escape rated 9.3 that lets an unauthenticated user run arbitrary code on an instance, The Hacker News reported on 18 December. ServiceNow's CVE record says it detected limited exploitation before "
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "us-senate|pass|chip-export-controls-2026-12",
+        "headline": "US Senate unanimously passes new AI chip export controls",
+        "urls": [
+          "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        ],
+        "summary": "The US Senate unanimously passed a bill drawing on the AI Overwatch Act, the Chip Security Act and the Match Act, TechCrunch reported on 20 December, citing CNBC. It aims to keep the most powerful AI chips and chipmaking equipment from adve"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "meta|release|muse-glimmer-1-5",
+        "headline": "Meta releases Muse Glimmer 1.5, a 30B open-weight model under Apache 2.0",
+        "urls": [
+          "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+          "https://thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu"
+        ],
+        "summary": "Meta released Muse Glimmer 1.5 on 18 December, a dense 30-billion-parameter model that reads images and video, handles a one-million-token context and runs on a single consumer graphics card. Artificial Analysis scores it 31 on its Intellig"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "databricks|release|decisions-api-ga",
+        "headline": "Databricks makes its Decisions API for classification and scoring generally available",
+        "urls": [
+          "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+        ],
+        "summary": "Databricks said on 18 December that its Decisions API, built for classification, scoring and routing instead of text generation, is generally available with multimodal support. It claims frontier accuracy at a median 70 milliseconds and ten"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "anthropic|release|claude-agent-proxy-connectors-2026-12-18",
+        "headline": "Claude Code gets a self-hosted proxy, and Claude moves files through connectors",
+        "urls": [
+          "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+          "https://claude.com/changelog/files-now-work-with-connectors",
+          "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available"
+        ],
+        "summary": "Anthropic released in beta on 18 December a self-hosted Agent Proxy that lets Claude Code sessions on a firm's own runners call internal APIs without holding their credentials, though some request data still reaches Anthropic. The same day,"
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "basel-stadt|law|ai-tax-assessment",
+        "headline": "Basel-Stadt parliament votes 93 to 1 for AI-assisted assessment of simple tax returns",
+        "urls": [
+          "https://www.inside-it.ch/ki-will-basler-steuerverwaltung-unterstuetzen-20261218"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "ecb|decision|euroclear-nordics-t2s",
+        "headline": "ECB clears Euroclear Nordics to join T2S, with migration planned for September 2030",
+        "urls": [
+          "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "ffhs|launch|agentic-ai-study-tracks",
+        "headline": "FFHS adds bachelor tracks in agentic AI and physical AI from autumn 2027",
+        "urls": [
+          "https://www.netzwoche.ch/news/2026-12-18/ffhs-lanciert-studienrichtungen-fuer-ki-agenten-und-robotik"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "hypoteq|appoint|salihu-ceo",
+        "headline": "Mortgage platform Hypoteq makes its technology chief Fisnik Salihu chief executive",
+        "urls": [
+          "https://www.finews.ch/news/finanzplatz/75118-hypoteq-fisnik-salihu-marco-circelli-hypothekenplattform-makler-finanzierungspartner"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-21",
+        "mode": "daily",
+        "key": "kof|interview|gersbach-national-ai-strategy",
+        "headline": "KOF co-director Hans Gersbach calls for a national AI strategy and a skills drive",
+        "urls": [
+          "https://www.srf.ch/news/wirtschaft/gefahr-oder-chance-es-braucht-eine-ki-strategie-fuer-die-schweizer-wirtschaft"
+        ],
+        "summary": ""
       }
     ]
   },
   "calendar": {
     "events": [
       {
+        "date": "2026-12-21",
+        "event": "The US House could take up the Senate's chip export bill",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "added": "2026-12-21",
+        "checked": "2026-12-21"
+      },
+      {
         "date": "2026-12-23",
         "event": "ECB's higher key rates take effect, with the deposit facility rate at 2.75 percent",
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
         "added": "2026-12-18",
-        "checked": "2026-12-20"
+        "checked": "2026-12-21"
       },
       {
         "date": "2027-01-01",
@@ -5317,6 +5197,19 @@
   },
   "archive": [
     {
+      "date": "2026-12-21",
+      "mode": "daily",
+      "overview": "Microsoft pulls its post-quantum deadline forward to the end of 2027, Anthropic will block LLM pretraining research in its next Opus model, and the Federal Council keeps the SNB's Governing Board in office until 2033.",
+      "headlines": [
+        "Microsoft brings its post-quantum deadline forward two years, to the end of 2027",
+        "Anthropic will block LLM pretraining research from its next Opus model",
+        "Federal Council keeps the SNB's Governing Board in office until 2033"
+      ],
+      "audio_url": "audio/signal-2026-12-21.mp3",
+      "duration": 744.51,
+      "slug": "2026-12-21"
+    },
+    {
       "date": "2026-12-20",
       "mode": "weekly",
       "overview": "Swiss attack reports surge as AI agents spread, HSBC shuts outside agents out while Nubank lets them in, KOF ties more than half the rise in Swiss unemployment to generative AI, the ECB and Bank of Japan raise rates as the SNB stays at zero, and Julius Baer weighs dropping institutional clients.",
@@ -5490,19 +5383,6 @@
       "audio_url": "audio/signal-2026-12-06-weekly.mp3",
       "duration": 782.47,
       "slug": "2026-12-06-weekly"
-    },
-    {
-      "date": "2026-12-04",
-      "mode": "daily",
-      "overview": "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption, EU and UK supervisors flag banks' reliance on a few AI providers, and Leonteq's chief executive steps down as its board orders a review.",
-      "headlines": [
-        "FINMA, the FSB and the Bank of Spain press banks on quantum-safe encryption",
-        "EU and UK supervisors flag banks' reliance on a handful of AI providers",
-        "Leonteq's chief executive steps down as the board orders a full review"
-      ],
-      "audio_url": "audio/signal-2026-12-04.mp3",
-      "duration": 764.43,
-      "slug": "2026-12-04"
     }
   ]
 }
