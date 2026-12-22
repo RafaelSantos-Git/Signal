@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-21T04:53+01:00",
+  "updated": "2026-12-22T04:52+01:00",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "mode": "daily",
+      "slug": "2026-12-22",
+      "title": "Signal · Tuesday 22 December",
+      "kind": "Daily briefing",
+      "duration": 768.35,
+      "stories": 20,
+      "overview": "The ECB says cyber incidents reported by banks doubled to 90 this year, Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and a quarter of former Credit Suisse SME clients have moved their main bank.",
+      "path": "d/2026-12-22/",
+      "edition": "d/2026-12-22/edition.json"
+    },
     {
       "date": "2026-12-21",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "HSBC puts its whole technology workforce on cyber defence, Brussels readies its first AI Act cases against OpenAI and Anthropic, and the Federal Council puts post-quantum cryptography on its 2027 digital agenda.",
       "path": "d/2026-12-07/",
       "edition": "d/2026-12-07/edition.json"
-    },
-    {
-      "date": "2026-12-06",
-      "mode": "weekly",
-      "slug": "2026-12-06-weekly",
-      "title": "Signal · Sunday 6 December",
-      "kind": "Weekly watch",
-      "duration": 782.47,
-      "stories": 23,
-      "overview": "AI labs find weaknesses in widely used cryptography as supervisors press banks to migrate, FINMA flags AI agents while Avaloq and Maerki Baumann disclose breaches, European supervisors map banks' reliance on a few AI providers, AWS brings Claude into customers' own data centres, and Europe's big bank deals take their next steps.",
-      "path": "d/2026-12-06-weekly/",
-      "edition": "d/2026-12-06-weekly/edition.json"
     }
   ]
 }
