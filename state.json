@@ -1,295 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-22T04:52+01:00",
+      "daily": "2026-12-23T04:50+01:00",
       "weekly": "2026-12-20T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "anthropic|delay|next-model-pretraining-pacing-essay",
-        "headline": "Anthropic delays its next model by six weeks as Amodei proposes AI speed limits",
-        "urls": [
-          "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-          "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-        ],
-        "summary": "Anthropic chief executive Dario Amodei said on 30 November that the company has delayed pretraining its next model by at least six weeks, from November to January, to improve the security guarding its model weights and the quality of its al"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "lombard-odier|appoint|rey-technology-operations",
-        "headline": "Lombard Odier hires UBS's Stéphane Rey to run technology and operations",
-        "urls": [
-          "https://www.finews.ch/news/banken/74720-lombard-odier-leitung-des-bereichs-technology-operations-ubs-credit-suisse-stephane-rey"
-        ],
-        "summary": "Stéphane Rey, head of Technology Data Services at UBS Asset Management, will lead Lombard Odier's Technology and Operations unit from early 2027 and, subject to FINMA approval, join the bank's executive board, according to finews. His main "
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "radicant|licence-return|finma-release",
-        "headline": "Radicant hands back its banking licence as BLKB's wind-down nears its end",
-        "urls": [
-          "https://www.finews.com/news/english-news/74732-radicant-returns-banking-license"
-        ],
-        "summary": "Radicant, the digital bank of Basellandschaftliche Kantonalbank (BLKB), has returned its banking licence and is no longer supervised by FINMA, the company said on 30 November, according to finews. FINMA stated in an order that Radicant no l"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "rabobank|select|ncino-loan-origination",
-        "headline": "Rabobank picks nCino to run its business lending on one origination system",
-        "urls": [
-          "https://thepaypers.com/fintech/news/rabobank-selects-ncino-for-single-business-loan-origination-system"
-        ],
-        "summary": "Rabobank will use nCino's platform to bring its business lending onto a single loan origination system, with automated, guided or tailored journeys depending on each client's needs, according to The Paypers. Rabobank expects many clients to"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "ecb|interview|cipollone-pontes-tips-upi",
-        "headline": "ECB's Cipollone calls the ESM's EUR 1 billion tokenised bond a turning point",
-        "urls": [
-          "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
-        ],
-        "summary": "Piero Cipollone of the ECB's Executive Board said the European Stability Mechanism's EUR 1 billion digitally native bond, settled in central bank money through Pontes, shows a move from experimentation to adoption. In an interview published"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "kakaobank-mistral|partnership|banking-llms",
-        "headline": "KakaoBank and Mistral AI will co-develop language models built for banking",
-        "urls": [
-          "https://thepaypers.com/fintech/news/kakaobank-partners-with-mistral-ai-to-co-develop-banking-llms"
-        ],
-        "summary": "South Korean digital bank KakaoBank has signed a partnership with France's Mistral AI to co-develop large language models for financial services, according to The Paypers. The two will tune, test and deploy models across internal systems an"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "b3|launch|open-brl-stablecoin",
-        "headline": "Brazil's B3 and six banks and brokers build the Open BRL stablecoin",
-        "urls": [
-          "https://thepaypers.com/crypto-web3-and-cbdc/news/b3-and-six-financial-firms-develop-open-brl-stablecoin-in-brazil"
-        ],
-        "summary": "Brazilian exchange operator B3 is developing Open BRL, a stablecoin pegged to the real, with Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander and XP, according to The Paypers. Banco B3 will issue the token and B3 will run the technolo"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "oddo-bhf-switzerland|appoint|kempf-ceo",
-        "headline": "Oddo BHF names EFG's Roland Kempf chief executive of its Swiss bank",
-        "urls": [
-          "https://www.finews.com/news/english-news/74727-oddo-bhf-switzerland-roland-kempf-hannes-gallus-ceo"
-        ],
-        "summary": "Roland Kempf, most recently head of private banking Zurich at EFG Bank, will become chief executive of Oddo BHF Switzerland on 1 March 2027, the bank said on 30 November, according to finews. Hannes Gallus, chief executive since 2025, becom"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "seco|statistics|gdp-q3-2026",
-        "headline": "Swiss economy grew 0.2 percent in the third quarter, SECO confirms",
-        "urls": [
-          "https://www.srf.ch/news/wirtschaft/bip-steigt-leicht-an-die-schweizer-wirtschaft-waechst-nur-noch-wenig"
-        ],
-        "summary": "Swiss GDP adjusted for sporting events grew 0.2 percent in the third quarter, confirming SECO's flash estimate from mid-November, SRF reported. Unadjusted growth was 0.1 percent. SECO revised growth for the first and second quarters to 0.3 "
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "deutsche-boerse|clearance|allfunds-eu-merger",
-        "headline": "Deutsche Börse wins unconditional EU clearance for its Allfunds takeover",
-        "urls": [
-          "https://fintechnews.ch/fintechgermany/deutsche-borse-allfunds-eu-approval/87505/"
-        ],
-        "summary": "The European Commission has approved Deutsche Börse's acquisition of Allfunds under EU merger rules, without conditions, after a Phase I review, according to Fintech News Switzerland. Deutsche Börse now expects to complete the deal in the f"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "munich-re|statistics|tropical-cyclones-2026",
-        "headline": "Munich Re puts 2026 cyclone losses at USD 25 billion, USD 6.5 billion insured",
-        "urls": [
-          "https://www.finews.com/news/english-news/74730-international-insurance-industry-damage-hurricanes-typhoons-2026-significantly-lower-worlds-largest-reinsurer-munich-re-climate-phenomenon-el-nino-luck"
-        ],
-        "summary": "Tropical cyclones in the Atlantic and Pacific caused economic losses of around USD 25 billion by the end of November, of which USD 6.5 billion was insured, Munich Re said, according to finews. The five-year average is USD 101 billion. A str"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "llb|expansion|hamburg-office",
-        "headline": "LLB opens a fourth German office in Hamburg to win northern private clients",
-        "urls": [
-          "https://www.finews.ch/news/banken/74709-llb-hamburg-lars-ellermeier-theo-herrndorf-bueroeroeffnung"
-        ],
-        "summary": "Liechtensteinische Landesbank will open an office in Hamburg in January, its fourth in Germany after Munich, Frankfurt and Düsseldorf, the bank said on 30 November, according to finews. Lars Ellermeier, formerly with Julius Baer, UBS and Ro"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "aws|launch|quick-docs-sheets-slides",
-        "headline": "AWS launches Quick Docs, Sheets and Slides, office apps built around AI agents",
-        "urls": [
-          "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-        ],
-        "summary": "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides, AI-native apps inside its AWS Quick workspace, TechCrunch reported on 30 November. Agents can update files, leave comments and make tracked changes, with their own vis"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "google|setting|search-history-ai-training-opt-out",
-        "headline": "Google lets users keep search history while opting out of AI training",
-        "urls": [
-          "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-        ],
-        "summary": "Google said on 30 November that a new setting lets users keep Search Services History on while opting out of having future activity in Search, Maps and Shopping used to train generative AI models. It will roll out globally over the coming m"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "mistral|release|multimodal-embed-clipstral",
-        "headline": "Mistral releases Clipstral, an open-weight model that embeds images, video and text",
-        "urls": [
-          "https://mistral.ai/news/mistral-multimodal-embed/"
-        ],
-        "summary": "Mistral AI released Mistral Multimodal Embed, also called Clipstral, a 1.2 billion parameter open-weight model that puts images, videos and multilingual text of any length into one shared embedding space. Mistral says it leads image and vid"
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "anthropic|launch|projects-team-enterprise-sonnet-4-5-retired",
-        "headline": "Anthropic opens new Claude projects to Team and Enterprise and retires Sonnet 4.5",
-        "urls": [
-          "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-          "https://support.claude.com/en/articles/12138966-release-notes",
-          "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement"
-        ],
-        "summary": "Anthropic put its redesigned projects in beta on Team and Enterprise plans, where a coordinator chat splits work into parallel threads that share the project's instructions and memory. For eligible Team organisations it turns on by default "
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "bcbs|consultation|technical-amendments-ccr-lcr",
-        "headline": "Basel Committee consults on technical fixes to counterparty credit risk and LCR rules",
-        "urls": [
-          "https://www.bis.org/publications/various-technical-amendments"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "eiopa|approach|irrd-sequential-implementation",
-        "headline": "EIOPA sets out a staged rollout of insurance recovery and resolution rules",
-        "urls": [
-          "https://www.eiopa.europa.eu/eiopa-outlines-its-approach-proportionate-and-sequential-implementation-irrd-2026-11-30_en"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "boe-pra|resolution|bank-sepah-international",
-        "headline": "Bank of England minded not to object as Bank Sepah International seeks administration",
-        "urls": [
-          "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "fca|speech|rathi-financial-capability-digital",
-        "headline": "FCA's Nikhil Rathi warns that short videos and AI fakes now shape money decisions",
-        "urls": [
-          "https://www.fca.org.uk/news/speeches/financial-capability-digital-age"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "ecb|hearing|lagarde-econ-2026-11",
-        "headline": "Lagarde tells MEPs at her final hearing that 2026 growth will beat projections",
-        "urls": [
-          "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "fsb|report|otc-derivatives-progress-2026",
-        "headline": "FSB publishes its final progress report on G20 OTC derivatives reforms",
-        "urls": [
-          "https://www.fsb.org/2026/11/otc-derivatives-market-reforms-implementation-progress-in-2026/"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "nvidia|expansion|zurich-400-staff",
-        "headline": "Nvidia reportedly plans to grow its Zurich site to about 400 staff",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-30/nvidia-baut-seinen-standort-in-zuerich-aus"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "lenz-staehelin|rollout|harvey-firmwide",
-        "headline": "Law firm Lenz & Staehelin gives all staff Harvey's legal AI after a pilot",
-        "urls": [
-          "https://www.finews.com/news/english-news/74719-law-firm-lenz-staehelin-ai-platform-harvey-all-employees-access-to-the-technology"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "adecco-uzh|index|skills-shortage-it-2026",
-        "headline": "Swiss IT job seekers still outnumber openings, Adecco and University of Zurich index finds",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-11-30/schweizer-it-arbeitsmarkt-bleibt-unter-druck"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "tpg|incident|webshop-phishing",
-        "headline": "Geneva transport operator TPG traces a phishing wave to its online shop",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-11-30/des-donnees-clients-des-tpg-compromises-via-leur-boutique-en-ligne"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "business-alliance|campaign|bilaterals-iii",
-        "headline": "Swiss business alliance launches its campaign for the Bilaterals III package",
-        "urls": [
-          "https://www.swissinfo.ch/eng/swiss-economy/the-swiss-business-community-launches-its-campaign-in-support-of-bilateral-agreements-iii/92462928"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-01",
-        "mode": "daily",
-        "key": "databricks-ventures|investment|empirical-security",
-        "headline": "Databricks Ventures backs Empirical Security to bring exploit prediction to its platform",
-        "urls": [
-          "https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-12-02",
         "mode": "daily",
@@ -5010,6 +4725,203 @@
           "https://fintechnews.ch/fintechusa/cash-app-anti-money-laundering-block-doj/88085/"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "vaudoise|breach|ai-agents-connected-app",
+        "headline": "Vaudoise says attackers using AI agents stole customer data via a connected app",
+        "urls": [
+          "https://www.ad-hoc-news.de/boerse/news/corporate-news/la-vaudoise-assurances-confront-e-un-vol-de-donn-es/70695177",
+          "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
+          "https://www.watson.ch/fr/suisse/vaud/582894267-la-vaudoise-assurances-a-ete-victime-d-une-cyberattaque"
+        ],
+        "summary": "Vaudoise Assurances said on 22 December that cybercriminals using AI agents extracted personal data on customers and claimants through an application connected to its systems. The Lausanne insurer found the theft on 10 December and shut the"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "openai|update|chatgpt-financial-services-astra",
+        "headline": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra and new data",
+        "urls": [
+          "https://openai.com/index/chatgpt-financial-services-updates/"
+        ],
+        "summary": "OpenAI said on 22 December it has added a financial search index, Company Screeners, term-sheet comparison by email and shared history across its Excel, Word and PowerPoint add-ins, plus LSEG I/B/E/S consensus estimates and Grata private-co"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "commerzbank|resign|orlopp-board-unicredit",
+        "headline": "Commerzbank chief Bettina Orlopp and three board members to go as UniCredit takes control",
+        "urls": [
+          "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+          "https://www.rte.ie/news/business/2026/1222/1603775-commerzbank-ceo-and-3-board-members-agree-to-step-down/",
+          "https://www.finews.com/news/english-news/75174-unicredit-chief-andrea-orcel-scores-another-win-in-takeover-battle-commerzbank-ceo-bettina-orlopp-three-of-her-board-colleagues-step-down-motion-of-no-confidence-withdrawn"
+        ],
+        "summary": "Commerzbank said late on 21 December that chief executive Bettina Orlopp, her deputy Michael Kotzbauer, finance chief Carsten Schmitt and HR chief Sabine Mlnarsky have offered binding termination agreements, according to Euronews and Reuter"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "esas-board-of-appeal|dismiss|interxion-dora-designation",
+        "headline": "EU appeal board upholds InterXion's designation as a critical DORA tech provider",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation"
+        ],
+        "summary": "The Joint Board of Appeal of the EBA, EIOPA and ESMA unanimously dismissed the challenge by InterXion, part of Digital Realty, to its November 2025 designation as a critical ICT third-party provider under DORA. It confirmed that its data ce"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "complyadvantage|survey|agentic-ai-fincrime-uk",
+        "headline": "Agentic AI in financial crime checks lags interest, ComplyAdvantage research finds",
+        "urls": [
+          "https://fintech.global/2026/12/22/agentic-ai-gap-leaves-uk-banks-racing-to-catch-up"
+        ],
+        "summary": "ComplyAdvantage's State of Financial Crime 2026 research finds 73 percent of firms weighing agentic AI for customer screening, but only 33 percent using it there and 32 percent in transaction monitoring, fintech.global reports. Panellists f"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "zkb|departure|head-private-banking-schnydrig-moser",
+        "headline": "ZKB's head of private banking Florence Schnydrig Moser leaves with immediate effect",
+        "urls": [
+          "https://www.zkb.ch/de/ueber-uns/medien/medienmitteilungen/2026/florence_schnydrig_tritt-zurueck.html",
+          "https://www.finews.com/news/english-news/75162-zuercher-kantonalbank-zkb-head-of-private-banking-florence-schnydrig-moser-leaves-with-immediate-effect-strategic-differences"
+        ],
+        "summary": "Zürcher Kantonalbank said on 22 December that Florence Schnydrig Moser, head of private banking and deputy chair of the executive board since 1 July, leaves by mutual agreement over differing views on how private banking should develop. Bru"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "swiss-life-asset-managers|listing|etfs-six",
+        "headline": "Swiss Life Asset Managers joins SIX as an ETF issuer with two equity funds",
+        "urls": [
+          "https://www.six-group.com/en/newsroom/media-releases/2026/20261222-swisslife-etf-issuer.html",
+          "https://www.finews.com/news/english-news/75165-swiss-life-asset-managers-launches-two-exchange-traded-index-funds-on-the-swiss-stock-exchange-etf-issuers-actively-managed-etfs"
+        ],
+        "summary": "Swiss Life's first two ETFs, Ireland-domiciled UCITS funds on US and global developed-market equities, began trading in US dollars on SIX Swiss Exchange on 22 December. SIX now counts 43 ETF issuers and 350 new ETF listings this year, and o"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "tdt|statement|finma-licensing-deadlines",
+        "headline": "Think tank TDT calls for binding deadlines on FINMA licence decisions",
+        "urls": [
+          "https://www.finews.com/news/english-news/75169-eidgenoessische-finanzmarktaufsicht-finma-bewilligungsverfahren-beschleunigen-ohne-verbindliche-fristen-klare-zustaendigkeiten-und-mehr-transparenz-bleibt-rechtsunsicherheit-think-do-tank-for-financial-innovation-tdt-wettbewerbsfaehigkeit-schweizer-finanzplatz"
+        ],
+        "summary": "The Think & Do Tank for Financial Innovation says the processing targets FINMA announced on 18 November, such as 30 working days for a change of shareholder, are not binding, according to finews. It proposes binding deadlines, published sup"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "google-deepmind|research|agent-security-oversight",
+        "headline": "Google DeepMind's security oversight agent cut successful prompt injections nearly threefold",
+        "urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+        ],
+        "summary": "Google DeepMind published an early assessment of a built-in agent that inspects other agents' actions before they run, pairing rule-based code and tools such as Open Source Insights with selective AI reasoning. Alongside existing safeguards"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "anthropic|release|resumable-messages-beta",
+        "headline": "Anthropic adds Resumable Messages to the Claude API so cut-off responses can continue",
+        "urls": [
+          "https://platform.claude.com/docs/en/release-notes/overview"
+        ],
+        "summary": "In beta since 22 December, a Claude API response that stops at max_tokens, the server timeout or pause_turn can return a resumption token, and the client sends the blocks back so Claude continues where it stopped. The same release lets Ente"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "mistral|launch|discovery-research-team",
+        "headline": "Mistral launches Mistral Discovery, a science research team built around open models",
+        "urls": [
+          "https://mistral.ai/news/mistral-discovery/"
+        ],
+        "summary": "Mistral AI announced on 22 December a research team of a dozen scientists working on physics, simulation and scientific reasoning, set to grow significantly next year. Mistral says its Mistral 5 Flash and Nano models lead open-weight models"
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "google|interview|gemini-post-training-agent-first",
+        "headline": "Google says over 100,000 of its engineers work agent-first as Ultra subscriptions double",
+        "urls": [
+          "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        ],
+        "summary": "In a Q&A published on 22 December, Google said paid Google AI Ultra subscriptions have more than doubled since its Argon to Neon models began rolling out, and Gemini post-training lead Melvin Johnson said more than 100,000 Google engineers "
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "seco|sanctions|ukraine-annex-8-2026-12-22",
+        "headline": "Switzerland adds 16 people and 110 organisations to Annex 8 of its Ukraine ordinance",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/CvHk8jgzWKE5"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "persia-international-bank|administration|boe-pra-fscs",
+        "headline": "Sanctioned Persia International Bank seeks administration, with FSCS payouts up to GBP 120,000",
+        "urls": [
+          "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+          "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "eba|guidelines|shadow-banking-exposure-limits",
+        "headline": "EBA publishes amended guidelines on limits to shadow banking exposures",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "eba|consultation|own-funds-prior-permission",
+        "headline": "EBA consults until 19 March on simplifying prior permission to reduce own funds",
+        "urls": [
+          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-streamlining-prior-permission-process-reducing-own-funds-and-eligible-liabilities-and"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "fca|prosecution|fieldhouse-money-laundering",
+        "headline": "Raymond Fieldhouse pleads guilty to laundering about GBP 1.4 million in an FCA prosecution",
+        "urls": [
+          "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "terracompute|funding|first-round-family-offices",
+        "headline": "Swiss startup TerraCompute seeks CHF 2.5 million to develop power-ready data centre sites",
+        "urls": [
+          "https://www.finews.com/news/english-news/75168-terracompute-eliott-harfouche-rechenzentren-ki-infrastruktur-family-offices-stromversorgung"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-23",
+        "mode": "daily",
+        "key": "fso|statistics|private-rd-2025",
+        "headline": "Swiss private-sector R&D spending reached CHF 19 billion in 2025, FSO says",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/MING1L-lmCt9"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -5020,14 +4932,14 @@
         "event": "ECB's higher key rates take effect, with the deposit facility rate at 2.75 percent",
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
         "added": "2026-12-18",
-        "checked": "2026-12-22"
+        "checked": "2026-12-23"
       },
       {
         "date": "2026-12-31",
         "event": "Transitional CRR treatment of euro exposures to non-euro EU states expires, covered by an EBA no-action letter",
         "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic",
         "added": "2026-12-22",
-        "checked": "2026-12-22"
+        "checked": "2026-12-23"
       },
       {
         "date": "2027-01-01",
@@ -5215,6 +5127,19 @@
   },
   "archive": [
     {
+      "date": "2026-12-23",
+      "mode": "daily",
+      "overview": "Vaudoise says attackers using AI agents stole customer data, OpenAI upgrades ChatGPT for Financial Services, and Commerzbank's chief and three board members make way for UniCredit.",
+      "headlines": [
+        "Vaudoise says attackers using AI agents stole customer data via a connected app",
+        "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra and new data",
+        "Commerzbank chief Bettina Orlopp and three board members to go as UniCredit takes control"
+      ],
+      "audio_url": "audio/signal-2026-12-23.mp3",
+      "duration": 701.43,
+      "slug": "2026-12-23"
+    },
+    {
       "date": "2026-12-22",
       "mode": "daily",
       "overview": "The ECB says cyber incidents reported by banks doubled to 90 this year, Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and a quarter of former Credit Suisse SME clients have moved their main bank.",
@@ -5386,19 +5311,6 @@
       "audio_url": "audio/signal-2026-12-08.mp3",
       "duration": 767.39,
       "slug": "2026-12-08"
-    },
-    {
-      "date": "2026-12-07",
-      "mode": "daily",
-      "overview": "HSBC puts its whole technology workforce on cyber defence, Brussels readies its first AI Act cases against OpenAI and Anthropic, and the Federal Council puts post-quantum cryptography on its 2027 digital agenda.",
-      "headlines": [
-        "HSBC pauses non-essential tech changes to put all tech staff on cyber defence",
-        "Brussels prepares first AI Act proceedings against OpenAI and Anthropic, Bloomberg reports",
-        "Federal Council makes post-quantum cryptography a Swiss digital priority for 2027"
-      ],
-      "audio_url": "audio/signal-2026-12-07.mp3",
-      "duration": 691.7,
-      "slug": "2026-12-07"
     }
   ]
 }

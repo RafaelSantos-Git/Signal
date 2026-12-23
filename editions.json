@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-22T04:52+01:00",
+  "updated": "2026-12-23T04:50+01:00",
   "editions": [
+    {
+      "date": "2026-12-23",
+      "mode": "daily",
+      "slug": "2026-12-23",
+      "title": "Signal · Wednesday 23 December",
+      "kind": "Daily briefing",
+      "duration": 701.43,
+      "stories": 19,
+      "overview": "Vaudoise says attackers using AI agents stole customer data, OpenAI upgrades ChatGPT for Financial Services, and Commerzbank's chief and three board members make way for UniCredit.",
+      "path": "d/2026-12-23/",
+      "edition": "d/2026-12-23/edition.json"
+    },
     {
       "date": "2026-12-22",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Standard Chartered shuts its digital banking after attempted cyberattacks, UK authorities set a timetable for tokenised markets, and unemployment among Swiss bank staff rises almost 20 percent.",
       "path": "d/2026-12-08/",
       "edition": "d/2026-12-08/edition.json"
-    },
-    {
-      "date": "2026-12-07",
-      "mode": "daily",
-      "slug": "2026-12-07",
-      "title": "Signal · Monday 7 December",
-      "kind": "Daily briefing",
-      "duration": 691.7,
-      "stories": 19,
-      "overview": "HSBC puts its whole technology workforce on cyber defence, Brussels readies its first AI Act cases against OpenAI and Anthropic, and the Federal Council puts post-quantum cryptography on its 2027 digital agenda.",
-      "path": "d/2026-12-07/",
-      "edition": "d/2026-12-07/edition.json"
     }
   ]
 }
