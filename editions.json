@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-23T04:50+01:00",
+  "updated": "2026-12-24T04:50+01:00",
   "editions": [
+    {
+      "date": "2026-12-24",
+      "mode": "daily",
+      "slug": "2026-12-24",
+      "title": "Signal · Thursday 24 December",
+      "kind": "Daily briefing",
+      "duration": 665.28,
+      "stories": 16,
+      "overview": "A quiet night's news is led by METR's assessment of Anthropic's agent controls, Cloudflare's 3,000 percent rise in attack response calls and Sam Altman's call for a US AI agency.",
+      "path": "d/2026-12-24/",
+      "edition": "d/2026-12-24/edition.json"
+    },
     {
       "date": "2026-12-23",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "UBS weighs cost cuts and bank partnerships before next week's capital vote, Brussels names AWS and Azure the first cloud gatekeepers, and the US bank lobby sets terms for AI agents in customer accounts.",
       "path": "d/2026-12-09/",
       "edition": "d/2026-12-09/edition.json"
-    },
-    {
-      "date": "2026-12-08",
-      "mode": "daily",
-      "slug": "2026-12-08",
-      "title": "Signal · Tuesday 8 December",
-      "kind": "Daily briefing",
-      "duration": 767.39,
-      "stories": 23,
-      "overview": "Standard Chartered shuts its digital banking after attempted cyberattacks, UK authorities set a timetable for tokenised markets, and unemployment among Swiss bank staff rises almost 20 percent.",
-      "path": "d/2026-12-08/",
-      "edition": "d/2026-12-08/edition.json"
     }
   ]
 }
