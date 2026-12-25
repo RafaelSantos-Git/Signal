@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-24T04:50+01:00",
+  "updated": "2026-12-25T04:53+01:00",
   "editions": [
+    {
+      "date": "2026-12-25",
+      "mode": "daily",
+      "slug": "2026-12-25",
+      "title": "Signal · Friday 25 December",
+      "kind": "Daily briefing",
+      "duration": 610.07,
+      "stories": 9,
+      "overview": "A quiet Christmas night's news is led by a Dutch court's ban on Meta's AI glasses, Isabel Schnabel ranking AI among the main risks to financial stability, and Zurich's warning that AI assistants could reduce insurers to a price quote.",
+      "path": "d/2026-12-25/",
+      "edition": "d/2026-12-25/edition.json"
+    },
     {
       "date": "2026-12-24",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "The ECB will inspect banks' data-centre lending next year, the Fed raises rates to 4 to 4.25 percent on the eve of the SNB's decision, and Google takes its Gemini business agent worldwide.",
       "path": "d/2026-12-10/",
       "edition": "d/2026-12-10/edition.json"
-    },
-    {
-      "date": "2026-12-09",
-      "mode": "daily",
-      "slug": "2026-12-09",
-      "title": "Signal · Wednesday 9 December",
-      "kind": "Daily briefing",
-      "duration": 758.71,
-      "stories": 25,
-      "overview": "UBS weighs cost cuts and bank partnerships before next week's capital vote, Brussels names AWS and Azure the first cloud gatekeepers, and the US bank lobby sets terms for AI agents in customer accounts.",
-      "path": "d/2026-12-09/",
-      "edition": "d/2026-12-09/edition.json"
     }
   ]
 }
