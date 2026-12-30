@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-25T04:53+01:00",
+  "updated": "2026-12-30T04:44+01:00",
   "editions": [
+    {
+      "date": "2026-12-30",
+      "mode": "daily",
+      "slug": "2026-12-30",
+      "title": "Signal · Wednesday 30 December",
+      "kind": "Daily briefing",
+      "duration": 761.36,
+      "stories": 15,
+      "overview": "A quiet holiday stretch since Christmas is led by Dutch and Belgian banks switching off online services over cyber threats, FINMA's president saying attacks on Swiss financial firms have doubled, and an intruder copying code of two Gemini models at Google.",
+      "path": "d/2026-12-30/",
+      "edition": "d/2026-12-30/edition.json"
+    },
     {
       "date": "2026-12-25",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "The SNB holds at zero, EU negotiators agree the rules for a digital euro, and Avaloq moves the banks it runs onto Oracle's cloud.",
       "path": "d/2026-12-11/",
       "edition": "d/2026-12-11/edition.json"
-    },
-    {
-      "date": "2026-12-10",
-      "mode": "daily",
-      "slug": "2026-12-10",
-      "title": "Signal · Thursday 10 December",
-      "kind": "Daily briefing",
-      "duration": 733.91,
-      "stories": 19,
-      "overview": "The ECB will inspect banks' data-centre lending next year, the Fed raises rates to 4 to 4.25 percent on the eve of the SNB's decision, and Google takes its Gemini business agent worldwide.",
-      "path": "d/2026-12-10/",
-      "edition": "d/2026-12-10/edition.json"
     }
   ]
 }
