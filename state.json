@@ -1,266 +1,10 @@
 {
   "log": {
     "last_delivery": {
-      "daily": "2026-12-30T04:44+01:00",
+      "daily": "2026-12-31T04:45+01:00",
       "weekly": "2026-12-20T04:53+01:00"
     },
     "stories": [
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "ubs|review|capital-rules-adaptation",
-        "headline": "UBS weighs cost cuts and bank partnerships ahead of the 16 December capital vote",
-        "urls": [
-          "https://www.finews.com/news/english-news/74895-ubs-regulation-adaptation-costs-measures-structure"
-        ],
-        "summary": "UBS is studying cost cuts, lower risk-weighted assets and distribution agreements with other banks in investment banking to cushion tighter Swiss capital rules, according to Bloomberg, as reported by finews. Technology, operations, integrat"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "european-commission|designation|dma-cloud-aws-azure",
-        "headline": "EU names AWS and Azure the first cloud gatekeepers under the Digital Markets Act",
-        "urls": [
-          "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-          "https://www.computerweekly.com/news/366655687/EU-names-AWS-and-Azure-as-DMA-cloud-gatekeepers-in-six-month-push"
-        ],
-        "summary": "The European Commission designated Amazon Web Services and Microsoft Azure as gatekeepers on 8 December, giving both six months to comply with the DMA's obligations. It found they are the largest cloud providers in the EU and gateways for b"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "bank-policy-institute|principles|ai-agents-account-access",
-        "headline": "US bank lobby sets terms for AI agents in customer accounts",
-        "urls": [
-          "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
-          "https://www.semafor.com/article/12/08/2026/banks-take-on-the-ai-agents"
-        ],
-        "summary": "The Bank Policy Institute published seven principles on 8 December for AI agents that access bank accounts. Banks should be able to deny, limit, monitor and suspend agents, which should use bank-approved channels instead of customer passwor"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "clientis-inventx|renewal|finnova-neo",
-        "headline": "Clientis renews with Inventx for five years and starts its move to Finnova Neo",
-        "urls": [
-          "https://www.inside-it.ch/clientis-verlaengert-mit-inventx-20261208"
-        ],
-        "summary": "Clientis Banking Solutions, which runs IT for the Clientis regional banks, extended its partnership with Inventx, in place since 2018, for five more years. Inventx operates the Finnova banking application and infrastructure, and the two hav"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "helsana|incident|phishing-account-access",
-        "headline": "Phishers reach about 100 Helsana customer accounts, taking its portal offline",
-        "urls": [
-          "https://www.netzwoche.ch/news/2026-12-08/phisher-erlangen-zugriff-auf-helsana-konten"
-        ],
-        "summary": "Criminals used logins stolen from customers in a phishing campaign to enter about 100 accounts on the Myhelsana portal and download personal data, the health insurer told Watson, as reported by Netzwoche. Helsana took the portal and app off"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "intuit-anthropic|launch|quickbooks-general-ledger",
-        "headline": "Intuit opens QuickBooks general ledgers to Claude for the first time",
-        "urls": [
-          "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
-        ],
-        "summary": "A new QuickBooks plugin lets small businesses have Claude categorise transactions, reconcile accounts against bank statements and manage bills, approving each change before it is saved. Anthropic says it is the first time Intuit has let cus"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "raiffeisen|forecast|outlook-2027-snb-hike",
-        "headline": "Raiffeisen sees room for an SNB rate rise on Thursday",
-        "urls": [
-          "https://www.finews.com/news/english-news/74897-raiffeisen-outlook-2027-interest-rates-economy-labor-market-inflation"
-        ],
-        "summary": "Raiffeisen's economists forecast Swiss GDP growth of 1.3 percent in 2027 and see room for a first SNB policy rate rise at Thursday's assessment, with a further step to 0.5 percent possible during 2027. Chief economist Fredy Hasenmaile expec"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "zurich-insurance|appoint|vargas-europe-delaney-farmers",
-        "headline": "Zurich moves Farmers chief Raul Vargas to run Europe and global retail",
-        "urls": [
-          "https://www.zurich.com.au/latest-news/media-releases/2026/2026-12-08-zurich-australia-new-zealand-farmers-insurance-leadership-appointments",
-          "https://www.insurancejournal.com/news/national/2026/12/08/894881.htm"
-        ],
-        "summary": "From 1 January 2027, Raul Vargas, chief executive of Farmers since 2023, becomes Zurich's CEO of Europe and head of global retail, and Justin Delaney leaves Zurich Australia and New Zealand to lead Farmers. Jacqui Lennon, that unit's chief "
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "intesa-sanpaolo|raise-offer|monte-dei-paschi",
-        "headline": "Intesa adds EUR 900 million in cash to its Monte dei Paschi offer",
-        "urls": [
-          "https://www.globalbankingandfinance.com/italys-intesa-pay-cash-mps-shareholders-if-hits-delisting/"
-        ],
-        "summary": "Intesa Sanpaolo's board approved paying EUR 1.55 in cash per Monte dei Paschi share instead of EUR 1.25 if acceptances reach at least 90 percent, enough to take the bank private, Reuters reported. Intesa called the top-up final. It lifts th"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "anthropic|policy|cryptanalysis-usage-ban",
-        "headline": "Update: Anthropic bars Claude from work on breaking widely used cryptography",
-        "urls": [
-          "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-          "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
-        ],
-        "summary": "Anthropic's usage policy now prohibits using Claude to develop new or improved ways to break widely used cryptography, for all customers including its Cyber Verification Program. The New York Times reported that the weakness Anthropic and O"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "microsoft|policy|ai-safety-legislation-five-steps",
-        "headline": "Microsoft asks Congress for AI safety law, including customer checks by cloud providers",
-        "urls": [
-          "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-          "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
-        ],
-        "summary": "Microsoft president Brad Smith proposed five steps on 8 December, among them legal limits on the most dangerous AI capabilities, government evaluations of frontier models and a duty for cloud providers to know the customers using AI models."
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "anthropic|launch|workload-authorization-grant",
-        "headline": "Anthropic backs an open standard that gives each AI agent its own credentials",
-        "urls": [
-          "https://claude.com/resources/articles/workload-authorization-grant",
-          "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
-        ],
-        "summary": "Workload Authorization Grant, co-authored by Anthropic and built on OAuth, lets an agent present a short-lived credential from its platform and receive scoped access, with no shared keys. It is in beta in Claude Managed Agents and Claude Ta"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "microsoft|zero-day|exchange-owa-cve-2026-145693",
-        "headline": "Attackers exploit an unpatched Exchange Server flaw through Outlook Web Access",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-12-08/microsoft-alerte-sur-une-faille-zero-day-exploitee-dans-exchange-server"
-        ],
-        "summary": "Microsoft warned that CVE-2026-145693, a cross-site scripting flaw rated 9.3 out of 10, is being exploited through crafted emails opened in Outlook Web Access, according to ICTjournal. It affects Exchange Server Subscription Edition, out-of"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "anthropic|release|claude-code-2026-12-08",
-        "headline": "Claude Code lets admins lock effort levels and asks before every file move",
-        "urls": [
-          "https://code.claude.com/docs/en/changelog#2-1-340"
-        ],
-        "summary": "Version 2.1.340 of 8 December adds a managed setting that locks the effort level across an organisation, Google sign-in for Vertex AI organisations and more gateway audit data. Accept-edits mode now asks before every mv command, so unattend"
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "bcbs|consultation|liquidity-principles-review",
-        "headline": "Basel Committee consults until 8 March on targeted changes to its liquidity risk principles",
-        "urls": [
-          "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "eba|opinion|notification-requirements",
-        "headline": "EBA asks the Commission to scrap obsolete supervisory notification requirements",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-simplifying-regulatory-notification-requirements-competent-authorities"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "eba|factsheet|online-banking-consumers",
-        "headline": "EBA updates its consumer tips for choosing online banking services",
-        "urls": [
-          "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "federal-council|signature|un-cybercrime-convention",
-        "headline": "Federal Council decides to sign the UN cybercrime convention, subject to ratification",
-        "urls": [
-          "https://www.netzwoche.ch/news/2025-01-06/un-verabschieden-abkommen-gegen-cyberkriminalitaet"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "eiopa|factsheet|real-estate-exposure-2026",
-        "headline": "EIOPA puts insurers' real estate exposure at EUR 725 billion, 6.6 percent of assets",
-        "urls": [
-          "https://www.eiopa.europa.eu/eiopa-factsheet-maps-reinsurers-investments-real-estate-2026-12-08_en"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "bank-syz|hire|colombini-schaad-eam-zurich",
-        "headline": "Bank Syz hires UBP's Patrizia Colombini Schaad to grow its EAM business in Zurich",
-        "urls": [
-          "https://www.finews.com/news/english-news/74879-bank-syz-eam-business-zurich-patrizia-colombini-schaad"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "glarner-kantonalbank|nominate|sager-board",
-        "headline": "Glarner Kantonalbank proposes former Credit Suisse manager Michael Sager for its board",
-        "urls": [
-          "https://www.finews.com/news/english-news/74891-verwaltungsrat-glarner-kantonalbank-rudolf-staeger-longstanding-management-experience-at-credit-suisse-michael-sager"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "titan-wealth|departure|kaberry",
-        "headline": "Titan Wealth co-founder James Kaberry steps down as chairman and joint chief executive",
-        "urls": [
-          "https://www.wealthbriefing.com/html/article.php/titan-wealth-joint-ceo%2C-chairman-to-step-down"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "foitt|award|software-framework-484m",
-        "headline": "Confederation names Swisscom, ELCA and others in a CHF 484 million IT framework",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-12-08/lofit-selectionne-ses-prestataires-pour-un-marche-it-de-pres-dun-demi-milliard"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "openeurollm|release|prelude-9b",
-        "headline": "EU-funded OpenEuroLLM releases Prelude 9B, an open model in the mould of Apertus",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-12-08/un-nouveau-modele-dia-europeen-marche-sur-les-traces-dapertus"
-        ],
-        "summary": ""
-      },
-      {
-        "date": "2026-12-09",
-        "mode": "daily",
-        "key": "eth-zurich|research|invisispeech-silent-ai",
-        "headline": "ETH Zurich builds a tooth-mounted sensor for giving AI silent commands",
-        "urls": [
-          "https://www.ictjournal.ch/news/2026-12-08/lepfz-developpe-un-capteur-dentaire-pour-communiquer-en-silence-avec-lia"
-        ],
-        "summary": ""
-      },
       {
         "date": "2026-12-10",
         "mode": "daily",
@@ -3816,6 +3560,182 @@
           "https://www.swissinfo.ch/eng/workplace/survey-almost-one-in-three-ai-users-is-considering-a-career-change/92603790"
         ],
         "summary": ""
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "mobiliar|breach|customer-data-700000",
+        "headline": "Mobiliar says attackers reached data on almost 700,000 customers",
+        "urls": [
+          "https://www.finews.ch/news/versicherungen/75214-cyberangriff-mobiliar-offline-kundendaten",
+          "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf"
+        ],
+        "summary": "Mobiliar said on 30 December that the attackers who broke into its systems in early December reached data on almost 700,000 customers, according to finews. The data covers names, customer numbers and email addresses, and in some cases contr"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "european-banks|cyber|year-end-attack-wave",
+        "headline": "Bank of Valletta and Hanseatic Bank hit as Europe's year-end cyber wave spreads",
+        "urls": [
+          "https://www.usnews.com/news/top-news/articles/2026-12-30/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks"
+        ],
+        "summary": "Malta's biggest bank, Bank of Valletta, said on 30 December it had partly restored services after a suspected cyberattack exposed some customer data and disrupted payments for three days, according to Reuters. Germany's Hanseatic Bank, most"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "anthropic|policy|opus-5-6-retention-zdr",
+        "headline": "Update: Anthropic's 30-day retention on Opus 5.6 overrides zero-retention terms",
+        "urls": [
+          "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+          "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        ],
+        "summary": "Companies with zero data retention agreements need Anthropic's approval to use Claude Opus 5.6 without retention, The Information reported on 29 December, according to TNW. Otherwise Anthropic or the cloud provider keeps prompts and outputs"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "mas-csa|finding|maybank-authentication-weaknesses",
+        "headline": "MAS says flaws in Maybank's own app let attackers bypass two-factor checks",
+        "urls": [
+          "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences"
+        ],
+        "summary": "Singapore's MAS and Cyber Security Agency said on 30 December that the Maybank Singapore incident came from weaknesses in the authentication of its proprietary consumer internet banking app, one of which let the attacker bypass the second f"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "jio-payments-bank|incident|vendor-system-imps",
+        "headline": "Jio Payments Bank says attackers breached a vendor system behind its agent network",
+        "urls": [
+          "https://analyticsindiamag.com/ai-news/jio-financial-flags-vendor-system-cyber-incident-at-jio-payments-bank"
+        ],
+        "summary": "Jio Financial Services told Indian exchanges that a vendor system used to manage Jio Payments Bank's business correspondent network was breached, in an incident found on 19 December, according to Analytics India Magazine. Indian media repor"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "rbi|report|agentic-ai-accountability",
+        "headline": "India's central bank asks who answers when AI agents act wrongly at banks",
+        "urls": [
+          "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance"
+        ],
+        "summary": "In its annual report on trend and progress of banking, released on 29 December, the Reserve Bank of India raises accountability for agentic AI and whether customers know they face a machine, according to Analytics India Magazine. Its survey"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "cbh|court-ruling|finma-measures-upheld",
+        "headline": "Federal Administrative Court upholds most FINMA measures against Geneva's CBH",
+        "urls": [
+          "https://www.finews.ch/news/banken/75217-cbh-finma-bundesverwaltungsgericht-geldwaescherei-urteil"
+        ],
+        "summary": "The Federal Administrative Court upheld most of the restrictions FINMA imposed on Geneva private bank CBH Compagnie Bancaire Helvétique in March 2024, in a ruling published on 29 December, according to finews. They bar new subsidiaries, cli"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "swiss-franc-bonds|league-table|2026",
+        "headline": "UBS tops the 2026 Swiss franc bond league table as ZKB leads at home",
+        "urls": [
+          "https://www.finews.com/news/english-news/75211-league-table-primary-market-bond-issuance-bond-market-swiss-capital-market-domestic-segment-foreign-segment-covered-bonds-hyperscalers"
+        ],
+        "summary": "UBS led the lead managers of Swiss franc bonds in 2026 with about a quarter of the market, ahead of Deutsche Bank and BNP Paribas, according to finews. Excluding covered bonds, ZKB led the domestic segment, swapping places with UBS from 202"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "smi|annual-performance|2026",
+        "headline": "Swiss stocks gain over 14 percent in 2026 while Partners Group loses about 40",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-economy/swiss-stock-market-set-for-14-per-cent-annual-growth/92614534",
+          "https://www.finews.com/news/english-news/75215-partners-group-private-markets-evergreen-funds-grizzly-research-stock-price-fundraising-leadership-change"
+        ],
+        "summary": "The SMI is set for an annual rise of more than 14 percent, beating many European and US markets as investors moved from AI-related shares into defensive sectors, Keystone-SDA reported. Sonova, Sandoz, Givaudan and Roche were among stocks up"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "kof|barometer|2026-12",
+        "headline": "KOF barometer falls to 103.9 in December, below economists' forecasts",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-economy/the-outlook-for-the-swiss-economy-is-looking-bleaker/92613540"
+        ],
+        "summary": "The KOF Swiss Economic Institute's barometer fell 1.5 points from its revised November figure to 103.9 in December, still above its medium-term average, Keystone-SDA reported. Economists polled by AWP had expected 105.0 to 105.6. External d"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "spacex|distillation|claude-grok",
+        "headline": "SpaceX engineers used Claude to train Grok for over a year, NYT reports",
+        "urls": [
+          "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+          "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        ],
+        "summary": "SpaceX engineers used Anthropic's Claude to train its Grok chatbot for more than a year, at times through personal accounts, The New York Times reported on 30 December, according to TNW. One project gathered 100,000 Claude coding examples. "
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "alphabet|sec-filing|gemini-code-theft-material",
+        "headline": "Update: Alphabet calls the Gemini code theft material as the FBI investigates",
+        "urls": [
+          "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+          "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+        ],
+        "summary": "Alphabet described the theft of code from Gemini 4 Hydrogen and Gemini 4 Carbon as material in a filing with the US Securities and Exchange Commission, and the FBI is investigating, the Financial Times reported, according to TNW. The FBI wo"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "south-korea|guidelines|ai-agent-calls",
+        "headline": "South Korea lets public helplines hang up on AI agents",
+        "urls": [
+          "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+        ],
+        "summary": "South Korea issued emergency guidelines letting agency staff end calls from AI agents that call repeatedly, tie up lines, insult staff or do not say they are AI, The Decoder reported on 30 December. Requests needing identity checks must com"
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "bafin|interview|branson-cyber-threat",
+        "headline": "BaFin's Mark Branson says attackers have widened their lead over banks' defences",
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/german-regulator-warns-growing-cyber-154834127.html"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "seco|sanctions|isil-al-qaida-2026-12-30",
+        "headline": "Switzerland applies the UN's amended ISIL and Al-Qaida sanctions list",
+        "urls": [
+          "https://www.admin.ch/en/newnsb/wtb3r0hlxbtg"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "axa-sotomo|survey|family-money-talk",
+        "headline": "Only 14 percent of Swiss families talk about their wealth, AXA survey finds",
+        "urls": [
+          "https://www.srf.ch/news/wirtschaft/von-vermoegen-bis-lohn-in-der-schweiz-sprechen-familien-kaum-uebers-geld"
+        ],
+        "summary": ""
+      },
+      {
+        "date": "2026-12-31",
+        "mode": "daily",
+        "key": "ey|ranking|top-100-most-valuable-2026",
+        "headline": "EY ranking puts Anthropic sixth among the world's most valuable listed companies",
+        "urls": [
+          "https://www.swissinfo.ch/eng/swiss-economy/three-swiss-firms-among-100-most-valuable/92613425"
+        ],
+        "summary": ""
       }
     ]
   },
@@ -3826,7 +3746,7 @@
         "event": "Transitional CRR treatment of euro exposures to non-euro EU states expires, covered by an EBA no-action letter",
         "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic",
         "added": "2026-12-22",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-01",
@@ -3847,14 +3767,14 @@
         "event": "Revised FINMA Anti-Money Laundering Ordinance in force",
         "url": "https://www.finma.ch/en/news/2026/11/20261110-mm-gwv-finma/",
         "added": "2026-11-15",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-01",
         "event": "New York RAISE Act in force; large frontier AI developers must be registered",
         "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
         "added": "2026-11-15",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-01",
@@ -3882,21 +3802,21 @@
         "event": "SBA due diligence code CDB 27 in force, with a four-month transition",
         "url": "https://www.swissbanking.ch/en/media-politics/news/cdb-27-revised-code-of-conduct-on-combating-money-laundering-from-2027",
         "added": "2026-12-24",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-03",
         "event": "Isabel Schnabel leaves the ECB Executive Board for the IMF",
         "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
         "added": "2026-12-25",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-05",
         "event": "Comments due on the US Section 301 tariff proposals, Switzerland included",
         "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
         "added": "2026-11-29",
-        "checked": "2026-12-30"
+        "checked": "2026-12-31"
       },
       {
         "date": "2027-01-08",
@@ -4027,6 +3947,19 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-31",
+      "mode": "daily",
+      "overview": "A quiet holiday night is led by Mobiliar raising the count of customers hit by its cyberattack to almost 700,000, Bank of Valletta and Hanseatic Bank joining Europe's year-end wave of attacks on banks, and Anthropic's 30-day retention on Opus 5.6 catching companies with zero-retention terms.",
+      "headlines": [
+        "Mobiliar says attackers reached data on almost 700,000 customers",
+        "Bank of Valletta and Hanseatic Bank hit as Europe's year-end cyber wave spreads",
+        "Update: Anthropic's 30-day retention on Opus 5.6 overrides zero-retention terms"
+      ],
+      "audio_url": "audio/signal-2026-12-31.mp3",
+      "duration": 706.8,
+      "slug": "2026-12-31"
+    },
     {
       "date": "2026-12-30",
       "mode": "daily",
@@ -4199,19 +4132,6 @@
       "audio_url": "audio/signal-2026-12-13-weekly.mp3",
       "duration": 727.32,
       "slug": "2026-12-13-weekly"
-    },
-    {
-      "date": "2026-12-11",
-      "mode": "daily",
-      "overview": "The SNB holds at zero, EU negotiators agree the rules for a digital euro, and Avaloq moves the banks it runs onto Oracle's cloud.",
-      "headlines": [
-        "SNB holds its policy rate at zero as inflation climbs to 1.4 percent",
-        "EU negotiators agree the rules for a digital euro that banks will distribute",
-        "Avaloq has moved about 30 banks it runs onto Oracle's cloud"
-      ],
-      "audio_url": "audio/signal-2026-12-11.mp3",
-      "duration": 687.29,
-      "slug": "2026-12-11"
     }
   ]
 }

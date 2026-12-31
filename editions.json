@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updated": "2026-12-30T04:44+01:00",
+  "updated": "2026-12-31T04:45+01:00",
   "editions": [
+    {
+      "date": "2026-12-31",
+      "mode": "daily",
+      "slug": "2026-12-31",
+      "title": "Signal · Thursday 31 December",
+      "kind": "Daily briefing",
+      "duration": 706.8,
+      "stories": 17,
+      "overview": "A quiet holiday night is led by Mobiliar raising the count of customers hit by its cyberattack to almost 700,000, Bank of Valletta and Hanseatic Bank joining Europe's year-end wave of attacks on banks, and Anthropic's 30-day retention on Opus 5.6 catching companies with zero-retention terms.",
+      "path": "d/2026-12-31/",
+      "edition": "d/2026-12-31/edition.json"
+    },
     {
       "date": "2026-12-30",
       "mode": "daily",
@@ -157,18 +169,6 @@
       "overview": "Cyberattacks reach Mobiliar and Swiss suppliers, Parliament puts off the UBS capital vote to March, US banks set terms for AI agents in customer accounts, the ECB turns AI infrastructure into a credit question, and the EU agrees its digital euro rules as the UK sets a tokenisation timetable.",
       "path": "d/2026-12-13-weekly/",
       "edition": "d/2026-12-13-weekly/edition.json"
-    },
-    {
-      "date": "2026-12-11",
-      "mode": "daily",
-      "slug": "2026-12-11",
-      "title": "Signal · Friday 11 December",
-      "kind": "Daily briefing",
-      "duration": 687.29,
-      "stories": 25,
-      "overview": "The SNB holds at zero, EU negotiators agree the rules for a digital euro, and Avaloq moves the banks it runs onto Oracle's cloud.",
-      "path": "d/2026-12-11/",
-      "edition": "d/2026-12-11/edition.json"
     }
   ]
 }
